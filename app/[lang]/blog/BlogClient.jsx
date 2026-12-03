@@ -36,7 +36,7 @@ export default function BlogClient({ lang }) {
   const filteredArticles = activeCategory === "all" ? articles : articles.filter(a => a.category === activeCategory);
 
   return (
-    <div className="w-full pt-40 pb-32 px-6 font-helvetica tracking-[-0.05em]" dir={isEn ? "ltr" : "rtl"}>
+    <div className="w-full pt-40 pb-32 px-6 font-helvetica tracking-body" dir={isEn ? "ltr" : "rtl"}>
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
           <h1 className="text-5xl md:text-7xl mb-6 text-white font-bold font-instrument">
@@ -77,7 +77,7 @@ export default function BlogClient({ lang }) {
                   <h2 className="text-2xl mb-4 text-[#FFD700] font-instrument font-normal">
                     {isEn ? article.enTitle : article.arTitle}
                   </h2>
-                  <p className="text-white leading-relaxed text-lg font-helvetica tracking-[-0.05em]">
+                  <p className="text-white leading-relaxed text-lg font-helvetica tracking-body">
                     {isEn ? article.enDesc : article.arDesc}
                   </p>
                 </div>

@@ -1,4 +1,6 @@
 import MenuClient from "./MenuClient";
+import { menuItems } from "../../../constants/menuData";
+import { langAlternates } from "@/lib/seo";
 
 // 1. BILINGUAL METADATA (Section D2 & G2)[cite: 5]
 export async function generateMetadata({ params }) {
@@ -6,13 +8,13 @@ export async function generateMetadata({ params }) {
     const isEn = resolvedParams.lang === "en";
 
     return {
-        title: isEn ? "Menu & Prices — Broast Sara | Madinah" : "قائمة الطعام والأسعار — بروست سارة | Broast Sara Menu",
-        description: isEn ? "Discover Broast Sara's full menu in Madinah. Fresh crispy broast, legendary shawarma, and burgers starting from 5 SAR. 100% fresh local chicken." : "اكتشف قائمة طعام بروست سارة الكاملة في المدينة المنورة. وجبات البروست الطازج، الشاورما الأسطورية، والبرجر بأسعار تبدأ من 5 ريال. دجاج محلي طازج 100%.",
+        title: isEn ? "Broast Sara Menu & Prices | Madinah" : "منيو بروست سارة وأسعار البروست | المدينة المنورة",
+        description: isEn ? "Broast Sara's full menu with prices: 4-piece broast meal for 19 SAR, Saroukh shawarma, burgers and strips. Fresh Saudi chicken daily at 8 branches in Madinah and Yanbu." : "منيو بروست سارة كامل بالأسعار: وجبة بروست 4 قطع بـ19 ريال، شاورما صاروخ، برجر ومسحب. دجاج سعودي طازج يومياً في 8 فروع بالمدينة المنورة وينبع.",
         keywords: isEn ? "Broast Sara menu, Broast prices, Madinah fried chicken, Sarookh shawarma" : "منيو بروست سارة, أسعار بروست سارة, وجبات بروست, شاورما صاروخ, برجر دجاج المدينة",
-        alternates: { canonical: `https://broastsara.com/${resolvedParams.lang}/menu` },
+        alternates: langAlternates(resolvedParams.lang, "/menu"),
            openGraph: {
-     title: isEn ? "Menu & Prices — Broast Sara | Madinah" : "قائمة الطعام والأسعار — بروست سارة",
-     description: isEn ? "Discover Broast Sara's full menu in Madinah. Fresh crispy broast, legendary shawarma, and burgers starting from 5 SAR. 100% fresh local chicken." : "اكتشف قائمة طعام بروست سارة الكاملة في المدينة المنورة. وجبات البروست الطازج، الشاورما الأسطورية، والبرجر بأسعار تبدأ من 5 ريال.",
+     title: isEn ? "Broast Sara Menu & Prices | Madinah" : "منيو بروست سارة وأسعار البروست | المدينة المنورة",
+     description: isEn ? "Broast Sara's full menu with prices: 4-piece broast meal for 19 SAR, Saroukh shawarma, burgers and strips. Fresh Saudi chicken daily at 8 branches in Madinah and Yanbu." : "منيو بروست سارة كامل بالأسعار: وجبة بروست 4 قطع بـ19 ريال، شاورما صاروخ، برجر ومسحب. دجاج سعودي طازج يومياً في 8 فروع بالمدينة المنورة وينبع.",
      url: `https://broastsara.com/${resolvedParams.lang}/menu`,
      type: 'website',
      images: [{ url: '/broast-sara-logo.webp', width: 1080, height: 1350, alt: isEn ? 'Broast Sara Menu Madinah' : 'قائمة بروست سارة المدينة المنورة' }],
@@ -80,6 +82,13 @@ export default async function MenuPage({ params }) {
                     { "@type": "MenuItem", "name": isEn ? "Small Fries" : "بطاطس صغير", "offers": { "@type": "Offer", "price": "5.00", "priceCurrency": "SAR" } },
                     { "@type": "MenuItem", "name": isEn ? "Garlic Sauce (Regular/Spicy)" : "ثوم (عادي/حراق)", "offers": { "@type": "Offer", "price": "1.00", "priceCurrency": "SAR" }, "nutrition": { "@type": "NutritionInformation", "calories": "200 kcal" } }
                 ]
+            },
+            {
+                "@type": "MenuSection",
+                "name": isEn ? "Abiar Al Mashi Exclusive: Breakfast and Fresh Juices" : "حصريات فرع أبيار الماشي: الفطور والعصائر الطازجة",
+                "hasMenuItem": menuItems.filter((item) => item.category === "abiar-al-mashi").map((item) => (
+                    { "@type": "MenuItem", "name": isEn ? item.en.title : item.ar.title, "offers": item.sizes ? item.sizes.map((s) => ({ "@type": "Offer", "name": isEn ? s.en : s.ar, "price": s.price.toFixed(2), "priceCurrency": "SAR" })) : { "@type": "Offer", "price": item.price.toFixed(2), "priceCurrency": "SAR" } }
+                ))
             }
         ]
     };
@@ -90,4 +99,4 @@ export default async function MenuPage({ params }) {
             <MenuClient lang={lang} />
         </>
     );
-}
+}

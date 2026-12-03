@@ -5,7 +5,20 @@ export const menuCategories = [
   { id: "burgers", enTitle: "Burgers & Sandwiches", arTitle: "برجر وساندويتشات" },
   { id: "shawarma", enTitle: "Shawarma", arTitle: "شاورما" },
   { id: "sides", enTitle: "Sides & Sauces", arTitle: "إضافات وصوصات" },
-  { id: "drinks", enTitle: "Beverages", arTitle: "مشروبات" }
+  { id: "drinks", enTitle: "Beverages", arTitle: "مشروبات" },
+  {
+    id: "abiar-al-mashi",
+    enTitle: "Abiar Al Mashi Exclusive",
+    arTitle: "حصريات أبيار الماشي",
+    exclusive: true,
+    enIntro: "Served only at our Abiar Al Mashi branch, open 24 hours. The full regular menu is also available there around the clock.",
+    arIntro: "متوفرة فقط في فرع أبيار الماشي المفتوح على مدار 24 ساعة. القائمة الكاملة متوفرة أيضاً في الفرع طوال اليوم.",
+    sections: [
+      { id: "abiar-breakfast-plates", enTitle: "Breakfast Plates", arTitle: "صحون الفطور", enNote: "Served daily from 4:30 AM to 12:30 PM", arNote: "تُقدَّم يومياً من 4:30 فجراً حتى 12:30 ظهراً" },
+      { id: "abiar-breakfast-sandwiches", enTitle: "Breakfast Sandwiches", arTitle: "ساندويتشات الفطور", enNote: "Served daily from 4:30 AM to 12:30 PM", arNote: "تُقدَّم يومياً من 4:30 فجراً حتى 12:30 ظهراً" },
+      { id: "abiar-fresh-juices", enTitle: "Fresh Juices", arTitle: "العصائر الطازجة", enNote: "Available 24 hours", arNote: "متوفرة على مدار 24 ساعة" }
+    ]
+  }
 ];
 
 export const menuItems = [
@@ -246,7 +259,7 @@ export const menuItems = [
     price: 6,
     kcal: 460,
     isSpicy: false,
-    img: "nuggets-sandwich.webp",
+    img: "Nuggets Sandwich.webp",
     en: {
       title: "Nuggets Sandwich",
       description: "Crispy, 100% fresh chicken nuggets packed into a soft bun. Topped with fresh lettuce and our signature sauces. A quick, satisfying, and affordable classic."
@@ -262,7 +275,7 @@ export const menuItems = [
     price: 12,
     kcal: 580,
     isSpicy: false,
-    img: "chicken-tortilla-sandwich.webp",
+    img: "Chicken Tortilla Sandwich.webp",
     en: {
       title: "Chicken Tortilla Sandwich",
       description: "Tender, fresh halal chicken wrapped in a soft, warm tortilla. Comes with our legendary garlic sauce and fresh veggies. A flavorful wrap that is incredibly easy to eat on the move."
@@ -278,7 +291,7 @@ export const menuItems = [
     price: 7,
     kcal: 420,
     isSpicy: false,
-    img: "golden-shrimp-sandwich.webp",
+    img: "Golden Shrimp Sandwich.webp",
     en: {
       title: "Golden Shrimp Sandwich",
       description: "Crispy golden fried shrimp generously loaded into a fresh sandwich. Complemented by a tangy, flavorful sauce. A premium seafood sandwich experience."
@@ -294,7 +307,7 @@ export const menuItems = [
     price: 7,
     kcal: 440,
     isSpicy: false,
-    img: "fish-fillet-sandwich.webp",
+    img: "Fish Fillet Sandwich.webp",
     en: {
       title: "Fish Fillet Sandwich",
       description: "A perfectly fried flaky fish fillet in a soft, toasted bun. Topped with creamy sauce for a smooth, rich flavor profile. A light yet deeply satisfying meal choice."
@@ -310,7 +323,7 @@ export const menuItems = [
     price: 7,
     kcal: 450,
     isSpicy: false,
-    img: "original-chicken-burger.webp",
+    img: "Original Chicken Burger.webp",
     en: {
       title: "Original Chicken Burger",
       description: "A juicy, 100% fresh halal chicken patty cooked to perfection. Served in a soft bun with crisp lettuce and classic toppings. The standard for a great chicken burger in Madinah."
@@ -326,7 +339,7 @@ export const menuItems = [
     price: 8,
     kcal: 520,
     isSpicy: false,
-    img: "chicken-burger-with-cheese.webp",
+    img: "Chicken Burger with Cheese.webp",
     en: {
       title: "Chicken Burger with Cheese",
       description: "Our classic fresh chicken burger elevated with a slice of melted cheese. A rich and creamy addition that enhances every single bite. A guaranteed crowd-pleaser!"
@@ -342,7 +355,7 @@ export const menuItems = [
     price: 12,
     kcal: 780,
     isSpicy: false,
-    img: "double-chicken-burger-with-cheese.webp",
+    img: "Double Chicken Burger with Cheese.webp",
     en: {
       title: "Double Chicken Burger with Cheese",
       description: "For the serious appetite: two juicy fresh halal chicken patties topped with rich melted cheese. Stacked high with double the flavor and creamy, savory satisfaction. A truly massive burger experience perfected with a cheesy touch."
@@ -358,7 +371,7 @@ export const menuItems = [
     price: 7,
     kcal: 540,
     isSpicy: false,
-    img: "classic-beef-burger.webp",
+    img: "Beef Burger.webp",
     en: {
       title: "Classic Beef Burger",
       description: "A rich, savory beef patty grilled to bring out its natural juices. Served on a fresh bun with premium toppings and sauce. A hearty and traditional favorite."
@@ -374,7 +387,7 @@ export const menuItems = [
     price: 8, 
     kcal: 480,                
     isSpicy: false,
-    img: "classic-beef-burger-with-cheese.webp",
+    img: "Beef Burger with Cheese.webp",
     en: {
       title: "Classic Beef Burger with Cheese",
       description: "A juicy grilled beef patty topped with melted cheese, fresh lettuce, tomatoes, and classic burger sauce in a soft bun."
@@ -390,7 +403,7 @@ export const menuItems = [
     price: 12,
     kcal: 860,
     isSpicy: false,
-    img: "double-beef-burger-with-cheese.webp",
+    img: "Double Beef Burger with Cheese.webp",
     en: {
       title: "Double Beef Burger with Cheese",
       description: "Two savory grilled beef patties topped with rich melted cheese. Twice the flavor and double the satisfaction for true meat lovers. A massive, cheesy burger experience designed to conquer your deepest hunger."
@@ -406,13 +419,13 @@ export const menuItems = [
     price: 9,
     kcal: 590,
     isSpicy: true,
-    img: "zinger-chicken-burger.webp",
+    img: "Zinger Burger.webp",
     en: {
-      title: "Zinger Chicken Burger",
+      title: "Zinger Burger",
       description: "Signature spicy Zinger chicken breast, fried to crispy perfection. Served with fresh lettuce and sauce in a soft, fresh bun."
     },
     ar: {
-      title: "برجر زنجر دجاج",
+      title: "برجر زنجر",
       description: "صدر دجاج زنجر حراق مقرمش ومحضر بإتقان. يُقدم مع الخس الطازج والصلصة المميزة داخل خبز طري"
     }
   },
@@ -422,13 +435,13 @@ export const menuItems = [
     price: 10,
     kcal: 660,
     isSpicy: true,
-    img: "zinger-chicken-burger-with-cheese.webp",
+    img: "Zinger Burger with Cheese.webp",
     en: {
-      title: "Zinger Chicken Burger with Cheese",
+      title: "Zinger Burger with Cheese",
       description: "Our classic Zinger chicken burger topped with rich, melted cheese. A perfect blend of bold spice and creamy, savory satisfaction."
     },
     ar: {
-      title: "برجر زنجر دجاج بالجبن",
+      title: "برجر زنجر بالجبن",
       description: "برجر زنجر الدجاج الكلاسيكي مغطى بطبقة من الجبن الذائب. مزيج مثالي من النكهة الحارة والقوام الكريمي الغني."
     }
   },
@@ -438,64 +451,37 @@ export const menuItems = [
     price: 16,
     kcal: 980,
     isSpicy: true,
-    img: "double-zinger-chicken-burger-with-cheese.webp",
+    img: "Double Zinger Burger with Cheese.webp",
     en: {
-      title: "Double Zinger Chicken Burger with Cheese",
+      title: "Double Zinger Burger with Cheese",
       description: "Double the spicy Zinger heat with two crispy, fresh chicken patties and melted cheese. Massive flavor for the ultimate chicken lover."
     },
     ar: {
-      title: "دبل برجر زنجر دجاج بالجبن",
+      title: "دبل برجر زنجر بالجبن",
       description: "ضعف النكهة الحارة مع قطعتين زنجر مقرمشتين وجبن ذائب. تجربة زنجر ضخمة ومثالية لعشاق الدجاج الحقيقي."
     }
   },
 
   // --- SHAWARMA ---
   {
-    id: "small-grated-shawarma-plate",
+    id: "grated-shawarma-plate",
     category: "shawarma",
     price: 17,
     kcal: 620,
     isSpicy: false,
-    img: "small-grated-shawarma-plate.webp",
+    img: "Grated Shawarma Plate.webp",
+    sizes: [
+      { en: "Small", ar: "صغير", price: 17, kcal: 620 },
+      { en: "Medium", ar: "وسط", price: 25, kcal: 920 },
+      { en: "Large", ar: "كبير", price: 33, kcal: 1220 },
+    ],
     en: {
-      title: "Small Grated Shawarma Plate",
-      description: "Tender shredded shawarma chicken served with crispy fries, fresh cabbage, and our signature sauces. A perfect, quick, and satisfying meal portion."
+      title: "Grated Shawarma Plate",
+      description: "Tender shredded shawarma chicken served with crispy golden fries, fresh cabbage, and our signature sauces. Small for a quick meal, large for sharing."
     },
     ar: {
-      title: "صحن مبشور (صغير)",
-      description: "قطع شاورما دجاج طرية ومبشورة تُقدم مع بطاطس مقرمشة، ملفوف طازج، وصلصاتنا المميزة. وجبة مثالية وسريعة ومشبعة."
-    }
-  },
-  {
-    id: "medium-grated-shawarma-plate",
-    category: "shawarma",
-    price: 25,
-    kcal: 920,
-    isSpicy: false,
-    img: "medium-grated-shawarma-plate.webp",
-    en: {
-      title: "Medium Grated Shawarma Plate",
-      description: "A generous portion of our slow-roasted shredded shawarma. Served alongside crispy golden fries and refreshing sides for a fuller appetite."
-    },
-    ar: {
-      title: "صحن مبشور (وسط)",
-      description: "حصة سخية من شاورما الدجاج المبشورة والمشوية ببطء. تُقدم مع البطاطس الذهبية المقرمشة وإضافات منعشة للشهية الأكبر."
-    }
-  },
-  {
-    id: "large-grated-shawarma-plate",
-    category: "shawarma",
-    price: 33,
-    kcal: 1220,
-    isSpicy: false,
-    img: "large-grated-shawarma-plate.webp",
-    en: {
-      title: "Large Grated Shawarma Plate",
-      description: "The ultimate feast! A massive platter of succulent shredded shawarma, crispy fries, and fresh sides. Perfect for sharing or conquering big hunger."
-    },
-    ar: {
-      title: "صحن مبشور (كبير)",
-      description: "وليمة حقيقية! طبق ضخم من شاورما الدجاج الشهية، البطاطس المقرمشة، وإضافات طازجة. مثالي للمشاركة أو للقضاء على الجوع الشديد."
+      title: "صحن مبشور",
+      description: "شاورما دجاج طرية ومبشورة تُقدَّم مع بطاطس ذهبية مقرمشة وملفوف طازج وصلصاتنا المميزة. الصغير لوجبة سريعة، والكبير للمشاركة."
     }
   },
   {
@@ -504,7 +490,7 @@ export const menuItems = [
     price: 5,
     kcal: 380,
     isSpicy: false,
-    img: "shawarma-samoli.webp",
+    img: "samoli shawarma-Photoroom.webp",
     en: {
       title: "Shawarma Samoli",
       description: "Our legendary slow-roasted shawarma wrapped in traditional Samoli bread. Juicy, perfectly spiced, and bursting with authentic flavor. The ultimate local Madinah street food experience."
@@ -520,7 +506,7 @@ export const menuItems = [
     price: 5,
     kcal: 410,
     isSpicy: false,
-    img: "shami-shawarma.webp",
+    img: "Shami Shawarma 2-Photoroom.webp",
     en: {
       title: "Shami Shawarma",
       description: "Authentic Shami-style shawarma wrapped in flatbread. Loaded with our signature garlic sauce and tender chicken. A classic recipe executed with absolute mastery."
@@ -536,7 +522,7 @@ export const menuItems = [
     price: 6,
     kcal: 520,
     isSpicy: false,
-    img: "shawarma-fatir.webp",
+    img: "fatir shawarma-Photoroom.webp",
     en: {
       title: "Shawarma Fatir",
       description: "Our juicy legendary shawarma meat wrapped in rich, flaky Fatir bread. A beautiful contrast of textures: crispy bread and tender filling. A heavy, deeply satisfying twist on a classic."
@@ -552,7 +538,7 @@ export const menuItems = [
     price: 9,
     kcal: 680,
     isSpicy: false,
-    img: "saroukh-shawarma.webp",
+    img: "Saroukh Shawarma 2-Photoroom.webp",
     en: {
       title: "Saroukh Shawarma",
       description: "The legendary giant! An extra-large, flavor-packed shawarma wrap. Loaded heavily with fresh chicken, fries, and our garlic sauce. A massive meal for an unbeatable price."
@@ -563,51 +549,24 @@ export const menuItems = [
     }
   },
   {
-    id: "small-arabic-shawarma-plate",
+    id: "arabic-shawarma-plate",
     category: "shawarma",
     price: 17,
     kcal: 750,
     isSpicy: false,
-    img: "small-arabic-shawarma-plate.webp",
+    img: "Arabic Shawarma Plate.webp",
+    sizes: [
+      { en: "Small", ar: "صغير", price: 17, kcal: 750 },
+      { en: "Medium", ar: "وسط", price: 25, kcal: 1050 },
+      { en: "Large", ar: "كبير", price: 33, kcal: 1350 },
+    ],
     en: {
-      title: "Small Arabic Shawarma Plate",
-      description: "Perfectly cut bites of our Arabic shawarma roll. Served with crispy fries and our legendary garlic dipping sauce. A beautiful, neat presentation of a beloved dish."
+      title: "Arabic Shawarma Plate",
+      description: "Our Arabic shawarma roll, sliced into neat bites and served with crispy fries, pickles, and our garlic dipping sauce. Small for one, large for the family."
     },
     ar: {
-      title: "شاورما عربي صغير",
-      description: "قطع مثالية من لفافة الشاورما العربية الخاصة بنا. تُقدم مع البطاطس المقرمشة وصلصة الثوم الأسطورية للتغميس. تقديم جميل ومرتب لطبق محبوب جداً."
-    }
-  },
-  {
-    id: "medium-arabic-shawarma-plate",
-    category: "shawarma",
-    price: 25,
-    kcal: 1050,
-    isSpicy: false,
-    img: "medium-arabic-shawarma-plate.webp",
-    en: {
-      title: "Medium Arabic Shawarma Plate",
-      description: "A generous spread of sliced Arabic shawarma, fries, and pickles. Ideal for a hearty lunch or a light dinner to share. Made with the freshest ingredients daily."
-    },
-    ar: {
-      title: "شاورما عربي وسط",
-      description: "توزيعة سخية من قطع الشاورما العربية، البطاطس، والمخللات. مثالية لغداء مشبع أو عشاء خفيف للمشاركة. محضرة يومياً من أطازج المكونات."
-    }
-  },
-  {
-    id: "large-arabic-shawarma-plate",
-    category: "shawarma",
-    price: 33,
-    kcal: 1350,
-    isSpicy: false,
-    img: "large-arabic-shawarma-plate.webp",
-    en: {
-      title: "Large Arabic Shawarma Plate",
-      description: "The ultimate shawarma feast! A huge platter of sliced Arabic wraps. Comes loaded with all the sides: fries, pickles, and plenty of sauce. Perfect for gathering around with friends and family."
-    },
-    ar: {
-      title: "شاورما عربي كبير",
-      description: "وليمة الشاورما الكبرى! طبق ضخم من لفائف الشاورما المقطعة. مصحوب بجميع الإضافات: بطاطس، مخلل، والكثير من الصلصة. مثالي للتجمعات مع الأصدقاء والعائلة."
+      title: "شاورما عربي",
+      description: "لفافة الشاورما العربية مقطّعة إلى قطع مرتبة، تُقدَّم مع بطاطس مقرمشة ومخلل وصلصة الثوم للتغميس. الصغير لشخص، والكبير للعائلة."
     }
   },
 
@@ -706,6 +665,22 @@ export const menuItems = [
     ar: {
       title: "صلصة الثوم الأسطورية",
       description: "صلصة الثوم (الثومية) الكريمية الشهيرة الخاصة بنا. الطعم الذي لا يُنسى والذي يجعل كل قضمة دجاج ساحرة. وصفة بروست سارة المميزة والأسطورية حقاً"
+    }
+  },
+  {
+    id: "spicy-sauce",
+    category: "sides",
+    price: 1,
+    kcal: 220,
+    isSpicy: true,
+    img: "Spicy Sauce2-Photoroom.webp",
+    en: {
+      title: "Spicy Sauce",
+      description: "A rich and creamy spicy sauce with a bold kick that elevates every bite. Crafted to perfectly pair with our crispy broast, chicken nuggets, and golden fries. A must-try for spice lovers in Madinah."
+    },
+    ar: {
+      title: "صوص حراق",
+      description: "صلصة حارة بقوام كريمي غني ونكهة جريئة تضيف لمسة مثالية لكل قضمة. محضرة بعناية لتكمل قرمشة البروست والمسحب والبطاطس الذهبية. الخيار الأمثل لعشاق النكهة الحارة في المدينة المنورة."
     }
   },
   {
@@ -884,6 +859,687 @@ export const menuItems = [
     ar: {
       title: "ماء (كبير)",
       description: "زجاجة مياه كبيرة ومنعشة. خيار أساسي للمشاركة أو لمن يحتاج إلى القليل من الانتعاش الإضافي لتكمل وليمة بروست سارة الخاصة بك"
+    }
+  },
+
+  // --- ABIAR AL MASHI EXCLUSIVE (breakfast + fresh juices, this branch only) ---
+  {
+    id: "abiar-cocktail",
+    category: "abiar-al-mashi",
+    section: "abiar-fresh-juices",
+    price: 6,
+    kcal: 230,
+    isSpicy: false,
+    img: "Cocktail.webp",
+    sizes: [
+      { en: "Small", ar: "صغير", price: 6, kcal: 230 },
+      { en: "Medium", ar: "وسط", price: 8, kcal: 300 },
+      { en: "Large", ar: "كبير", price: 10, kcal: 380 },
+    ],
+    en: {
+      title: "Cocktail",
+      description: "A rich and refreshing blend of fresh seasonal fruits, layered to perfection. Perfectly sweet, packed with natural flavors, and smooth with every sip. The ultimate local Madinah juice experience."
+    },
+    ar: {
+      title: "كوكتيل",
+      description: "مزيج منعش وغني من الفواكه الموسمية الطازجة والمدرجة ببراعة. متوازنة الحلاوة ومليئة بالنكهات الطبيعية والانتعاش مع كل رشفة. أروع تجربة للعصائر الطازجة في المدينة المنورة."
+    }
+  },
+  {
+    id: "abiar-aseer-g",
+    category: "abiar-al-mashi",
+    section: "abiar-fresh-juices",
+    price: 6,
+    kcal: 290,
+    isSpicy: false,
+    img: "Aseer G.webp",
+    sizes: [
+      { en: "Small", ar: "صغير", price: 6, kcal: 290 },
+      { en: "Medium", ar: "وسط", price: 8, kcal: 380 },
+      { en: "Large", ar: "كبير", price: 10, kcal: 480 },
+    ],
+    en: {
+      title: "Aseer G",
+      description: "Our signature fresh fruit cocktail layered with a rich, tropical blend and topped with smooth cream. Indulgently sweet, vibrant, and bursting with refreshing flavor. The ultimate local Madinah juice experience."
+    },
+    ar: {
+      title: "عصير جي",
+      description: "كوكتيل الفواكه الطازجة الشهير بطبقاته الغنية والرائعة والمغطى بالكريمة الناعمة. غني بالحلاوة والنعومة ومليء بالنكهات المنعشة. أروع تجربة للعصائر الطازجة في المدينة المنورة."
+    }
+  },
+  {
+    id: "abiar-mango-juice",
+    category: "abiar-al-mashi",
+    section: "abiar-fresh-juices",
+    price: 6,
+    kcal: 210,
+    isSpicy: false,
+    img: "Mango.webp",
+    sizes: [
+      { en: "Small", ar: "صغير", price: 6, kcal: 210 },
+      { en: "Medium", ar: "وسط", price: 8, kcal: 280 },
+      { en: "Large", ar: "كبير", price: 10, kcal: 350 },
+    ],
+    en: {
+      title: "Mango Juice",
+      description: "Pure, velvety fresh mango juice made from ripe, sun-sweetened mangoes. Smooth, rich, and bursting with vibrant tropical flavor. The ultimate local Madinah juice experience."
+    },
+    ar: {
+      title: "عصير مانجو",
+      description: "عصير مانجو طازج ومخملي مصنوع من ثمار المانجو الناضجة والمحلاة بشمس الطبيعة. غني بالقوام الناعم ومليء بالنكهات الاستوائية المنعشة. أروع تجربة للعصائر الطازجة في المدينة المنورة."
+    }
+  },
+  {
+    id: "abiar-avocado-juice",
+    category: "abiar-al-mashi",
+    section: "abiar-fresh-juices",
+    price: 6,
+    kcal: 300,
+    isSpicy: false,
+    img: "Avocado.webp",
+    sizes: [
+      { en: "Small", ar: "صغير", price: 6, kcal: 300 },
+      { en: "Medium", ar: "وسط", price: 8, kcal: 400 },
+      { en: "Large", ar: "كبير", price: 10, kcal: 500 },
+    ],
+    en: {
+      title: "Avocado Juice",
+      description: "Rich, creamy, and wholesome fresh avocado juice blended to pure perfection. Luxuriously smooth, nourishing, and packed with authentic flavor. The ultimate local Madinah juice experience."
+    },
+    ar: {
+      title: "عصير أفوكادو",
+      description: "عصير أفوكادو طازج، غني ومغذٍ ومخفوق بدقة فائقة. يتميز بقوام مخملي فاخر ونكهة غنية أصلية. أروع تجربة للعصائر الطازجة في المدينة المنورة."
+    }
+  },
+  {
+    id: "abiar-mojito",
+    category: "abiar-al-mashi",
+    section: "abiar-fresh-juices",
+    price: 6,
+    kcal: 140,
+    isSpicy: false,
+    img: "Mojito.webp",
+    sizes: [
+      { en: "Small", ar: "صغير", price: 6, kcal: 140 },
+      { en: "Medium", ar: "وسط", price: 8, kcal: 180 },
+      { en: "Large", ar: "كبير", price: 10, kcal: 230 },
+    ],
+    en: {
+      title: "Mojito",
+      description: "A crisp, zesty fusion of fresh mint, vibrant lime, and sparkling soda served over ice. Cool, effervescent, and deeply invigorating. The ultimate local Madinah juice experience."
+    },
+    ar: {
+      title: "موهيتو",
+      description: "مزيج منعش وفوار من النعناع الطازج والليمون الزاهي الصافي يُقدم مع الثلج. بارد، حيوي ومليء بالانتعاش الفائق. أروع تجربة للعصائر الطازجة في المدينة المنورة."
+    }
+  },
+  {
+    id: "abiar-orange-juice",
+    category: "abiar-al-mashi",
+    section: "abiar-fresh-juices",
+    price: 6,
+    kcal: 140,
+    isSpicy: false,
+    img: "Orange.webp",
+    sizes: [
+      { en: "Small", ar: "صغير", price: 6, kcal: 140 },
+      { en: "Medium", ar: "وسط", price: 8, kcal: 180 },
+      { en: "Large", ar: "كبير", price: 10, kcal: 230 },
+    ],
+    en: {
+      title: "Orange Juice",
+      description: "Freshly squeezed, 100% pure orange juice packed with natural citrus brightness and Vitamin C. Bright, tangy-sweet, and endlessly refreshing. The ultimate local Madinah juice experience."
+    },
+    ar: {
+      title: "عصير برتقال",
+      description: "عصير برتقال طازج ومعصور بنسبة 100٪، مليء بالحيوية والانتعاش الطبيعي وفيتامين سي. متوازن بين الحموضة والحلاوة ومنعش للغاية. أروع تجربة للعصائر الطازجة في المدينة المنورة."
+    }
+  },
+  {
+    id: "abiar-apple-juice",
+    category: "abiar-al-mashi",
+    section: "abiar-fresh-juices",
+    price: 6,
+    kcal: 140,
+    isSpicy: false,
+    img: "Apple.webp",
+    sizes: [
+      { en: "Small", ar: "صغير", price: 6, kcal: 140 },
+      { en: "Medium", ar: "وسط", price: 8, kcal: 190 },
+      { en: "Large", ar: "كبير", price: 10, kcal: 240 },
+    ],
+    en: {
+      title: "Apple Juice",
+      description: "Freshly pressed, crisp apple juice packed with pure natural sweetness. Cool, light, and perfectly refreshing with every sip. The ultimate local Madinah juice experience."
+    },
+    ar: {
+      title: "عصير تفاح",
+      description: "عصير تفاح طازج ومعصور بدقة، مليء بالحلاوة الطبيعية الصافية. خفيف، بارد، ومستوحى من الانتعاش الخالص مع كل رشفة. أروع تجربة للعصائر الطازجة في المدينة المنورة."
+    }
+  },
+  {
+    id: "abiar-banana-milk",
+    category: "abiar-al-mashi",
+    section: "abiar-fresh-juices",
+    price: 6,
+    kcal: 240,
+    isSpicy: false,
+    img: "Banana Milk.webp",
+    sizes: [
+      { en: "Small", ar: "صغير", price: 6, kcal: 240 },
+      { en: "Medium", ar: "وسط", price: 8, kcal: 320 },
+      { en: "Large", ar: "كبير", price: 10, kcal: 400 },
+    ],
+    en: {
+      title: "Banana Milk",
+      description: "Smooth, creamy, and naturally sweet blend of ripe bananas and fresh milk. Silky, nourishing, and deeply satisfying with every sip. The ultimate local Madinah juice experience."
+    },
+    ar: {
+      title: "موز بالحليب",
+      description: "مزيج ناعم وكريمي ومحلى طبيعياً من الموز الناضج والحليب الطازج. مخملي، مغذٍ، ويمنحك إحساساً رائعاً بالانتعاش مع كل رشفة. أروع تجربة للعصائر الطازجة في المدينة المنورة."
+    }
+  },
+  {
+    id: "abiar-lemon-juice",
+    category: "abiar-al-mashi",
+    section: "abiar-fresh-juices",
+    price: 6,
+    kcal: 150,
+    isSpicy: false,
+    img: "Lemon.webp",
+    sizes: [
+      { en: "Small", ar: "صغير", price: 6, kcal: 150 },
+      { en: "Medium", ar: "وسط", price: 8, kcal: 200 },
+      { en: "Large", ar: "كبير", price: 10, kcal: 250 },
+    ],
+    en: {
+      title: "Lemon Juice",
+      description: "Zesty, bright, and intensely uplifting fresh lemon juice balanced with a touch of sweetness. Crisp, invigorating, and deeply quenching. The ultimate local Madinah juice experience."
+    },
+    ar: {
+      title: "عصير ليمون",
+      description: "عصير ليمون طازج ومفعم بالحيوية والانتعاش الفائق، متوازن بلمسة من الحلاوة. صافٍ، منعش، ويطفئ العطش من أول رشفة. أروع تجربة للعصائر الطازجة في المدينة المنورة."
+    }
+  },
+  {
+    id: "abiar-pomegranate-juice",
+    category: "abiar-al-mashi",
+    section: "abiar-fresh-juices",
+    price: 6,
+    kcal: 200,
+    isSpicy: false,
+    img: "pomegranate-juice.webp",
+    sizes: [
+      { en: "Small", ar: "صغير", price: 6, kcal: 200 },
+      { en: "Medium", ar: "وسط", price: 8, kcal: 260 },
+      { en: "Large", ar: "كبير", price: 10, kcal: 330 },
+    ],
+    en: {
+      title: "Pomegranate Juice",
+      description: "100% pure, freshly pressed pomegranate juice bursting with bold, ruby-red sweetness and a crisp tangy finish. Antioxidant-rich, vibrant, and deeply refreshing. The ultimate local Madinah juice experience."
+    },
+    ar: {
+      title: "عصير رمان",
+      description: "عصير رمان طازج ومعصور بنسبة 100٪، غني بالحلاوة الياقوتية الحمراء ولمسة حموضة منعشة. مفعم بمضادات الأكسدة وممتلئ بالحيوية والانتعاش الفائق. أروع تجربة للعصائر الطازجة في المدينة المنورة."
+    }
+  },
+  {
+    id: "abiar-beef-liver-platter",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-plates",
+    price: 12,
+    kcal: 450,
+    isSpicy: false,
+    img: "Beef Liver Platter.webp",
+    en: {
+      title: "Beef Liver Platter",
+      description: "A rich and savory plate of premium beef liver, pan-seared with fresh herbs and local spices. Tender, deeply flavorful, and served sizzling hot with fresh bread for an authentic Madinah breakfast experience."
+    },
+    ar: {
+      title: "صحن كبدة",
+      description: "صحن كبدة بقري فاخرة ومطبوخة على الصاج مع الأعشاب الطازجة والتوابل المحلية. طرية، غنية بالنكهة، وتقدم ساخنة مع الخبز الطازج لتجربة إفطار مدينية أصيلة."
+    }
+  },
+  {
+    id: "abiar-stir-fried-chicken-platter",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-plates",
+    price: 12,
+    kcal: 480,
+    isSpicy: false,
+    img: "Stir-fried Chicken Platter.webp",
+    en: {
+      title: "Stir-fried Chicken Platter",
+      description: "Tender, shredded chicken pieces slow-cooked with caramelized onions, juicy tomatoes, and a signature spice blend. Perfectly seasoned, savory, and packed with traditional Arabic flavor in every bite."
+    },
+    ar: {
+      title: "صحن دجاج مقلقل",
+      description: "قطع دجاج طرية ومقلقلة ومطبوخة ببطء مع البصل المكرمل، الطماطم العصيرية، ومزيج بهاراتنا الخاص. متبلة بإتقان، غنية بالنكهات العربية التقليدية في كل لقمة."
+    }
+  },
+  {
+    id: "abiar-tuna-platter",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-plates",
+    price: 12,
+    kcal: 420,
+    isSpicy: false,
+    img: "Tuna Platter.webp",
+    en: {
+      title: "Tuna Platter",
+      description: "Premium flaked light tuna, gently simmered with a traditional spiced tomato onion reduction. Fresh, aromatic, and perfectly balanced, creating a deeply satisfying seafood platter."
+    },
+    ar: {
+      title: "صحن تونة",
+      description: "لحم تونة خفيف فاخر مطبوخ بلطف مع كشنة الطماطم والبصل المتبلة. طازج، عطري، ومتوازن النكهات ليكون صحن بحري مشبع ولذيذ."
+    }
+  },
+  {
+    id: "abiar-lahsah-platter",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-plates",
+    price: 10,
+    kcal: 520,
+    isSpicy: false,
+    img: "Lahsah Platter.webp",
+    en: {
+      title: "Lahsah Platter",
+      description: "A culinary masterpiece featuring fluffy, perfectly seasoned scrambled eggs topped with a decadent, velvety layer of premium liquid cream cheese. Rich, savory, and smooth. A local favorite."
+    },
+    ar: {
+      title: "صحن لحسة",
+      description: "تحفة من البيض المخفوق والمتبل بإتقان، مغطى بطبقة مخملية غنية من الجبن السائل الفاخر. غني، كريمي، وناعم النكهة—الخيار المفضل محلياً."
+    }
+  },
+  {
+    id: "abiar-shakshuka-platter",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-plates",
+    price: 8,
+    kcal: 380,
+    isSpicy: false,
+    img: "Shakshuka Platter.webp",
+    en: {
+      title: "Shakshuka Platter",
+      description: "A vibrant, traditional pan of scrambled eggs slowly simmered in a rich tomato, onion, and bell pepper sauce. Packed with aromatic herbs and rustic spices for a comforting, timeless taste."
+    },
+    ar: {
+      title: "صحن شكشوكة",
+      description: "مقلاة تقليدية نابضة بالحياة من البيض المخفوق والمطبوخ ببطء في صلصة الطماطم الغنية، البصل، والفلفل الرومي. غنية بالأعشاب العطرية والتوابل الريفية لطعم دافئ لا ينسى."
+    }
+  },
+  {
+    id: "abiar-adeni-shakshuka-platter",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-plates",
+    price: 9,
+    kcal: 420,
+    isSpicy: true,
+    img: "Adeni Shakshuka Platter.webp",
+    en: {
+      title: "Adeni Shakshuka Platter",
+      description: "An elevated, Yemeni-style shakshuka featuring deeply caramelized onions, smoky slow-roasted tomatoes, and a bold, fiery blend of Adeni spices. Intense, aromatic, and full of character."
+    },
+    ar: {
+      title: "صحن شكشوكة عدني",
+      description: "شكشوكة عدنية مطورة على الطريقة اليمنية تتميز بالبصل المكرمل بعمق، الطماطم المشوية ببطء، ومزيج قوي من البهارات العدنية. نكهة مكثفة، عطرية، ومليئة بالتميز."
+    }
+  },
+  {
+    id: "abiar-white-red-beans-platter",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-plates",
+    price: 8,
+    kcal: 380,
+    isSpicy: false,
+    img: "White Red Beans Platter.webp",
+    en: {
+      title: "White / Red Beans Platter",
+      description: "Hearty white and red beans slow-simmered in a savory, aromatic broth infused with traditional cumin and local spices. Creamy, nutrient-rich, and perfectly seasoned for a classic morning staple."
+    },
+    ar: {
+      title: "صحن فاصوليا",
+      description: "فاصوليا بيضاء وحمراء مطبوخة ببطء في مرق عطري شهي غني بالكمون والتوابل المحلية. قوام كريمي، مغذٍ، ومتبل بإتقان ليكون ركيزة الإفطار الكلاسيكي."
+    }
+  },
+  {
+    id: "abiar-beans-with-egg-platter",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-plates",
+    price: 10,
+    kcal: 480,
+    isSpicy: false,
+    img: "Beans with Egg Platter.webp",
+    en: {
+      title: "Beans with Egg Platter",
+      description: "The ultimate high-protein fusion combining our rich, slow-simmered beans with freshly scrambled, fluffy farm eggs. Savory, comforting, and perfectly textured to fuel your day."
+    },
+    ar: {
+      title: "صحن فاصوليا مع بيض",
+      description: "مزيج مثالي عالي البروتين يجمع بين الفاصوليا المطبوخة ببطء مع البيض المخفوق الطازج والقوام الهش. شهي، مشبع، ومتناسق القوام ليمدك بالطاقة طوال اليوم."
+    }
+  },
+  {
+    id: "abiar-peas-platter",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-plates",
+    price: 8,
+    kcal: 350,
+    isSpicy: false,
+    img: "Peas Platter.webp",
+    en: {
+      title: "Peas Platter",
+      description: "Sweet tender green peas gently stewed in a rich, fragrant tomato reduction with a touch of garlic and local spices. Vibrant, wholesome, and bursting with natural flavor."
+    },
+    ar: {
+      title: "صحن بازيلاء",
+      description: "بازيلاء خضراء حلوة وطرية مطبوخة بلطف في صلصة الطماطم العطرية الغنية مع لمسة من الثوم والبهارات المحلية. مظهر حيوي، مغذٍ، وينفجر بالنكهة الطبيعية."
+    }
+  },
+  {
+    id: "abiar-peas-with-egg-platter",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-plates",
+    price: 10,
+    kcal: 450,
+    isSpicy: false,
+    img: "Peas with Egg Platter.webp",
+    en: {
+      title: "Peas with Egg Platter",
+      description: "A delicious harmony of sweet green peas mashed and slow-cooked together with fresh scrambled eggs. Soft, flavorful, and perfectly seasoned with aromatic spices for a comforting meal."
+    },
+    ar: {
+      title: "صحن بازيلاء مع بيض",
+      description: "تناغم لذيذ من البازيلاء الخضراء الحلوة المهروسة والمطبوخة مع البيض المخفوق الطازج. قوام ناعم، غني بالنكهة، ومتبل بإتقان بالبهارات العطرية لوجبة دافئة ومشبعة."
+    }
+  },
+  {
+    id: "abiar-falafel-platter",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-plates",
+    price: 9,
+    kcal: 550,
+    isSpicy: false,
+    img: "Falafel Platter.webp",
+    en: {
+      title: "Falafel Platter",
+      description: "An artistic assortment of freshly fried, golden-crisp chickpea falafel patties, crunchy on the outside and fluffy inside. Served with smooth tahini and vibrant local garnishes."
+    },
+    ar: {
+      title: "صحن فلافل",
+      description: "تشكيلة فنية من أقراص الفلافل الذهبية المقرمشة المصنوعة من الحمص، مقرمشة من الخارج وهشة من الداخل. تقدم مع الطحينة الناعمة والمقبلات المحلية الطازجة."
+    }
+  },
+  {
+    id: "abiar-beef-liver-sandwich",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-sandwiches",
+    price: 5,
+    kcal: 380,
+    isSpicy: false,
+    img: "Beef Liver Sandwich.webp",
+    en: {
+      title: "Beef Liver Sandwich",
+      description: "Sizzling, spiced beef liver tucked into a freshly baked, warm Samoli roll. Boldly flavorful, juicy, and packed with traditional spices for a quick, high-energy Madinah street food staple."
+    },
+    ar: {
+      title: "ساندويتش كبدة",
+      description: "كبدة بقري متبلة وساخنة محشوة داخل خبز صامولي طازج ودافئ. نكهة قوية، عصارية، ومليئة بالتوابل التقليدية لتكون وجبة سريعة ومغذية من قلب الشارع المديني."
+    }
+  },
+  {
+    id: "abiar-stir-fried-chicken-sandwich",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-sandwiches",
+    price: 5,
+    kcal: 400,
+    isSpicy: false,
+    img: "Stir-fried Chicken Sandwich.webp",
+    en: {
+      title: "Stir-fried Chicken Sandwich",
+      description: "Savory, slow-simmered shredded chicken packed inside a soft, warm sandwich roll. Perfectly juicy, aromatic, and loaded with rich, authentic Arabic spices for on-the-go satisfaction."
+    },
+    ar: {
+      title: "ساندويتش دجاج مقلقل",
+      description: "دجاج مقلقل طري ومطبوخ ببطء محشو داخل خبز صامولي ناعم ودافئ. عصاري تماماً، عطري، ومليء بالبهارات العربية الأصيلة لوجبة مشبعة وسريعة."
+    }
+  },
+  {
+    id: "abiar-tuna-sandwich",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-sandwiches",
+    price: 3,
+    kcal: 330,
+    isSpicy: false,
+    img: "Tuna Sandwich.webp",
+    en: {
+      title: "Tuna Sandwich",
+      description: "Premium flaked light tuna, seasoned with traditional spices and fresh herbs, layered inside a soft bread roll. A clean, classic, and deeply satisfying seafood sandwich experience."
+    },
+    ar: {
+      title: "ساندويتش تونة",
+      description: "لحم تونة خفيف فاخر متبل بالبهارات التقليدية والأعشاب الطازجة، موزع داخل خبز صامولي ناعم. تجربة سندوتش بحري كلاسيكية ونظيفة ومشبعة تماماً."
+    }
+  },
+  {
+    id: "abiar-tuna-with-cheese-sandwich",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-sandwiches",
+    price: 4,
+    kcal: 410,
+    isSpicy: false,
+    img: "Tuna Sandwich.webp",
+    en: {
+      title: "Tuna with Cheese Sandwich",
+      description: "Our classic seasoned tuna mixture paired with a generous, velvety layer of warm liquid cream cheese. The perfect balance of savory seafood and rich, smooth creaminess in every bite."
+    },
+    ar: {
+      title: "ساندويتش تونة جبن",
+      description: "خلطة التونة الكلاسيكية المتبلة تلتقي بطبقة سخية ومخملية من الجبن الكريمي السائل الدافئ. توازن مثالي بين طعم البحر الشهي والغنى الكريمي الناعم في كل لقمة."
+    }
+  },
+  {
+    id: "abiar-boiled-egg-with-cheese-sandwich",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-sandwiches",
+    price: 3,
+    kcal: 360,
+    isSpicy: false,
+    img: "Boiled Egg with Cheese Sandwich.webp",
+    en: {
+      title: "Boiled Egg with Cheese Sandwich",
+      description: "Perfectly sliced hard-boiled farm eggs layered over a rich, velvety spread of premium liquid cream cheese inside fresh bread. Simple, comforting, and incredibly smooth."
+    },
+    ar: {
+      title: "ساندويتش بيض مسلوق جبن",
+      description: "شرائح مثالية من البيض المسلوق الطازج ممزوجة مع دهن غني ومخملي من الجبن السائل الفاخر داخل الخبز الطازج. وجبة بسيطة، مريحة، وناعمة القوام للغاية."
+    }
+  },
+  {
+    id: "abiar-shakshuka-sandwich",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-sandwiches",
+    price: 3,
+    kcal: 340,
+    isSpicy: false,
+    img: "Shakshuka Sandwich.webp",
+    en: {
+      title: "Shakshuka Sandwich",
+      description: "Traditional scrambled eggs cooked to perfection with fresh tomatoes and onions, packed inside a warm, soft roll. Rich in rustic, aromatic flavors for a timeless breakfast experience."
+    },
+    ar: {
+      title: "ساندويتش شكشوكة",
+      description: "بيض مخفوق تقليدي مطبوخ بإتقان مع الطماطم الطازجة والبصل، محشو داخل خبز دافئ وناعم. غني بالنكهات الريفية العطرية لتجربة إفطار كلاسيكية."
+    }
+  },
+  {
+    id: "abiar-shakshuka-with-cheese-sandwich",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-sandwiches",
+    price: 4,
+    kcal: 420,
+    isSpicy: false,
+    img: "Shakshuka Sandwich.webp",
+    en: {
+      title: "Shakshuka with Cheese Sandwich",
+      description: "Our classic, aromatic tomato and egg shakshuka enhanced with a generous drizzle of rich liquid cream cheese. Perfectly savory, wonderfully smooth, and melting with flavor."
+    },
+    ar: {
+      title: "ساندويتش شكشوكة جبن",
+      description: "شكشوكة البيض والطماطم العطرية الكلاسيكية معززة بلمسة سخية من الجبن السائل الغني. طعم شهي، قوام ناعم للغاية، ونكهة تذوب في الفم."
+    }
+  },
+  {
+    id: "abiar-boiled-egg-sandwich",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-sandwiches",
+    price: 2,
+    kcal: 290,
+    isSpicy: false,
+    img: "Boiled Egg Sandwich.webp",
+    en: {
+      title: "Boiled Egg Sandwich",
+      description: "Pure, clean, and classic sliced hard-boiled farm eggs served inside a freshly baked, warm Samoli roll. A wholesome, high-protein, and wonderfully simple morning staple."
+    },
+    ar: {
+      title: "ساندويتش بيض مسلوق",
+      description: "شرائح بيض مسلوق طازجة، نقية وكلاسيكية، تقدم داخل خبز صامولي دافئ وطازج. وجبة صباحية مغذية، عالية البروتين، ومميزة ببساطتها."
+    }
+  },
+  {
+    id: "abiar-mixed-falafel-sandwich",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-sandwiches",
+    price: 4,
+    kcal: 520,
+    isSpicy: false,
+    img: "Mixed Falafel Sandwich.webp",
+    en: {
+      title: "Mixed Falafel Sandwich",
+      description: "Crispy golden falafel patties crushed and layered inside fresh bread with crunchy french fries, velvety eggplant, and rich tahini. An explosion of textures and rich local flavors."
+    },
+    ar: {
+      title: "ساندويتش فلافل مشكل",
+      description: "أقراص فلافل ذهبية مقرمشة مهروسة وموزعة داخل خبز طازج مع البطاطس المقرمشة، الباذنجان المخملي، والطحينة الغنية. انفجار من القوام المتباين والنكهات المحلية الغنية."
+    }
+  },
+  {
+    id: "abiar-plain-falafel-sandwich",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-sandwiches",
+    price: 3,
+    kcal: 400,
+    isSpicy: false,
+    img: "Plain Falafel Sandwich.webp",
+    en: {
+      title: "Plain Falafel Sandwich",
+      description: "Freshly fried, golden chickpea falafel patties, crispy on the outside and soft inside, paired with smooth tahini and fresh salad in a soft roll. Traditional, clean, and delicious."
+    },
+    ar: {
+      title: "ساندويتش فلافل سادة",
+      description: "أقراص فلافل حمص ذهبية مقلية طازجة، مقرمشة من الخارج وطرية من الداخل، ممزوجة مع الطحينة الناعمة والسلطة الطازجة في خبز ناعم. طعم تقليدي، نظيف، ولذيذ."
+    }
+  },
+  {
+    id: "abiar-cheese-with-fries-sandwich",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-sandwiches",
+    price: 3,
+    kcal: 480,
+    isSpicy: false,
+    img: "Cheese with Fries Sandwich.webp",
+    en: {
+      title: "Cheese with Fries Sandwich",
+      description: "Crunchy, golden-fried potato fries loaded inside a soft, warm bread roll and drenched in velvety premium liquid cream cheese. Irresistibly savory, warm, and comforting."
+    },
+    ar: {
+      title: "ساندويتش جبن بطاطس",
+      description: "بطاطس مقلية ذهبية ومقرمشة محشوة داخل خبز ناعم ودافئ ومغطاة بالكامل بالجبن السائل الفاخر والمخملي. طعم دافئ، شهي، ولا يقاوم."
+    }
+  },
+  {
+    id: "abiar-malais-sandwich",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-sandwiches",
+    price: 3,
+    kcal: 330,
+    isSpicy: false,
+    img: "Malais Sandwich.webp",
+    en: {
+      title: "Malais Sandwich",
+      description: "A soft, warm sandwich roll featuring an ultra-rich, velvety layer of traditional, lightly salted Malais cheese spread. Smooth, deeply savory, and meltingly delicious with every single bite."
+    },
+    ar: {
+      title: "ساندويتش مليس",
+      description: "خبز سندوتش ناعم ودافئ يتميز بطبقة غنية ومخملية للغاية من جبن المليس التقليدي الخفيف الملوحة. قوام ناعم، طعم شهي عميق، ويذوب بلذة في كل لقمة."
+    }
+  },
+  {
+    id: "abiar-malais-with-two-cheeses-sandwich",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-sandwiches",
+    price: 4,
+    kcal: 400,
+    isSpicy: false,
+    img: "Malais with Double Cheeses Sandwich.webp",
+    en: {
+      title: "Malais with Two Cheeses Sandwich",
+      description: "Our signature smooth Malais cheese spread layered alongside two premium complementary cheese varieties inside hot bread. An ultra-rich, gooey, and indulgent cheese lover's dream."
+    },
+    ar: {
+      title: "ساندويتش مليس جبنتين",
+      description: "جبن المليس الكريمي الناعم الخاص بنا مفرود بجانب نوعين إضافيين من الأجبان الفاخرة داخل خبز ساخن. مزيج فائق الغنى والذوبان، وهو الحلم الحقيقي لعشاق الأجبان."
+    }
+  },
+  {
+    id: "abiar-double-cheese-sandwich",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-sandwiches",
+    price: 3,
+    kcal: 370,
+    isSpicy: false,
+    img: "Double Cheese Sandwich.webp",
+    en: {
+      title: "Double Cheese Sandwich",
+      description: "A masterfully melted blend of two distinct, premium local cheese varieties toasted together inside a warm, soft roll. Richly aromatic, gooey, and packed with comforting dairy goodness."
+    },
+    ar: {
+      title: "ساندويتش جبنتين",
+      description: "مزيج ذائب بإتقان من نوعين مختلفين من الأجبان المحلية الفاخرة المحمصة معاً داخل خبز ناعم ودافئ. نكهة عطرية غنية، قوام ذائب، ومليء بطعم الأجبان الدافئ."
+    }
+  },
+  {
+    id: "abiar-shredded-cheese-sandwich",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-sandwiches",
+    price: 2,
+    kcal: 310,
+    isSpicy: false,
+    img: "Shredded Cheese Sandwich.webp",
+    en: {
+      title: "Shredded Cheese Sandwich",
+      description: "Finely grated, premium white cheese distributed evenly inside a freshly baked, light bread roll. Delicate in texture, mildly salty, and beautifully simple for a light, refreshing meal."
+    },
+    ar: {
+      title: "ساندويتش جبنة مبشورة",
+      description: "جبنة بيضاء فاخرة ومبشورة ناعماً وموزعة بالتساوي داخل خبز خفيف وطازج. قوام ناعم، ملوحة خفيفة، وبساطة متناهية لوجبة خفيفة ومنعشة."
+    }
+  },
+  {
+    id: "abiar-cheese-with-jam-sandwich",
+    category: "abiar-al-mashi",
+    section: "abiar-breakfast-sandwiches",
+    price: 2,
+    kcal: 340,
+    isSpicy: false,
+    img: "Cheese with Jam Sandwich.webp",
+    en: {
+      title: "Cheese with Jam Sandwich",
+      description: "A rich square of cream cheese (such as Kiri) with sweet fruit jam, spread inside a warm, freshly baked Samoli roll. Sweet, creamy, and soft."
+    },
+    ar: {
+      title: "ساندويتش جبن مربى",
+      description: "جبن كريمي مربع (مثل كيري) مع مربى الفواكه الحلوة، مفرودان داخل خبز صامولي دافئ وطازج. مزيج حلو وكريمي وناعم."
     }
   }
 ];

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { langAlternates } from "@/lib/seo";
 
 export async function generateMetadata({ params }) {
   const resolvedParams = await params;
@@ -6,7 +7,7 @@ export async function generateMetadata({ params }) {
   return {
     title: isEn ? "Legal Hub — Broast Sara" : "المركز القانوني — بروست سارة | Legal Hub",
     description: isEn ? "Access all Broast Sara legal policies, including food safety, privacy, terms of service, and refund policies." : "الوصول إلى جميع السياسات القانونية لبروست سارة، بما في ذلك سلامة الغذاء، الخصوصية، وشروط الخدمة وسياسة الاسترجاع.",
-    alternates: { canonical: `https://broastsara.com/${resolvedParams.lang}/legal` }
+    alternates: langAlternates(resolvedParams.lang, "/legal")
   };
 }
 
@@ -58,7 +59,7 @@ export default async function LegalHubPage({ params }) {
   };
 
   return (
-    <div className="w-full pt-40 pb-32 px-6 font-helvetica tracking-[-0.05em]" dir={isEn ? "ltr" : "rtl"}>
+    <div className="w-full pt-40 pb-32 px-6 font-helvetica tracking-body" dir={isEn ? "ltr" : "rtl"}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <div className="max-w-6xl mx-auto text-center md:text-start">
         <header className="text-center mb-16">

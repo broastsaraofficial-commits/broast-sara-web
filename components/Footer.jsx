@@ -9,7 +9,7 @@ export default function Footer() {
   const lang = isEn ? 'en' : 'ar';
 
   return (
-    <footer className="relative w-full py-16 px-6 bg-black/20 backdrop-blur-xl border-t border-white/10 z-[50] mt-32 font-helvetica tracking-[-0.05em]" dir={isEn ? "ltr" : "rtl"}>
+    <footer className="relative w-full py-16 px-6 bg-black/20 backdrop-blur-xl border-t border-white/10 z-[50] mt-32 font-helvetica tracking-body" dir={isEn ? "ltr" : "rtl"}>
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 text-center md:text-start">
 
         <div className="flex flex-col gap-4 items-center md:items-start">

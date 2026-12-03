@@ -3,6 +3,8 @@ import Link from "next/link";
 import Image from "next/image";
 import { blogPosts, AUTHORS, CATEGORIES } from "../../../../constants/blogData";
 import { renderInline, renderContentBlock } from "../../../../lib/renderContent";
+import { withRiyal } from "../../../../lib/riyal";
+import { langAlternates } from "@/lib/seo";
 
 export function generateStaticParams() {
   const params = [];
@@ -20,7 +22,7 @@ export async function generateMetadata({ params }) {
 
   if (!post) return { title: 'Post Not Found' };
 
-  const title = isEn ? `${post.en.title} | Broast Sara Blog` : `${post.ar.title} | مدونة بروست سارة`;
+  const title = isEn ? post.en.title : post.ar.title;
   const description = isEn ? post.en.description : post.ar.description;
   const canonicalUrl = `https://broastsara.com/${resolvedParams.lang}/blog/${resolvedParams.slug}`;
 
@@ -28,7 +30,7 @@ export async function generateMetadata({ params }) {
     title,
     description,
     keywords: isEn ? post.en.keywords : post.ar.keywords,
-    alternates: { canonical: canonicalUrl },
+    alternates: langAlternates(resolvedParams.lang, `/blog/${resolvedParams.slug}`),
     openGraph: {
       title,
       description,
@@ -125,7 +127,7 @@ export default async function BlogPost({ params }) {
 
   return (
     <>
-      <main className="min-h-screen pt-40 pb-32 px-0 md:px-6 relative z-10 font-helvetica tracking-[-0.05em]" dir={isEn ? "ltr" : "rtl"}>
+      <main className="min-h-screen pt-40 pb-32 px-0 md:px-6 relative z-10 font-helvetica tracking-body" dir={isEn ? "ltr" : "rtl"}>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd) }} />
 
@@ -162,8 +164,8 @@ export default async function BlogPost({ params }) {
             </header>
 
             {t.snippet && (
-              <div className="mb-10 p-6 bg-white/5 border border-[#FFD700]/30 rounded-2xl italic text-white/90 text-lg md:text-xl leading-relaxed font-helvetica tracking-[-0.05em]">
-                {t.snippet}
+              <div className="mb-10 p-6 bg-white/5 border border-[#FFD700]/30 rounded-2xl italic text-white/90 text-lg md:text-xl leading-relaxed font-helvetica tracking-body">
+                {withRiyal(t.snippet)}
               </div>
             )}
 
@@ -174,7 +176,7 @@ export default async function BlogPost({ params }) {
                 ? t.sections.map((section, index) => (
                     <div key={index}>
                       <h2 className="text-2xl md:text-3xl text-[#FFD700] mt-6 font-instrument tracking-normal">{section.h2}</h2>
-                      <p className="text-lg md:text-xl text-white leading-relaxed font-helvetica tracking-[-0.05em] mt-2 whitespace-pre-line">{section.body}</p>
+                      <p className="text-lg md:text-xl text-white leading-relaxed font-helvetica tracking-body mt-2 whitespace-pre-line">{withRiyal(section.body)}</p>
                     </div>
                   ))
                 : null}
@@ -185,7 +187,7 @@ export default async function BlogPost({ params }) {
                 <h2 className="text-xl text-[#FFD700] mb-3 font-instrument tracking-normal">
                   {isEn ? `About the Author: ${authorData.name}` : `عن الكاتب: ${authorData.name}`}
                 </h2>
-                <p className="text-base md:text-lg text-white leading-relaxed font-helvetica tracking-[-0.05em]">
+                <p className="text-base md:text-lg text-white leading-relaxed font-helvetica tracking-body">
                   {authorData.bio}
                 </p>
               </div>
@@ -210,8 +212,8 @@ export default async function BlogPost({ params }) {
                 <div className="flex flex-col gap-6">
                   {t.faqs.map((faq, i) => (
                     <div key={i} className="bg-white/5 p-6 rounded-2xl border border-white/10 text-start">
-                      <h3 className="text-xl text-white mb-3 font-instrument tracking-normal">{faq.q}</h3>
-                      <p className="text-lg text-white leading-relaxed font-helvetica tracking-[-0.05em]">{faq.a}</p>
+                      <h3 className="text-xl text-white mb-3 font-instrument tracking-normal">{withRiyal(faq.q)}</h3>
+                      <p className="text-lg text-white leading-relaxed font-helvetica tracking-body">{withRiyal(faq.a)}</p>
                     </div>
                   ))}
                 </div>
@@ -228,7 +230,7 @@ export default async function BlogPost({ params }) {
                     <h3 className="text-xl text-white group-hover:text-[#FFD700] font-instrument tracking-normal line-clamp-2">
                       {isEn ? rp.en.title : rp.ar.title}
                     </h3>
-                    <p className="text-white text-sm font-helvetica tracking-[-0.05em] line-clamp-3">
+                    <p className="text-white text-sm font-helvetica tracking-body line-clamp-3">
                       {isEn ? rp.en.description : rp.ar.description}
                     </p>
                   </Link>

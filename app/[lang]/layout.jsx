@@ -1,4 +1,5 @@
-import { Cairo, Instrument_Serif } from "next/font/google";
+import { Instrument_Serif } from "next/font/google";
+import localFont from "next/font/local";
 import "../globals.css";
 import { LanguageProvider } from "@/context/LanguageContext";
 import Navbar from "@/components/Navbar";
@@ -9,7 +10,7 @@ import Image from "next/image";
 import Script from "next/script";
 import Link from "next/link";
 
-const cairo = Cairo({ subsets: ["arabic"], weight: ["400", "700", "900"], variable: "--font-cairo", display: "swap" });
+const cairo = localFont({ src: "../../public/font/SA_Hazm_Medium.woff2", weight: "300 700", variable: "--font-cairo", display: "swap" });
 const instrument = Instrument_Serif({ subsets: ["latin"], weight: ["400"], style: ["italic", "normal"], variable: "--font-instrument", display: "swap" });
 
 export async function generateMetadata({ params }) {
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }) {
 
   return {
     title: isAr ? "بروست سارة | أفضل بروست في المدينة المنورة" : "Broast Sara | Best Broast in Madinah",
-    description: isAr ? "دجاج محلي طازج 100% يومياً في 8 فروع" : "100% fresh local chicken daily across 8 branches",
+    description: isAr ? "دجاج محلي طازج 100٪ يومياً في 8 فروع" : "100% fresh local chicken daily across 8 branches",
     metadataBase: new URL('https://broastsara.com'),
     alternates: {
       canonical: `https://broastsara.com/${lang}`,

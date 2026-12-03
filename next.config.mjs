@@ -2,7 +2,7 @@
 const nextConfig = {
   trailingSlash: false,
   poweredByHeader: false,
-  allowedDevOrigins: ['192.168.1.7', '192.168.1.4', '192.168.1.4:3000'],
+  allowedDevOrigins: ['192.168.*.*', '10.*.*.*', '172.*.*.*'],
   images: {
     qualities: [60, 75],
     formats: ['image/avif', 'image/webp'],
@@ -61,7 +61,13 @@ const nextConfig = {
       { source: '/en/blog/best-broast-madinah', destination: '/en/blog/best-broast-in-madinah-broast-sara', permanent: true },
       { source: '/ar/blog/best-broast-madinah', destination: '/ar/blog/best-broast-in-madinah-broast-sara', permanent: true },
 
-      { source: '/blog/best-broast-madinah-2026', destination: '/ar/blog/best-broast-madinah-2026', permanent: true },
+      // Merged into best-broast-restaurants-madinah (Dec 2026)
+      { source: '/blog/best-broast-madinah-2026', destination: '/ar/blog/best-broast-restaurants-madinah', permanent: true },
+      { source: '/ar/blog/best-broast-madinah-2026', destination: '/ar/blog/best-broast-restaurants-madinah', permanent: true },
+      { source: '/en/blog/best-broast-madinah-2026', destination: '/en/blog/best-broast-restaurants-madinah', permanent: true },
+      { source: '/blog/why-locals-prefer-broast-sara', destination: '/ar/blog/best-broast-restaurants-madinah', permanent: true },
+      { source: '/ar/blog/why-locals-prefer-broast-sara', destination: '/ar/blog/best-broast-restaurants-madinah', permanent: true },
+      { source: '/en/blog/why-locals-prefer-broast-sara', destination: '/en/blog/best-broast-restaurants-madinah', permanent: true },
 
       { source: '/blog/fresh-vs-frozen-chicken', destination: '/ar/blog/fresh-vs-frozen-chicken-broast-sara-madinah', permanent: true },
       { source: '/ar/blog/fresh-vs-frozen-chicken', destination: '/ar/blog/fresh-vs-frozen-chicken-broast-sara-madinah', permanent: true },

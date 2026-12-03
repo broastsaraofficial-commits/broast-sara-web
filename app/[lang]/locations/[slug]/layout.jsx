@@ -29,7 +29,7 @@ export async function generateMetadata({ params }) {
 
   // 4. Exact mapping to the SEO Strategy Document requirements
   return {
-    title: `بروست سارة فرع ${branch.ar} | رقم الهاتف، العنوان، أوقات العمل — Broast Sara ${branch.en}`,
+    title: `بروست سارة فرع ${branch.ar} | رقم الهاتف، العنوان، أوقات العمل`,
     description: `بروست سارة فرع ${branch.ar} في المدينة المنورة — أفضل برست وشاورما قريباً منك. عنوان الفرع، رقم الهاتف، أوقات العمل وخدمة التوصيل المتاحة. اتصل الآن أو اطلب أون لاين.`,
     alternates: {
       canonical: `https://broastsara.com/locations/${slug}`,

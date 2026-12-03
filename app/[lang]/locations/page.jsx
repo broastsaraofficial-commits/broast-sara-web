@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { langAlternates } from "@/lib/seo";
 
 export async function generateMetadata({ params }) {
   const resolvedParams = await params;
@@ -6,7 +7,7 @@ export async function generateMetadata({ params }) {
   return {
     title: isEn ? "Broast Sara Locations | Madinah & Yanbu" : "فروع بروست سارة في المدينة المنورة وينبع",
     description: isEn ? "Find a Broast Sara restaurant near you in Madinah. View driving directions, opening hours, and contact numbers for all 8 fresh local chicken branches." : "ابحث عن أقرب فرع لمطاعم بروست سارة في المدينة المنورة وينبع. تابع أوقات العمل، اتجاهات الخريطة، وأرقام التواصل المباشرة لطلب البروست الطازج والشاورما.",
-    alternates: { canonical: `https://broastsara.com/${resolvedParams.lang}/locations` },
+    alternates: langAlternates(resolvedParams.lang, "/locations"),
            openGraph: {
      title: isEn ? "Broast Sara Locations | Madinah & Yanbu" : "فروع بروست سارة في المدينة المنورة وينبع",
      description: isEn ? "Find a Broast Sara restaurant near you in Madinah. View driving directions, opening hours, and contact numbers for all 8 fresh local chicken branches." : "ابحث عن أقرب فرع لمطاعم بروست سارة في المدينة المنورة وينبع. تابع أوقات العمل، اتجاهات الخريطة، وأرقام التواصل المباشرة لطلب البروست الطازج والشاورما.",
@@ -24,6 +25,7 @@ const dict = {
     openNow: "مفتوح الآن",
     closedNow: "مغلق الآن",
     orderBtn: "طلب عبر الواتساب",
+    callBtn: "اتصل بالفرع",
     hsBtn: "هنقرستيشن",
     pageBtn: "خريطة الفرع"
   },
@@ -33,6 +35,7 @@ const dict = {
     openNow: "Open Now",
     closedNow: "Closed Now",
     orderBtn: "Order via WhatsApp",
+    callBtn: "Call Branch",
     hsBtn: "HungerStation",
     pageBtn: "View Branch Map"
   }
@@ -148,7 +151,7 @@ export default async function LocationsIndexPage({ params }) {
                     )}
                   </h2>
 
-                  <div className="flex flex-col md:flex-row items-start gap-2 md:gap-6 text-lg text-white mb-8 font-helvetica tracking-[-0.05em]">
+                  <div className="flex flex-col md:flex-row items-start gap-2 md:gap-6 text-lg text-white mb-8 font-helvetica tracking-body">
                     <span className={`${isOpen ? 'text-[#25D366]' : 'text-[#FFD700]'} font-bold`}>
                       {isOpen ? t.openNow : t.closedNow}
                     </span>
@@ -156,23 +159,28 @@ export default async function LocationsIndexPage({ params }) {
                     <span dir="ltr">{branch.hours}</span>
                   </div>
 
-                  <p className="text-xl text-white leading-relaxed mb-10 max-w-2xl font-helvetica tracking-[-0.05em] text-start">
+                  <p className="text-xl text-white leading-relaxed mb-10 max-w-2xl font-helvetica tracking-body text-start">
                     {b.address}
                   </p>
                 </div>
 
                 <div className="flex flex-col md:flex-row w-full gap-4 items-center">
-                  <Link href={isEn ? `/en/locations/${branch.slug}` : `/ar/locations/${branch.slug}`} className="btn-secondary w-full md:w-auto px-8 py-4 text-lg no-underline text-white font-helvetica tracking-[-0.05em] font-normal flex-1 text-center">
+                  <Link href={isEn ? `/en/locations/${branch.slug}` : `/ar/locations/${branch.slug}`} className="btn-secondary w-full md:w-auto px-8 py-4 text-lg no-underline text-white font-helvetica tracking-body font-normal flex-1 text-center">
                     {t.pageBtn}
                   </Link>
 
                   {branch.hsLink && (
-                    <a href={branch.hsLink} target="_blank" rel="noopener noreferrer" className="bg-[#FFD700] hover:bg-[#FFC000] text-black w-full md:w-auto px-8 py-4 rounded-full text-lg font-normal flex-1 flex items-center justify-center no-underline font-helvetica tracking-[-0.05em] transition-all text-center">
+                    <a href={branch.hsLink} target="_blank" rel="noopener noreferrer" className="bg-[#FFD700] hover:bg-[#FFC000] text-black w-full md:w-auto px-8 py-4 rounded-full text-lg font-normal flex-1 flex items-center justify-center no-underline font-helvetica tracking-body transition-all text-center">
                       {t.hsBtn}
                     </a>
                   )}
 
-                  <a href={`https://wa.me/966${branch.phone.substring(1)}`} target="_blank" rel="noopener noreferrer" className="btn-primary bg-[#25D366] hover:bg-[#1DA851] w-full md:w-auto px-8 py-4 text-lg flex items-center justify-center flex-1 no-underline text-white font-helvetica tracking-[-0.05em] font-normal text-center">
+                  <a href={`tel:+966${branch.phone.substring(1)}`} className="bg-white hover:bg-white/90 text-black w-full md:w-auto px-8 py-4 rounded-full text-lg font-normal flex-1 flex items-center justify-center gap-2 no-underline font-helvetica tracking-body transition-all text-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" className="w-5 h-5 flex-shrink-0 pointer-events-none" aria-hidden="true"><path fillRule="evenodd" d="M1.5 4.5a3 3 0 013-3h1.372c.86 0 1.61.586 1.819 1.42l1.105 4.423a1.875 1.875 0 01-.694 1.955l-1.293.97c-.135.101-.164.249-.126.352a11.285 11.285 0 006.697 6.697c.103.038.25.009.352-.126l.97-1.293a1.875 1.875 0 011.955-.694l4.423 1.105c.834.209 1.42.959 1.42 1.82V19.5a3 3 0 01-3 3h-2.25C8.552 22.5 1.5 15.448 1.5 6.75V4.5z" clipRule="evenodd" /></svg>
+                    {t.callBtn}
+                  </a>
+
+                  <a href={`https://wa.me/966${branch.phone.substring(1)}`} target="_blank" rel="noopener noreferrer" className="btn-primary bg-[#25D366] hover:bg-[#1DA851] w-full md:w-auto px-8 py-4 text-lg flex items-center justify-center flex-1 no-underline text-white font-helvetica tracking-body font-normal text-center">
                     {t.orderBtn}
                   </a>
                 </div>

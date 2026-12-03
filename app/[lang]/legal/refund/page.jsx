@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { langAlternates } from "@/lib/seo";
 
 export async function generateMetadata({ params }) {
   const resolvedParams = await params;
@@ -8,11 +9,11 @@ export async function generateMetadata({ params }) {
     title: isEn ? "Refund and Cancellation Policy — Broast Sara" : "سياسة الاسترداد والإلغاء — بروست سارة",
     description: isEn
       ? "Broast Sara Madinah's refund and cancellation policy for direct orders, HungerStation orders, and quality complaints."
-      : "سياسة الاسترداد والإلغاء لـBroast Sara في المدينة المنورة للطلبات المباشرة وطلبات HungerStation وشكاوى الجودة.",
-    alternates: { canonical: `https://broastsara.com/${lang}/legal/refund` },
+      : "سياسة الاسترداد والإلغاء لبروست سارة في المدينة المنورة للطلبات المباشرة وطلبات HungerStation وشكاوى الجودة.",
+    alternates: langAlternates(lang, "/legal/refund"),
            openGraph: {
      title: isEn ? "Food Safety Policy — Broast Sara" : "سياسة سلامة الغذاء — بروست سارة",
-     description: isEn ? "Broast Sara's food safety policy explains the HACCP protocols, daily halal sourcing, and hygiene standards behind every meal served in Madinah." : "تشرح سياسة سلامة الغذاء في Broast Sara بروتوكولات HACCP والمصادر الحلال اليومية ومعايير النظافة.",
+     description: isEn ? "Broast Sara's food safety policy explains the HACCP protocols, daily halal sourcing, and hygiene standards behind every meal served in Madinah." : "تشرح سياسة سلامة الغذاء في بروست سارة بروتوكولات HACCP والمصادر الحلال اليومية ومعايير النظافة.",
     url: `https://broastsara.com/${lang}/legal/food-safety`,
      type: 'website',
      images: [{ url: '/broast-sara-logo.webp', width: 1080, height: 1350, alt: isEn ? 'Broast Sara Food Safety' : 'سلامة غذاء بروست سارة' }],
@@ -59,27 +60,27 @@ const dict = {
     sections: [
       {
         h2: "ضمان دقة الطلب والجودة",
-        p: "إذا كان طلبك من Broast Sara غير صحيح أو غير مكتمل أو لا يستوفي معيار الجودة لدينا، بما في ذلك الطعام الذي لا يصل ساخنًا أو طازجًا في التوصيل المباشر، تواصل مع إدارة الفرع فورًا. ستقوم Broast Sara باستبدال الوجبة أو تقديم تعويض كامل. ينطبق هذا الضمان على جميع الطلبات المباشرة المُقدَّمة بالهاتف أو WhatsApp أو الحضور الشخصي في أي من فروعنا الثمانية. للإبلاغ عن مشكلة جودة، تواصل مع الفرع الذي قدمت منه طلبك أو تواصل مع فريقنا على broastsaraofficial@gmail.com أو 0540230888."
+        p: "إذا كان طلبك من بروست سارة غير صحيح أو غير مكتمل أو لا يستوفي معيار الجودة لدينا، بما في ذلك الطعام الذي لا يصل ساخنًا أو طازجًا في التوصيل المباشر، تواصل مع إدارة الفرع فورًا. ستقوم بروست سارة باستبدال الوجبة أو تقديم تعويض كامل. ينطبق هذا الضمان على جميع الطلبات المباشرة المُقدَّمة بالهاتف أو WhatsApp أو الحضور الشخصي في أي من فروعنا الثمانية. للإبلاغ عن مشكلة جودة، تواصل مع الفرع الذي قدمت منه طلبك أو تواصل مع فريقنا على broastsaraofficial@gmail.com أو 0540230888."
       },
       {
         h2: "إلغاء طلب مباشر (هاتف، WhatsApp، أو حضور شخصي)",
-        p: "لأن كل طلب من Broast Sara يُحضَّر طازجًا من دجاج محلي مذبوح يوميًا، يكون الإلغاء ممكنًا فقط في غضون دقيقتين تقريبًا من تأكيد الطلب وقبل بدء التحضير في المطبخ. بمجرد أن يبدأ المطبخ في تحضير طلبك، أو بمجرد مغادرة الطلب للمطعم للتوصيل، يصبح الإلغاء والاسترداد غير ممكنين. ينطبق هذا على جميع الطلبات المباشرة عبر جميع الفروع، بما في ذلك طلبات الليل المتأخر والسحور في رمضان المُقدَّمة لفرع أبيار الماشي على 0530957742. إذا احتجت إلى الإلغاء، تواصل مع الفرع في أقرب وقت ممكن بعد تقديم الطلب."
+        p: "لأن كل طلب من بروست سارة يُحضَّر طازجًا من دجاج محلي مذبوح يوميًا، يكون الإلغاء ممكنًا فقط في غضون دقيقتين تقريبًا من تأكيد الطلب وقبل بدء التحضير في المطبخ. بمجرد أن يبدأ المطبخ في تحضير طلبك، أو بمجرد مغادرة الطلب للمطعم للتوصيل، يصبح الإلغاء والاسترداد غير ممكنين. ينطبق هذا على جميع الطلبات المباشرة عبر جميع الفروع، بما في ذلك طلبات الليل المتأخر والسحور في رمضان المُقدَّمة لفرع أبيار الماشي على 0530957742. إذا احتجت إلى الإلغاء، تواصل مع الفرع في أقرب وقت ممكن بعد تقديم الطلب."
       },
       {
         h2: "الطلبات المُقدَّمة عبر HungerStation",
-        p: "تخضع مطالبات الاسترداد والإلغاء والتأخير في التوصيل للطلبات المُقدَّمة عبر منصة HungerStation لشروط وأحكام HungerStation الخاصة. لتقديم طلب استرداد لطلب HungerStation، تواصل مع دعم عملاء HungerStation مباشرة عبر التطبيق أو قنوات الدعم الخاصة بهم. لا يزال ضمان جودة طعام Broast Sara ينطبق على الوجبة نفسها بصرف النظر عن قناة الطلب. إذا كان الطعام الذي تلقيته لا يستوفي معيار جودتنا، تواصل مع broastsaraofficial@gmail.com أو 0540230888 بالإضافة إلى رفع المسألة مع دعم HungerStation."
+        p: "تخضع مطالبات الاسترداد والإلغاء والتأخير في التوصيل للطلبات المُقدَّمة عبر منصة HungerStation لشروط وأحكام HungerStation الخاصة. لتقديم طلب استرداد لطلب HungerStation، تواصل مع دعم عملاء HungerStation مباشرة عبر التطبيق أو قنوات الدعم الخاصة بهم. لا يزال ضمان جودة طعام بروست سارة ينطبق على الوجبة نفسها بصرف النظر عن قناة الطلب. إذا كان الطعام الذي تلقيته لا يستوفي معيار جودتنا، تواصل مع broastsaraofficial@gmail.com أو 0540230888 بالإضافة إلى رفع المسألة مع دعم HungerStation."
       },
       {
         h2: "كيفية التواصل معنا بشأن مشكلة في الطلب",
-        p: "للإبلاغ عن مشكلة في أي طلب، تواصل مع إدارة الفرع مباشرة في موقع Broast Sara الذي قدمت منه طلبك. موظفو كل فرع هم نقطة الاتصال الأولى للمخاوف المتعلقة بالطلبات غير الصحيحة أو غير المكتملة أو ذات الصلة بالجودة. للشكاوى العامة أو التصعيد، أرسل بريدًا إلكترونيًا إلى broastsaraofficial@gmail.com أو اتصل على 0540230888. لطلبات الليل المتأخر أو سحور رمضان، تواصل مع فرع أبيار الماشي مباشرة على 0530957742 في أي ساعة. عناوين الفروع وأرقام الاتصال لجميع المواقع الثمانية مُدرجة في [صفحة فروع Broast Sara](/ar/locations). معايير سلامة مطبخنا والتزامات الجودة لدينا موثقة في [صفحة سياسة سلامة الغذاء](/ar/legal/food-safety).",
+        p: "للإبلاغ عن مشكلة في أي طلب، تواصل مع إدارة الفرع مباشرة في موقع بروست سارة الذي قدمت منه طلبك. موظفو كل فرع هم نقطة الاتصال الأولى للمخاوف المتعلقة بالطلبات غير الصحيحة أو غير المكتملة أو ذات الصلة بالجودة. للشكاوى العامة أو التصعيد، أرسل بريدًا إلكترونيًا إلى broastsaraofficial@gmail.com أو اتصل على 0540230888. لطلبات الليل المتأخر أو سحور رمضان، تواصل مع فرع أبيار الماشي مباشرة على 0530957742 في أي ساعة. عناوين الفروع وأرقام الاتصال لجميع المواقع الثمانية مُدرجة في [صفحة فروع بروست سارة](/ar/locations). معايير سلامة مطبخنا والتزامات الجودة لدينا موثقة في [صفحة سياسة سلامة الغذاء](/ar/legal/food-safety).",
         links: [
-          { text: "صفحة فروع Broast Sara", href: "/ar/locations" },
+          { text: "صفحة فروع بروست سارة", href: "/ar/locations" },
           { text: "صفحة سياسة سلامة الغذاء", href: "/ar/legal/food-safety" }
         ]
       }
     ],
     footerLinks: {
-      aboutText: "عن Broast Sara",
+      aboutText: "عن بروست سارة",
       aboutHref: "/ar/about",
       homeText: "العودة للرئيسية",
       homeHref: "/ar"
@@ -122,7 +123,7 @@ export default async function RefundPage({ params }) {
   };
 
   return (
-    <div className="w-full pt-40 pb-32 px-0 md:px-6 font-helvetica tracking-[-0.05em]" dir={isEn ? "ltr" : "rtl"}>
+    <div className="w-full pt-40 pb-32 px-0 md:px-6 font-helvetica tracking-body" dir={isEn ? "ltr" : "rtl"}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <div className="w-full max-w-4xl mx-auto liquid-glass p-12 md:p-16">
@@ -141,7 +142,7 @@ export default async function RefundPage({ params }) {
           {t.sections.map((section, i) => (
             <section key={i} className="flex flex-col gap-3">
               <h2 className="text-2xl font-bold text-white font-instrument">{section.h2}</h2>
-              <p className="text-lg text-white leading-relaxed font-helvetica tracking-[-0.05em]">
+              <p className="text-lg text-white leading-relaxed font-helvetica tracking-body">
                 {renderP(section.p)}
               </p>
             </section>
@@ -149,7 +150,7 @@ export default async function RefundPage({ params }) {
         </div>
 
         <div className="mt-12 pt-8 border-t border-white/20 text-white text-start">
-          <p className="text-lg font-helvetica tracking-[-0.05em]">
+          <p className="text-lg font-helvetica tracking-body">
             {isEn ? "Learn more: " : "اعرف المزيد: "}
             <Link href={t.footerLinks.aboutHref} className="text-[#FFD700] hover:underline hover:text-white transition-colors">
               {t.footerLinks.aboutText}

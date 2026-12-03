@@ -1,6 +1,8 @@
 import Link from "next/link";
 import Image from "next/image";
 import { blogPosts } from "../../constants/blogData";
+import { withRiyal } from "../../lib/riyal";
+import { langAlternates } from "@/lib/seo";
 
 export async function generateMetadata({ params }) {
   const resolvedParams = await params;
@@ -9,16 +11,16 @@ export async function generateMetadata({ params }) {
 
   const title = isEn 
     ? "Broast Sara | Best Broast in Madinah | Fresh Chicken Daily" 
-    : "بروست سارة | أفضل بروست في المدينة المنورة | دجاج طازج يومياً";
+    : "بروست سارة | أفضل مطعم بروست في المدينة المنورة | فروج طازج";
   const description = isEn 
     ? "Madinah's most established broast chain. 100% fresh, never-frozen Saudi chicken, daily halal slaughter, 8 branches across Madinah and Yanbu." 
-    : "أعرق سلسلة بروست في المدينة المنورة. دجاج سعودي طازج 100% غير مجمد، ذبح حلال يومي، 8 فروع في المدينة المنورة وينبع.";
+    : "أعرق مطعم بروست في المدينة المنورة. فروج سعودي طازج 100٪ غير مجمد، ذبح حلال يومي، 8 فروع في المدينة المنورة وينبع.";
   const url = `https://broastsara.com/${lang}`;
 
   return {
     title,
     description,
-    alternates: { canonical: url },
+    alternates: langAlternates(lang),
     openGraph: { title, description, url }
   };
 }
@@ -27,11 +29,11 @@ const dict = {
   ar: {
     order: "اطلب الآن", menu: "قائمة الطعام", call: "📞 اتصل بنا",
     title: "أفضل بروست في المدينة المنورة",
-    desc: "أعرق سلسلة بروست في المدينة المنورة. دجاج سعودي محلي طازج 100% لم يتعرض للتجميد قط، يُذبح يدوياً يومياً بالطريقة الإسلامية الحلال، في 8 فروع بالمدينة المنورة وينبع.",
+    desc: "أعرق سلسلة بروست في المدينة المنورة. دجاج سعودي محلي طازج 100٪ لم يتعرض للتجميد قط، يُذبح يدوياً يومياً بالطريقة الإسلامية الحلال، في 8 فروع بالمدينة المنورة وينبع.",
     ratingText: "4.1 من 5 — 1,639 تقييم على خرائط جوجل",
     pillars: [
       { t: "دجاج طازج يومياً", d: "لا نستخدم المجمد أبداً. دجاج عالي الجودة يُذبح يومياً." },
-      { t: "حلال 100% معتمد", d: "نلتزم بدقة بالشريعة الإسلامية ومعايير HACCP." },
+      { t: "حلال 100٪ معتمد", d: "نلتزم بدقة بالشريعة الإسلامية ومعايير HACCP." },
       { t: "خدمة سريعة", d: "وجبتك جاهزة في دقائق ساخنة ومقرمشة." },
       { t: "ثوم سارة الأسطوري", d: "خلطتنا الخاصة التي رسمت ملامح البروست." }
     ],
@@ -39,9 +41,9 @@ const dict = {
       { img: "The Signature Broast.webp", n: "بروست سارة الأصلي", d: "وصفة المدينة الأصيلة. دجاج طازج محلي يُتبل لأكثر من 12 ساعة، مقلي بالضغط ليمنحك قشرة ذهبية مقرمشة من الخارج ولحماً طرياً عصارياً من الداخل." },
       { img: "The Spicy Broast.webp", n: "بروست حراق الحار", d: "نفس الدجاج الطازج وطريقة القلي بالضغط، مع تتبيلة حارة تتصاعد تدريجياً عبر الوجبة بدلاً من أن تُحس على السطح فقط." },
       { img: "The Legendary Shawarma.webp", n: "شاورما صاروخ", d: "تُصنع من نفس الدجاج الطازج المذبوح يومياً المستخدم في البروست. تُقدَّم في خبز ساج طازج محمص مع صلصة الثوم الأسطورية والمخللات." },
-      { img: "The Golden Shrimp.webp", n: "الروبيان الذهبي", d: "روبيان مقلي بالضغط، 15 قطعة، يُقدَّم مع صلصة الثوم الأسطورية — خيار Broast Sara غير الدجاج للمجموعات المختلطة." }
+      { img: "The Golden Shrimp.webp", n: "الروبيان الذهبي", d: "روبيان مقلي بالضغط، 15 قطعة، يُقدَّم مع صلصة الثوم الأسطورية — خيار بروست سارة غير الدجاج للمجموعات المختلطة." }
     ],
-    whyTitle: "لماذا Broast Sara؟",
+    whyTitle: "لماذا بروست سارة؟",
     whyItems: [
       { t: "دجاج طازج لا مجمد", d: "على عكس معظم عمليات البروست في المدينة المنورة، لا يدخل أي دجاج مجمد إلى مطابخنا." },
       { t: "ذبح حلال يومي محلي", d: "وليس دجاجاً حلالاً مجمداً مستورداً قد يكون عمره أسابيع." },
@@ -72,7 +74,7 @@ const dict = {
     ],
     allFaq: "عرض جميع الأسئلة",
     safetyTitle: "سياسة سلامة الغذاء",
-    safetyDesc: "تُطبّق Broast Sara بروتوكولات HACCP (تحليل المخاطر ونقاط التحكم الحرجة) في جميع الفروع الثمانية، مع طهي الدجاج لدرجة حرارة داخلية لا تقل عن 74 درجة مئوية، واعتماد حلال من مركز الحلال السعودي لكل دفعة.",
+    safetyDesc: "تُطبّق بروست سارة بروتوكولات HACCP (تحليل المخاطر ونقاط التحكم الحرجة) في جميع الفروع الثمانية، مع طهي الدجاج لدرجة حرارة داخلية لا تقل عن 74 درجة مئوية، واعتماد حلال من مركز الحلال السعودي لكل دفعة.",
     safetyBtn: "اقرأ سياسة سلامة الغذاء الكاملة"
   },
   en: {
@@ -90,7 +92,7 @@ const dict = {
       { img: "The Signature Broast.webp", n: "Original Broast", price: "19 SAR", d: "Authentic Madinah recipe. Fresh local chicken marinated for over 12 hours, pressure-fried to give you a golden, audibly crunchy crust and juicy, steam-releasing meat inside." },
       { img: "The Spicy Broast.webp", n: "Spicy Haraq Broast", price: "19 SAR", d: "The same fresh chicken and pressure-frying method, with a marinade that builds heat progressively through the meal rather than sitting only on the surface." },
       { img: "The Legendary Shawarma.webp", n: "Sarookh Shawarma", price: "9 SAR", d: "Made from the same fresh daily-slaughtered chicken as the broast. Served in toasted Saj bread with Legendary Garlic Thoum Sauce and pickles." },
-      { img: "The Golden Shrimp.webp", n: "Golden Shrimp", price: "25 SAR (15 pieces)", d: "Golden Shrimp, 15 pieces, pressure-fried and served with Legendary Garlic Thoum Sauce — Broast Sara's non-chicken option for mixed groups." }
+      { img: "The Golden Shrimp.webp", n: "Golden Shrimp", price: "25 SAR (15 pieces)", d: "Golden Shrimp, 15 pieces, pressure-fried and served with Legendary Garlic Thoum Sauce, Broast Sara's non-chicken option for mixed groups." }
     ],
     whyTitle: "Why Broast Sara",
     whyItems: [
@@ -195,14 +197,14 @@ export default async function HomePage({ params }) {
       <section className="relative w-full min-h-[85vh] flex flex-col items-center justify-center text-center px-6 mb-32 overflow-hidden">
         <div className="max-w-5xl z-10 text-center">
           <h1 className="mb-8 text-5xl md:text-8xl font-bold text-white font-instrument">{t.title}</h1>
-          <p className="text-xl md:text-2xl max-w-3xl mx-auto mb-6 text-white font-helvetica tracking-[-0.05em] leading-relaxed">{t.desc}</p>
+          <p className="text-xl md:text-2xl max-w-3xl mx-auto mb-6 text-white font-helvetica tracking-body leading-relaxed">{t.desc}</p>
           <div className="flex items-center justify-center gap-2 mb-12 text-white font-helvetica">
             <div className="flex gap-0.5">{starIcon}{starIcon}{starIcon}{starIcon}{starIcon}</div>
             <span className="text-base">{t.ratingText}</span>
           </div>
           <div className="flex flex-wrap justify-center gap-6">
-            <Link href={isAr ? "/ar/order" : "/en/order"} className="btn-primary !bg-[#971111] font-helvetica tracking-[-0.05em]">{t.order}</Link>
-            <Link href={isAr ? "/ar/menu" : "/en/menu"} className="btn-secondary liquid-glass font-helvetica tracking-[-0.05em]">{t.menu}</Link>
+            <Link href={isAr ? "/ar/order" : "/en/order"} className="btn-primary !bg-[#971111] font-helvetica tracking-body">{t.order}</Link>
+            <Link href={isAr ? "/ar/menu" : "/en/menu"} className="btn-secondary liquid-glass font-helvetica tracking-body">{t.menu}</Link>
           </div>
         </div>
       </section>
@@ -213,7 +215,7 @@ export default async function HomePage({ params }) {
           <div key={i} className="bg-black/20 backdrop-blur-xl border border-white/30 rounded-[40px] p-10 text-center flex flex-col items-center">
             <div className="mb-6">{tickIcon}</div>
             <h2 className="text-white text-2xl mb-4 font-bold font-instrument">{p.t}</h2>
-            <p className="text-lg text-white font-helvetica tracking-[-0.05em] leading-relaxed lowercase">{p.d}</p>
+            <p className="text-lg text-white font-helvetica tracking-body leading-relaxed lowercase">{p.d}</p>
           </div>
         ))}
       </section>
@@ -243,7 +245,7 @@ export default async function HomePage({ params }) {
         </div>
         <div className="p-10 w-full max-w-4xl mx-auto text-white">
           <h3 className="text-3xl md:text-4xl font-bold font-instrument mb-4">{s.n}</h3>
-          <p className="text-xl text-white font-helvetica tracking-[-0.05em] leading-relaxed">{s.d}</p>
+          <p className="text-xl text-white font-helvetica tracking-body leading-relaxed">{s.d}</p>
         </div>
       </Link>
     ))}
@@ -257,12 +259,12 @@ export default async function HomePage({ params }) {
           {t.whyItems.map((item, i) => (
             <div key={i} className="bg-black/20 backdrop-blur-xl border border-white/30 rounded-[40px] p-8 text-center">
               <h3 className="text-white text-xl mb-3 font-bold font-instrument">{item.t}</h3>
-              <p className="text-white font-helvetica tracking-[-0.05em] leading-relaxed">{item.d}</p>
+              <p className="text-white font-helvetica tracking-body leading-relaxed">{item.d}</p>
             </div>
           ))}
         </div>
         <div className="flex justify-center">
-          <Link href={isAr ? "/ar/blog/best-broast-restaurants-madinah" : "/en/blog/best-broast-restaurants-madinah"} className="btn-secondary font-helvetica tracking-[-0.05em]">{t.whyCta}</Link>
+          <Link href={isAr ? "/ar/blog/best-broast-restaurants-madinah" : "/en/blog/best-broast-restaurants-madinah"} className="btn-secondary font-helvetica tracking-body">{t.whyCta}</Link>
         </div>
       </section>
 
@@ -277,9 +279,9 @@ export default async function HomePage({ params }) {
                   {displayDate}
                 </div>
                 <h3 className="text-2xl text-white font-bold mb-4 font-instrument">{post.title}</h3>
-                <p className="text-white font-helvetica tracking-[-0.05em] leading-relaxed mb-8">{post.desc}</p>
+                <p className="text-white font-helvetica tracking-body leading-relaxed mb-8">{post.desc}</p>
               </div>
-               <Link href={isAr ? `/ar/blog/${post.slug}` : `/en/blog/${post.slug}`} className="text-[#FFD700] font-normal font-helvetica tracking-[-0.05em] hover:text-white transition-colors flex items-center gap-2">
+               <Link href={isAr ? `/ar/blog/${post.slug}` : `/en/blog/${post.slug}`} className="text-[#FFD700] font-normal font-helvetica tracking-body hover:text-white transition-colors flex items-center gap-2">
                 {t.readStory}
               </Link>
             </div>
@@ -296,7 +298,7 @@ export default async function HomePage({ params }) {
               {t.branches.map((b, i) => (
                 <Link key={i} href={isAr ? `/ar/locations/${b.slug}` : `/en/locations/${b.slug}`} className="text-white hover:text-[#E31837] text-lg font-bold no-underline flex items-center gap-3 justify-start">
                   {shopIcon}
-                  <span className="font-helvetica tracking-[-0.05em] flex items-center gap-2">
+                  <span className="font-helvetica tracking-body flex items-center gap-2">
                     {b.name}
                     {b.badge && (
                       <span className="text-xs bg-[#971111] text-white px-2 py-0.5 rounded-full font-bold">{b.badge}</span>
@@ -305,7 +307,7 @@ export default async function HomePage({ params }) {
                 </Link>
               ))}
             </div>
-            <Link href={isAr ? "/ar/locations" : "/en/locations"} className="btn-secondary font-helvetica tracking-[-0.05em]">{t.allBranches}</Link>
+            <Link href={isAr ? "/ar/locations" : "/en/locations"} className="btn-secondary font-helvetica tracking-body">{t.allBranches}</Link>
           </div>
           <div className="w-full h-80 md:h-[450px] border-t border-white/20">
             <iframe title={isAr ? "خريطة فروع بروست سارة" : "Broast Sara Locations Map"} width="100%" height="100%" src="https://maps.google.com/maps?q=Broast+Sara+Madinah&t=&z=12&ie=UTF8&iwloc=&output=embed" style={{ border: 0 }} allowFullScreen loading="lazy"></iframe>
@@ -319,21 +321,21 @@ export default async function HomePage({ params }) {
         <div className="flex flex-col gap-8">
           {t.faqs.map((f, i) => (
             <div key={i} className="border-b border-white/10 pb-6 text-white text-center">
-              <h3 className="text-2xl font-bold mb-3 font-instrument">{f.q}</h3>
-              <p className="text-lg text-white font-helvetica tracking-[-0.05em] leading-relaxed">{f.a}</p>
+              <h3 className="text-2xl font-bold mb-3 font-instrument">{withRiyal(f.q)}</h3>
+              <p className="text-lg text-white font-helvetica tracking-body leading-relaxed">{withRiyal(f.a)}</p>
             </div>
           ))}
         </div>
         <div className="mt-12 flex justify-center">
-          <Link href={isAr ? "/ar/faq" : "/en/faq"} className="btn-secondary font-helvetica tracking-[-0.05em]">{t.allFaq}</Link>
+          <Link href={isAr ? "/ar/faq" : "/en/faq"} className="btn-secondary font-helvetica tracking-body">{t.allFaq}</Link>
         </div>
       </section>
 
       {/* SECTION 6: SAFETY */}
       <section className="w-full px-6 mb-32 max-w-5xl mx-auto bg-black/20 backdrop-blur-xl border border-white/30 rounded-[40px] p-12 md:p-16 text-center text-white">
         <h2 className="text-4xl md:text-6xl mb-8 text-[#FFD700] font-bold font-instrument">{t.safetyTitle}</h2>
-        <p className="text-xl text-white font-helvetica tracking-[-0.05em] max-w-3xl mx-auto mb-10 leading-relaxed">{t.safetyDesc}</p>
-        <Link href={isAr ? "/ar/legal/food-safety" : "/en/legal/food-safety"} className="btn-secondary font-helvetica tracking-[-0.05em]">{t.safetyBtn}</Link>
+        <p className="text-xl text-white font-helvetica tracking-body max-w-3xl mx-auto mb-10 leading-relaxed">{t.safetyDesc}</p>
+        <Link href={isAr ? "/ar/legal/food-safety" : "/en/legal/food-safety"} className="btn-secondary font-helvetica tracking-body">{t.safetyBtn}</Link>
       </section>
     </main>
   );

@@ -2,6 +2,11 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ENGLISH BODY LETTER-SPACING: change only this number.
+   More negative = tighter (old value was -0.05em). 0em = normal. */
+:root { --body-tracking: -0.01em; }
+html[lang="ar"] { --body-tracking: normal; }
+
 @layer base {
   /* 1. Standardize Helvetica for all body text by default */
   body,
@@ -11,7 +16,7 @@
   li,
   button {
     font-family: 'Helvetica', 'Arial', sans-serif;
-    letter-spacing: -0.05em;
+    letter-spacing: var(--body-tracking);
     font-weight: 400;
     color: #FFFFFF;
   }
@@ -34,12 +39,34 @@
   html[lang="ar"] p,
   html[lang="ar"] span,
   html[lang="ar"] a,
+  html[lang="ar"] li,
+  html[lang="ar"] button,
   html[lang="ar"] h1,
   html[lang="ar"] h2,
-  html[lang="ar"] h3 {
-    font-family: var(--font-cairo), sans-serif;
+  html[lang="ar"] h3,
+  html[lang="ar"] h4,
+  html[lang="ar"] h5,
+  html[lang="ar"] h6,
+  html[lang="ar"] .font-instrument,
+  html[lang="ar"] .font-helvetica {
+    font-family: var(--font-cairo), 'Helvetica', 'Arial', sans-serif;
     letter-spacing: normal;
+    font-synthesis: none;
   }
+
+  /* 3b. English text a little larger on PC (scales text-xs … text-2xl only). Change 1.1 to 1.05 or 1.15 if needed. */
+  :root {
+    --text-scale: 1;
+  }
+  @media (min-width: 1024px) {
+    html[lang="en"] {
+      --text-scale: 1.20;
+    }
+    html[lang="en"] body {
+      font-size: calc(1rem * var(--text-scale));
+    }
+  }
+
 
   /* 4. FIX: Enforce 400 weight on English headings to prevent faux-bold conflict */
   html[lang="en"] h1,
@@ -67,3 +94,17 @@
     @apply border border-white/30 bg-white/5 text-white px-10 py-4 rounded-full transition-colors hover:bg-white/10 inline-flex items-center justify-center font-normal;
   }
 }
+
+/* Saudi Riyal symbol (see lib/riyal.jsx). Kept outside @layer so it is never purged. */
+.riyal {
+  display: inline-block;
+  width: 0.72em;
+  height: 0.8em;
+  vertical-align: -0.04em;
+  background-color: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 670'%3E%3Cpath fill='%23000' fill-rule='evenodd' d='M353.5 664.4C355.6 646.0 362.8 618.6 369.7 602.3L373.5 593.5L398.5 588.2C412.3 585.3 463.2 574.4 511.8 564.1L600.1 545.4L599.4 550.9C597.3 568.8 591.1 593.2 584.0 611.1C581.8 616.7 579.8 621.5 579.7 621.7C579.5 621.8 529.7 632.5 469.0 645.4C408.2 658.3 357.2 669.2 355.7 669.5L352.8 670.3L353.5 664.4ZM0.0 617.6C0.0 614.7 4.1 592.6 6.0 584.7C8.7 573.9 11.4 565.7 16.2 553.3L20.1 543.1L25.3 542.0C28.2 541.3 71.2 532.2 121.0 521.6L211.5 502.4L211.8 457.2C211.9 432.3 211.7 412.0 211.3 412.0C210.8 412.0 170.8 420.4 122.3 430.7C73.7 441.0 33.8 449.2 33.6 448.9C32.8 448.1 36.1 428.5 39.1 416.2C42.2 403.4 47.3 387.9 51.4 378.5C53.1 374.7 54.6 372.9 56.2 372.5C57.5 372.2 92.5 364.8 134.0 356.0C175.5 347.2 210.1 339.8 210.8 339.5C211.7 339.2 212.0 310.0 212.0 198.4L212.0 57.8L227.8 42.1C243.7 26.1 257.7 14.9 273.4 5.3L282.0 0.0L282.0 162.0C282.0 290.9 282.3 324.0 283.2 324.0C283.9 324.0 299.9 320.8 318.8 316.8L353.0 309.5L353.0 201.8L353.0 94.0L360.9 85.2C370.4 74.6 382.3 63.7 394.9 54.1C404.7 46.7 421.2 36.0 423.0 36.0C423.7 36.0 424.0 78.8 424.0 165.1L424.0 294.2L427.8 293.5C429.8 293.1 469.3 284.8 515.5 275.0C561.7 265.2 599.6 257.3 599.8 257.5C600.4 258.1 597.0 279.0 594.5 289.5C591.8 301.2 586.0 318.9 582.1 327.5L579.3 333.6L543.4 341.2C523.7 345.4 488.7 352.8 465.8 357.7L424.0 366.5L424.0 402.6L424.0 438.6L495.8 423.4C535.2 415.0 574.9 406.6 583.8 404.7L600.2 401.2L599.5 405.9C596.4 428.6 591.8 447.0 584.5 465.8L579.8 477.7L467.7 501.5C406.0 514.6 354.9 525.5 354.2 525.7C353.3 526.1 353.0 511.4 353.0 454.1C353.0 397.1 352.7 382.0 351.8 382.0C351.1 382.1 335.2 385.4 316.5 389.4L282.5 396.6L282.0 441.6L281.5 486.6L278.9 491.5C274.0 500.8 237.8 553.5 232.7 558.8C226.3 565.4 217.7 571.2 210.5 573.9C205.9 575.6 4.7 619.0 1.2 619.0C0.5 619.0 0.0 618.4 0.0 617.6Z'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 600 670'%3E%3Cpath fill='%23000' fill-rule='evenodd' d='M353.5 664.4C355.6 646.0 362.8 618.6 369.7 602.3L373.5 593.5L398.5 588.2C412.3 585.3 463.2 574.4 511.8 564.1L600.1 545.4L599.4 550.9C597.3 568.8 591.1 593.2 584.0 611.1C581.8 616.7 579.8 621.5 579.7 621.7C579.5 621.8 529.7 632.5 469.0 645.4C408.2 658.3 357.2 669.2 355.7 669.5L352.8 670.3L353.5 664.4ZM0.0 617.6C0.0 614.7 4.1 592.6 6.0 584.7C8.7 573.9 11.4 565.7 16.2 553.3L20.1 543.1L25.3 542.0C28.2 541.3 71.2 532.2 121.0 521.6L211.5 502.4L211.8 457.2C211.9 432.3 211.7 412.0 211.3 412.0C210.8 412.0 170.8 420.4 122.3 430.7C73.7 441.0 33.8 449.2 33.6 448.9C32.8 448.1 36.1 428.5 39.1 416.2C42.2 403.4 47.3 387.9 51.4 378.5C53.1 374.7 54.6 372.9 56.2 372.5C57.5 372.2 92.5 364.8 134.0 356.0C175.5 347.2 210.1 339.8 210.8 339.5C211.7 339.2 212.0 310.0 212.0 198.4L212.0 57.8L227.8 42.1C243.7 26.1 257.7 14.9 273.4 5.3L282.0 0.0L282.0 162.0C282.0 290.9 282.3 324.0 283.2 324.0C283.9 324.0 299.9 320.8 318.8 316.8L353.0 309.5L353.0 201.8L353.0 94.0L360.9 85.2C370.4 74.6 382.3 63.7 394.9 54.1C404.7 46.7 421.2 36.0 423.0 36.0C423.7 36.0 424.0 78.8 424.0 165.1L424.0 294.2L427.8 293.5C429.8 293.1 469.3 284.8 515.5 275.0C561.7 265.2 599.6 257.3 599.8 257.5C600.4 258.1 597.0 279.0 594.5 289.5C591.8 301.2 586.0 318.9 582.1 327.5L579.3 333.6L543.4 341.2C523.7 345.4 488.7 352.8 465.8 357.7L424.0 366.5L424.0 402.6L424.0 438.6L495.8 423.4C535.2 415.0 574.9 406.6 583.8 404.7L600.2 401.2L599.5 405.9C596.4 428.6 591.8 447.0 584.5 465.8L579.8 477.7L467.7 501.5C406.0 514.6 354.9 525.5 354.2 525.7C353.3 526.1 353.0 511.4 353.0 454.1C353.0 397.1 352.7 382.0 351.8 382.0C351.1 382.1 335.2 385.4 316.5 389.4L282.5 396.6L282.0 441.6L281.5 486.6L278.9 491.5C274.0 500.8 237.8 553.5 232.7 558.8C226.3 565.4 217.7 571.2 210.5 573.9C205.9 575.6 4.7 619.0 1.2 619.0C0.5 619.0 0.0 618.4 0.0 617.6Z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+/* Hazm font has a very narrow space, so add a little gap after the riyal symbol on Arabic pages */
+html[lang="ar"] .riyal { margin-inline-end: 0.18em; }

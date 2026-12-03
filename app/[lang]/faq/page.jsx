@@ -1,6 +1,8 @@
 import Link from "next/link";
+import { langAlternates } from "@/lib/seo";
 // IMPORT EXTERNAL DATA
 import { faqDict } from "../../../constants/faqData";
+import { withRiyal } from "../../../lib/riyal";
 
 // 1. ADDED: Bilingual Metadata Generation
 export async function generateMetadata({ params }) {
@@ -9,7 +11,7 @@ export async function generateMetadata({ params }) {
   return {
     title: isEn ? "Frequently Asked Questions | Broast Sara" : "الأسئلة الشائعة | بروست سارة",
     description: isEn ? "Your comprehensive guide to Broast Sara branches in Madinah, opening hours, menu, and food safety standards." : "دليلك الشامل لجميع الأسئلة حول فروع بروست سارة في المدينة المنورة، أوقات العمل، قائمة الطعام، ومعايير سلامة الغذاء.",
-    alternates: { canonical: `https://broastsara.com/${resolvedParams.lang}/faq` },
+    alternates: langAlternates(resolvedParams.lang, "/faq"),
     openGraph: {
      title: isEn ? "Frequently Asked Questions | Broast Sara" : "الأسئلة الشائعة | بروست سارة",
      description: isEn ? "Your comprehensive guide to Broast Sara branches in Madinah, opening hours, menu, and food safety standards." : "دليلك الشامل لجميع الأسئلة حول فروع بروست سارة في المدينة المنورة، أوقات العمل، قائمة الطعام، ومعايير سلامة الغذاء.",
@@ -43,7 +45,7 @@ export default async function FAQPage({ params }) {
 
   return (
     // 4. LTR/RTL Logic for Punctuation and Typography Stack
-    <main className="min-h-screen pt-40 pb-24 px-6 font-helvetica tracking-[-0.05em]" dir={isEn ? "ltr" : "rtl"}>
+    <main className="min-h-screen pt-40 pb-24 px-6 font-helvetica tracking-body" dir={isEn ? "ltr" : "rtl"}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -73,10 +75,10 @@ export default async function FAQPage({ params }) {
                   // 6. liquid-glass styling maintained
                   <div key={i} className="liquid-glass p-10 md:p-16 border-white/10 hover:bg-white/5 transition-all text-center md:text-start">
                     <h3 className="text-2xl md:text-3xl text-[#FFD700] mb-6 font-bold font-instrument">
-                      {faq.q}
+                      {withRiyal(faq.q)}
                     </h3>
-                    <p className="text-white text-lg md:text-xl leading-relaxed max-w-full font-normal font-helvetica tracking-[-0.05em]">
-                      {faq.a}
+                    <p className="text-white text-lg md:text-xl leading-relaxed max-w-full font-normal font-helvetica tracking-body">
+                      {withRiyal(faq.a)}
                     </p>
                   </div>
                 ))}

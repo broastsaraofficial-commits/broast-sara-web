@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { langAlternates } from "@/lib/seo";
 
 export async function generateMetadata({ params }) {
   const resolvedParams = await params;
@@ -8,11 +9,11 @@ export async function generateMetadata({ params }) {
     title: isEn ? "Food Safety Policy — Broast Sara" : "سياسة سلامة الغذاء — بروست سارة",
     description: isEn
       ? "Broast Sara's food safety policy explains the HACCP protocols, daily halal sourcing, and hygiene standards behind every meal served in Madinah."
-      : "تشرح سياسة سلامة الغذاء في Broast Sara بروتوكولات HACCP والمصادر الحلال اليومية ومعايير النظافة خلف كل وجبة تُقدَّم في المدينة المنورة.",
-    alternates: { canonical: `https://broastsara.com/${lang}/legal/food-safety` },
+      : "تشرح سياسة سلامة الغذاء في بروست سارة بروتوكولات HACCP والمصادر الحلال اليومية ومعايير النظافة خلف كل وجبة تُقدَّم في المدينة المنورة.",
+    alternates: langAlternates(lang, "/legal/food-safety"),
        openGraph: {
      title: isEn ? "Food Safety Policy — Broast Sara" : "سياسة سلامة الغذاء — بروست سارة",
-     description: isEn ? "Broast Sara's food safety policy explains the HACCP protocols, daily halal sourcing, and hygiene standards behind every meal served in Madinah." : "تشرح سياسة سلامة الغذاء في Broast Sara بروتوكولات HACCP والمصادر الحلال اليومية ومعايير النظافة.",
+     description: isEn ? "Broast Sara's food safety policy explains the HACCP protocols, daily halal sourcing, and hygiene standards behind every meal served in Madinah." : "تشرح سياسة سلامة الغذاء في بروست سارة بروتوكولات HACCP والمصادر الحلال اليومية ومعايير النظافة.",
      url: `https://broastsara.com/${lang}/legal/food-safety`,
     type: 'website',
      images: [{ url: '/broast-sara-logo.webp', width: 1080, height: 1350, alt: isEn ? 'Broast Sara Food Safety' : 'سلامة غذاء بروست سارة' }],
@@ -79,11 +80,11 @@ const dict = {
     sections: [
       {
         h2: "التزامنا بسلامة الغذاء في المدينة المنورة",
-        p: "تمتلك Broast Sara 8 فروع، 7 منها في المدينة المنورة وواحد في ينبع، في مدينة تستقبل ملايين معتمري العمرة والحج سنوياً. يُطبّق كل فرع بروتوكولات HACCP (تحليل المخاطر ونقاط التحكم الحرجة) على كامل سلسلة التحضير، من الاستلام إلى التقديم. كل دجاجة تُقدَّم معتمدة حلال وفق معايير مركز الحلال السعودي، مع توثيق يُصدر لكل دفعة. تُحدد هذه السياسة المعايير المحددة والقابلة للتحقق التي تحكم سلامة الغذاء في كل فرع من فروع Broast Sara."
+        p: "تمتلك بروست سارة 8 فروع، 7 منها في المدينة المنورة وواحد في ينبع، في مدينة تستقبل ملايين معتمري العمرة والحج سنوياً. يُطبّق كل فرع بروتوكولات HACCP (تحليل المخاطر ونقاط التحكم الحرجة) على كامل سلسلة التحضير، من الاستلام إلى التقديم. كل دجاجة تُقدَّم معتمدة حلال وفق معايير مركز الحلال السعودي، مع توثيق يُصدر لكل دفعة. تُحدد هذه السياسة المعايير المحددة والقابلة للتحقق التي تحكم سلامة الغذاء في كل فرع من فروع بروست سارة."
       },
       {
         h2: "الدجاج الحلال الطازج اليومي: معيار سلسلة التوريد",
-        p: "كل دجاجة تُقدَّم في Broast Sara مصدرها مزرعة سعودية محلية وتُذبح يدوياً يوميًا بالطريقة الإسلامية الحلال، مع شهادات مطابقة رسمية من مركز الحلال السعودي تُصدر لكل دفعة. يُسلَّم الدجاج طازجًا إلى مطبخ الفرع ويُطهى في نفس اليوم. ولم يتعرض للتجميد قط في أي نقطة من سلسلة التوريد. يهم هذا تقنيًا لأن التجميد يُمزق جدران خلايا العضلات عبر تكوين بلورات جليدية، مما يُسبب فقدان الدجاج للرطوبة أثناء الذوبان. تلك الرطوبة المفقودة لا يمكن استعادتها، مما يُضعف ضغط البخار الداخلي أثناء القلي بالضغط وينتج نتيجة أجف. يحتفظ الدجاج الطازج بكامل رطوبته الخلوية، مما يتيح لعملية التتبيل لـ12 ساعة والقلي بالضغط أن تؤديا وظيفتهما كما صُمِّمتا. يُوثّق [منشور هل البروست حلال في المدينة المنورة](/ar/blog/is-broast-halal-madinah) إطار الامتثال الحلال الكامل، ويتناول [منشور الدجاج الطازج مقابل المجمد](/ar/blog/fresh-vs-frozen-chicken-broast-sara-madinah) العلم الخلوي بمزيد من التفصيل.",
+        p: "كل دجاجة تُقدَّم في بروست سارة مصدرها مزرعة سعودية محلية وتُذبح يدوياً يوميًا بالطريقة الإسلامية الحلال، مع شهادات مطابقة رسمية من مركز الحلال السعودي تُصدر لكل دفعة. يُسلَّم الدجاج طازجًا إلى مطبخ الفرع ويُطهى في نفس اليوم. ولم يتعرض للتجميد قط في أي نقطة من سلسلة التوريد. يهم هذا تقنيًا لأن التجميد يُمزق جدران خلايا العضلات عبر تكوين بلورات جليدية، مما يُسبب فقدان الدجاج للرطوبة أثناء الذوبان. تلك الرطوبة المفقودة لا يمكن استعادتها، مما يُضعف ضغط البخار الداخلي أثناء القلي بالضغط وينتج نتيجة أجف. يحتفظ الدجاج الطازج بكامل رطوبته الخلوية، مما يتيح لعملية التتبيل لـ12 ساعة والقلي بالضغط أن تؤديا وظيفتهما كما صُمِّمتا. يُوثّق [منشور هل البروست حلال في المدينة المنورة](/ar/blog/is-broast-halal-madinah) إطار الامتثال الحلال الكامل، ويتناول [منشور الدجاج الطازج مقابل المجمد](/ar/blog/fresh-vs-frozen-chicken-broast-sara-madinah) العلم الخلوي بمزيد من التفصيل.",
         links: [
           { text: "منشور هل البروست حلال في المدينة المنورة", href: "/ar/blog/is-broast-halal-madinah" },
           { text: "منشور الدجاج الطازج مقابل المجمد", href: "/ar/blog/fresh-vs-frozen-chicken-broast-sara-madinah" }
@@ -91,7 +92,7 @@ const dict = {
       },
       {
         h2: "نقاط التحكم الحرجة لـHACCP المُطبَّقة في كل فرع",
-        p: "HACCP، تحليل المخاطر ونقاط التحكم الحرجة، إطار وقائي لسلامة الغذاء يُحدد كل مرحلة في إعداد الطعام يمكن أن تحدث فيها مخاطرة ويُرسّخ ضوابط موثقة عند كل من تلك النقاط. تُطبّق Broast Sara نقاط التحكم الحرجة التالية في جميع الفروع الثمانية:",
+        p: "HACCP، تحليل المخاطر ونقاط التحكم الحرجة، إطار وقائي لسلامة الغذاء يُحدد كل مرحلة في إعداد الطعام يمكن أن تحدث فيها مخاطرة ويُرسّخ ضوابط موثقة عند كل من تلك النقاط. تُطبّق بروست سارة نقاط التحكم الحرجة التالية في جميع الفروع الثمانية:",
         bullets: [
           "الاستلام: التحقق من درجة حرارة الدجاج الطازج الوارد",
           "التخزين البارد: التبريد فور التسليم، دون أي احتجاز في درجة حرارة الغرفة بين الوصول والتخزين",
@@ -103,23 +104,23 @@ const dict = {
       },
       {
         h2: "تدريب الموظفين على سلامة الغذاء وبروتوكولات نظافة المطبخ",
-        p: "يُكمل جميع موظفي Broast Sara تدريب سلامة الغذاء قبل العمل في أي مطبخ. تُطبَّق بروتوكولات النظافة الشخصية، بما في ذلك إجراءات غسل الأيدي وجداول التعقيم، في كل فرع. خلال موسمي الحج ورمضان، حين يتضاعف حجم الطلبات في بعض الفروع عدة مرات، تُطبَّق البروتوكولات الموثقة ذاتها دون تعديل. هذا ما يضمن عدم تراجع معيار المطبخ في أوقات الذروة."
+        p: "يُكمل جميع موظفي بروست سارة تدريب سلامة الغذاء قبل العمل في أي مطبخ. تُطبَّق بروتوكولات النظافة الشخصية، بما في ذلك إجراءات غسل الأيدي وجداول التعقيم، في كل فرع. خلال موسمي الحج ورمضان، حين يتضاعف حجم الطلبات في بعض الفروع عدة مرات، تُطبَّق البروتوكولات الموثقة ذاتها دون تعديل. هذا ما يضمن عدم تراجع معيار المطبخ في أوقات الذروة."
       },
       {
         h2: "معلومات المواد المسببة للحساسية",
-        p: "تحتوي قائمة Broast Sara على مواد مسببة للحساسية من الجلوتين والمحار. تقع على عاتق الزبون مسؤولية إبلاغ الموظفين بأي حساسية قبل الطلب. يمكن لموظفي الفرع تقديم المشورة بشأن أصناف القائمة المحددة التي تحتوي على أي مواد مسببة للحساسية. أبلغ موظفي الفرع مباشرة عند الطلب شخصيًا، أو أضف ملاحظة إلى طلبك على HungerStation أو WhatsApp قبل التأكيد."
+        p: "تحتوي قائمة بروست سارة على مواد مسببة للحساسية من الجلوتين والمحار. تقع على عاتق الزبون مسؤولية إبلاغ الموظفين بأي حساسية قبل الطلب. يمكن لموظفي الفرع تقديم المشورة بشأن أصناف القائمة المحددة التي تحتوي على أي مواد مسببة للحساسية. أبلغ موظفي الفرع مباشرة عند الطلب شخصيًا، أو أضف ملاحظة إلى طلبك على HungerStation أو WhatsApp قبل التأكيد."
       },
       {
         h2: "شكاوى سلامة الغذاء والتواصل",
-        p: "إذا واجه الزبون مشكلة في جودة الطعام أو سلامته في أي طلب، يُرجى التواصل مع Broast Sara فورًا على broastsaraofficial@gmail.com أو 0540230888، أو التحدث مباشرة مع إدارة الفرع المعني. كل شكوى تُحقَّق فيها وتُقدَّم ردّ عليها. لمزيد من المعلومات حول معايير Broast Sara، زُر [صفحة عن Broast Sara](/ar/about)، أو اعثر على أقرب فرع لك في [صفحة فروع Broast Sara](/ar/locations).",
+        p: "إذا واجه الزبون مشكلة في جودة الطعام أو سلامته في أي طلب، يُرجى التواصل مع بروست سارة فورًا على broastsaraofficial@gmail.com أو 0540230888، أو التحدث مباشرة مع إدارة الفرع المعني. كل شكوى تُحقَّق فيها وتُقدَّم ردّ عليها. لمزيد من المعلومات حول معايير بروست سارة، زُر [صفحة عن بروست سارة](/ar/about)، أو اعثر على أقرب فرع لك في [صفحة فروع بروست سارة](/ar/locations).",
         links: [
-          { text: "صفحة عن Broast Sara", href: "/ar/about" },
-          { text: "صفحة فروع Broast Sara", href: "/ar/locations" }
+          { text: "صفحة عن بروست سارة", href: "/ar/about" },
+          { text: "صفحة فروع بروست سارة", href: "/ar/locations" }
         ]
       }
     ],
     footerLinks: {
-      aboutText: "عن Broast Sara",
+      aboutText: "عن بروست سارة",
       aboutHref: "/ar/about",
       homeText: "الصفحة الرئيسية",
       homeHref: "/ar"
@@ -155,7 +156,7 @@ export default async function FoodSafetyPage({ params }) {
     "url": `https://broastsara.com/${lang}/legal/food-safety`,
     "description": isEn
       ? "Broast Sara's food safety policy explains the HACCP protocols, daily halal sourcing, and hygiene standards behind every meal served in Madinah."
-      : "تشرح سياسة سلامة الغذاء في Broast Sara بروتوكولات HACCP والمصادر الحلال اليومية ومعايير النظافة خلف كل وجبة تُقدَّم في المدينة المنورة.",
+      : "تشرح سياسة سلامة الغذاء في بروست سارة بروتوكولات HACCP والمصادر الحلال اليومية ومعايير النظافة خلف كل وجبة تُقدَّم في المدينة المنورة.",
     "about": { "@id": "https://broastsara.com/#restaurant" },
     "publisher": {
       "@type": "Organization",
@@ -165,7 +166,7 @@ export default async function FoodSafetyPage({ params }) {
   };
 
   return (
-    <div className="w-full pt-40 pb-32 px-0 md:px-6 font-helvetica tracking-[-0.05em]" dir={isEn ? "ltr" : "rtl"}>
+    <div className="w-full pt-40 pb-32 px-0 md:px-6 font-helvetica tracking-body" dir={isEn ? "ltr" : "rtl"}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <div className="w-full max-w-4xl mx-auto liquid-glass p-12 md:p-16">
@@ -184,11 +185,11 @@ export default async function FoodSafetyPage({ params }) {
           {t.sections.map((section, i) => (
             <section key={i} className="flex flex-col gap-3">
               <h2 className="text-2xl font-bold text-white font-instrument">{section.h2}</h2>
-              <p className="text-lg text-white leading-relaxed font-helvetica tracking-[-0.05em]">
+              <p className="text-lg text-white leading-relaxed font-helvetica tracking-body">
                 {renderP(section.p)}
               </p>
               {section.bullets && (
-                <ul className="list-disc pl-6 rtl:pr-6 rtl:pl-0 flex flex-col gap-2 text-lg text-white font-helvetica tracking-[-0.05em] leading-relaxed mt-2">
+                <ul className="list-disc pl-6 rtl:pr-6 rtl:pl-0 flex flex-col gap-2 text-lg text-white font-helvetica tracking-body leading-relaxed mt-2">
                   {section.bullets.map((bullet, bi) => (
                     <li key={bi}>{bullet}</li>
                   ))}
@@ -199,8 +200,8 @@ export default async function FoodSafetyPage({ params }) {
         </div>
 
         <div className="mt-12 pt-8 border-t border-white/20 text-white text-start">
-          <p className="text-lg font-helvetica tracking-[-0.05em]">
-            {isEn ? "Learn more about Broast Sara: " : "اعرف المزيد عن Broast Sara: "}
+          <p className="text-lg font-helvetica tracking-body">
+            {isEn ? "Learn more about Broast Sara: " : "اعرف المزيد عن بروست سارة: "}
             <Link href={t.footerLinks.aboutHref} className="text-[#FFD700] hover:underline hover:text-white transition-colors">
               {t.footerLinks.aboutText}
             </Link>

@@ -1,4 +1,5 @@
 import BlogClient from "./BlogClient";
+import { langAlternates } from "@/lib/seo";
 
 export async function generateMetadata({ params }) {
   const resolvedParams = await params;
@@ -12,7 +13,7 @@ export async function generateMetadata({ params }) {
   return {
     title,
     description,
-    alternates: { canonical: url },
+    alternates: langAlternates(lang, "/blog"),
     openGraph: {
       title,
       description,
@@ -43,4 +44,4 @@ export default async function BlogPage({ params }) {
       <BlogClient lang={lang} />
     </>
   );
-}
+}

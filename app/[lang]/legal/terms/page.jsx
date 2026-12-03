@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { langAlternates } from "@/lib/seo";
 
 export async function generateMetadata({ params }) {
   const resolvedParams = await params;
@@ -8,11 +9,11 @@ export async function generateMetadata({ params }) {
     title: isEn ? "Terms and Conditions — Broast Sara" : "الشروط والأحكام — بروست سارة",
     description: isEn
       ? "Broast Sara's terms and conditions covering VAT, menu availability, allergens, and intellectual property, governed by the laws of Saudi Arabia."
-      : "تغطي شروط وأحكام Broast Sara ضريبة القيمة المضافة وتوفر القائمة والمواد المسببة للحساسية والملكية الفكرية، وتخضع لقوانين المملكة العربية السعودية.",
-    alternates: { canonical: `https://broastsara.com/${lang}/legal/terms` },
+      : "تغطي شروط وأحكام بروست سارة ضريبة القيمة المضافة وتوفر القائمة والمواد المسببة للحساسية والملكية الفكرية، وتخضع لقوانين المملكة العربية السعودية.",
+    alternates: langAlternates(lang, "/legal/terms"),
            openGraph: {
      title: isEn ? "Food Safety Policy — Broast Sara" : "سياسة سلامة الغذاء — بروست سارة",
-     description: isEn ? "Broast Sara's food safety policy explains the HACCP protocols, daily halal sourcing, and hygiene standards behind every meal served in Madinah." : "تشرح سياسة سلامة الغذاء في Broast Sara بروتوكولات HACCP والمصادر الحلال اليومية ومعايير النظافة.",
+     description: isEn ? "Broast Sara's food safety policy explains the HACCP protocols, daily halal sourcing, and hygiene standards behind every meal served in Madinah." : "تشرح سياسة سلامة الغذاء في بروست سارة بروتوكولات HACCP والمصادر الحلال اليومية ومعايير النظافة.",
     url: `https://broastsara.com/${lang}/legal/food-safety`,
      type: 'website',
      images: [{ url: '/broast-sara-logo.webp', width: 1080, height: 1350, alt: isEn ? 'Broast Sara Food Safety' : 'سلامة غذاء بروست سارة' }],
@@ -64,32 +65,32 @@ const dict = {
     sections: [
       {
         h2: "الأسعار وضريبة القيمة المضافة وتوفر القائمة",
-        p: "جميع الأسعار المعروضة على هذا الموقع تشمل ضريبة القيمة المضافة وفقًا للوائح ضريبة القيمة المضافة السعودية. تحتفظ Broast Sara بالحق في تعديل الأسعار وتحديث القائمة في أي وقت دون إشعار مسبق. يخضع تنفيذ الطلبات لتوفر المنتجات الطازجة في الفرع المعني في يوم الطلب. لأن Broast Sara تعمل على إمداد يومي من الدجاج الطازج دون أي مخزون مجمد، قد تكون بعض الأصناف غير متاحة في فروع معينة إذا نفد إمداد اليوم. الأسعار الحالية لجميع أصناف القائمة المتاحة تُعرض دائمًا على HungerStation قبل تأكيد الطلب، مما يتيح للزبائن مراجعة التكلفة الإجمالية للطلب قبل إتمام المعاملة."
+        p: "جميع الأسعار المعروضة على هذا الموقع تشمل ضريبة القيمة المضافة وفقًا للوائح ضريبة القيمة المضافة السعودية. تحتفظ بروست سارة بالحق في تعديل الأسعار وتحديث القائمة في أي وقت دون إشعار مسبق. يخضع تنفيذ الطلبات لتوفر المنتجات الطازجة في الفرع المعني في يوم الطلب. لأن بروست سارة تعمل على إمداد يومي من الدجاج الطازج دون أي مخزون مجمد، قد تكون بعض الأصناف غير متاحة في فروع معينة إذا نفد إمداد اليوم. الأسعار الحالية لجميع أصناف القائمة المتاحة تُعرض دائمًا على HungerStation قبل تأكيد الطلب، مما يتيح للزبائن مراجعة التكلفة الإجمالية للطلب قبل إتمام المعاملة."
       },
       {
         h2: "مسؤولية المواد المسببة للحساسية",
-        p: "تحتوي قائمة Broast Sara على منتجات بمواد مسببة للحساسية من الجلوتين والمحار. يحتوي Golden Shrimp وفيليه السمك على بروتينات المحار والسمك على التوالي، والأصناف المجبّسة تحتوي على الجلوتين. تقع على عاتق الزبون مسؤولية إبلاغ موظفي الفرع بأي حساسية أو متطلب غذائي قبل تقديم الطلب، أو إدراج ملاحظة واضحة بشأن الحساسية في أي طلب مُقدَّم عبر HungerStation أو WhatsApp قبل تأكيد الطلب. سيقدم موظفو الفرع المشورة بشأن محتوى المواد المسببة للحساسية لأصناف قائمة محددة عند الطلب. لا يمكن مساءلة Broast Sara عن ردود الفعل التحسسية الناجمة عن الإخفاق في الإفصاح عن حساسية أو متطلب غذائي قبل إتمام الطلب."
+        p: "تحتوي قائمة بروست سارة على منتجات بمواد مسببة للحساسية من الجلوتين والمحار. يحتوي Golden Shrimp وفيليه السمك على بروتينات المحار والسمك على التوالي، والأصناف المجبّسة تحتوي على الجلوتين. تقع على عاتق الزبون مسؤولية إبلاغ موظفي الفرع بأي حساسية أو متطلب غذائي قبل تقديم الطلب، أو إدراج ملاحظة واضحة بشأن الحساسية في أي طلب مُقدَّم عبر HungerStation أو WhatsApp قبل تأكيد الطلب. سيقدم موظفو الفرع المشورة بشأن محتوى المواد المسببة للحساسية لأصناف قائمة محددة عند الطلب. لا يمكن مساءلة بروست سارة عن ردود الفعل التحسسية الناجمة عن الإخفاق في الإفصاح عن حساسية أو متطلب غذائي قبل إتمام الطلب."
       },
       {
         h2: "الملكية الفكرية",
-        p: "جميع العلامات التجارية والشعارات وصور المنتجات والوصفات ومحتوى القائمة والمواد المكتوبة وغيرها من الملكية الفكرية المعروضة على broastsara.com هي الملك الحصري لـBroast Sara. لا يجوز استنساخ أي جزء من هذا الموقع، بما في ذلك أوصاف القائمة والتصوير الفوتوغرافي للطعام وأصول العلامة التجارية أو المحتوى المكتوب، أو توزيعه أو إعادة نشره أو تعديله أو استخدامه لأي غرض تجاري دون إذن كتابي مسبق من Broast Sara. قد يُشكّل الاستخدام غير المصرح به للملكية الفكرية لـBroast Sara انتهاكًا لقوانين الملكية الفكرية المعمول بها في المملكة العربية السعودية."
+        p: "جميع العلامات التجارية والشعارات وصور المنتجات والوصفات ومحتوى القائمة والمواد المكتوبة وغيرها من الملكية الفكرية المعروضة على broastsara.com هي الملك الحصري لبروست سارة. لا يجوز استنساخ أي جزء من هذا الموقع، بما في ذلك أوصاف القائمة والتصوير الفوتوغرافي للطعام وأصول العلامة التجارية أو المحتوى المكتوب، أو توزيعه أو إعادة نشره أو تعديله أو استخدامه لأي غرض تجاري دون إذن كتابي مسبق من بروست سارة. قد يُشكّل الاستخدام غير المصرح به للملكية الفكرية لبروست سارة انتهاكًا لقوانين الملكية الفكرية المعمول بها في المملكة العربية السعودية."
       },
       {
         h2: "القانون الحاكم",
-        p: "تخضع هذه الشروط والأحكام وتُفسَّر وفقًا لقوانين المملكة العربية السعودية. أي نزاع ينشأ عن استخدام هذا الموقع أو تقديم طلب أو تنفيذ توصيل أو أي مسألة أخرى تتعلق بمنتجات وخدمات Broast Sara سيخضع للاختصاص القضائي الحصري للمحاكم المختصة في المملكة العربية السعودية. باستخدام هذا الموقع أو تقديم طلب لدى Broast Sara، يوافق الزبائن على أن القانون السعودي يحكم علاقتهم بـBroast Sara في جميع الجوانب."
+        p: "تخضع هذه الشروط والأحكام وتُفسَّر وفقًا لقوانين المملكة العربية السعودية. أي نزاع ينشأ عن استخدام هذا الموقع أو تقديم طلب أو تنفيذ توصيل أو أي مسألة أخرى تتعلق بمنتجات وخدمات بروست سارة سيخضع للاختصاص القضائي الحصري للمحاكم المختصة في المملكة العربية السعودية. باستخدام هذا الموقع أو تقديم طلب لدى بروست سارة، يوافق الزبائن على أن القانون السعودي يحكم علاقتهم ببروست سارة في جميع الجوانب."
       },
       {
         h2: "التواصل والمعلومات الإضافية",
-        p: "لأي سؤال حول هذه الشروط والأحكام، أو لأي مسألة تتعلق بحقوقك كزبون لدى Broast Sara، يُرجى التواصل معنا على broastsaraofficial@gmail.com. للاطلاع على وثائقنا القانونية الكاملة، بما في ذلك سياسة الخصوصية وسياسة سلامة الغذاء، زُر [المركز القانوني](/ar/legal). لمعرفة المزيد عن Broast Sara كعمل تجاري، زُر [صفحة عن Broast Sara](/ar/about). للاطلاع على تفاصيل معايير مطبخنا وبروتوكولات HACCP لسلامة الغذاء، زُر [صفحة سياسة سلامة الغذاء](/ar/legal/food-safety).",
+        p: "لأي سؤال حول هذه الشروط والأحكام، أو لأي مسألة تتعلق بحقوقك كزبون لدى بروست سارة، يُرجى التواصل معنا على broastsaraofficial@gmail.com. للاطلاع على وثائقنا القانونية الكاملة، بما في ذلك سياسة الخصوصية وسياسة سلامة الغذاء، زُر [المركز القانوني](/ar/legal). لمعرفة المزيد عن بروست سارة كعمل تجاري، زُر [صفحة عن بروست سارة](/ar/about). للاطلاع على تفاصيل معايير مطبخنا وبروتوكولات HACCP لسلامة الغذاء، زُر [صفحة سياسة سلامة الغذاء](/ar/legal/food-safety).",
         links: [
           { text: "المركز القانوني", href: "/ar/legal" },
-          { text: "صفحة عن Broast Sara", href: "/ar/about" },
+          { text: "صفحة عن بروست سارة", href: "/ar/about" },
           { text: "صفحة سياسة سلامة الغذاء", href: "/ar/legal/food-safety" }
         ]
       }
     ],
     footerLinks: {
-      aboutText: "عن Broast Sara",
+      aboutText: "عن بروست سارة",
       aboutHref: "/ar/about",
       homeText: "الرئيسية",
       homeHref: "/ar"
@@ -132,7 +133,7 @@ export default async function TermsPage({ params }) {
   };
 
   return (
-    <div className="w-full pt-40 pb-32 px-0 md:px-6 font-helvetica tracking-[-0.05em]" dir={isEn ? "ltr" : "rtl"}>
+    <div className="w-full pt-40 pb-32 px-0 md:px-6 font-helvetica tracking-body" dir={isEn ? "ltr" : "rtl"}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <div className="w-full max-w-4xl mx-auto liquid-glass p-12 md:p-16">
@@ -151,7 +152,7 @@ export default async function TermsPage({ params }) {
           {t.sections.map((section, i) => (
             <section key={i} className="flex flex-col gap-3">
               <h2 className="text-2xl font-bold text-white font-instrument">{section.h2}</h2>
-              <p className="text-lg text-white leading-relaxed font-helvetica tracking-[-0.05em]">
+              <p className="text-lg text-white leading-relaxed font-helvetica tracking-body">
                 {renderP(section.p)}
               </p>
             </section>
@@ -159,7 +160,7 @@ export default async function TermsPage({ params }) {
         </div>
 
         <div className="mt-12 pt-8 border-t border-white/20 text-white text-start">
-          <p className="text-lg font-helvetica tracking-[-0.05em]">
+          <p className="text-lg font-helvetica tracking-body">
             {isEn ? "Learn more: " : "اعرف المزيد: "}
             <Link href={t.footerLinks.aboutHref} className="text-[#FFD700] hover:underline hover:text-white transition-colors">
               {t.footerLinks.aboutText}
