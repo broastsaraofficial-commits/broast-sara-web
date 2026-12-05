@@ -9,9 +9,16 @@ import MetaPixelTracker from "@/components/MetaPixelTracker";
 import Image from "next/image";
 import Script from "next/script";
 import Link from "next/link";
+import { langAlternates } from "@/lib/seo";
 
 const cairo = localFont({ src: "../../public/font/SA_Hazm_Medium.woff2", weight: "300 700", variable: "--font-cairo", display: "swap" });
 const instrument = Instrument_Serif({ subsets: ["latin"], weight: ["400"], style: ["italic", "normal"], variable: "--font-instrument", display: "swap" });
+
+// Pre-build both language versions; any other language code returns 404
+export function generateStaticParams() {
+  return [{ lang: "ar" }, { lang: "en" }];
+}
+export const dynamicParams = false;
 
 export async function generateMetadata({ params }) {
   const resolvedParams = await params;
@@ -19,13 +26,10 @@ export async function generateMetadata({ params }) {
   const isAr = lang === "ar";
 
   return {
-    title: isAr ? "بروست سارة | أفضل بروست في المدينة المنورة" : "Broast Sara | Best Broast in Madinah",
+    title: isAr ? "بروست سارة | مطعم بروست في المدينة المنورة" : "Broast Sara | Broast Restaurant in Madinah",
     description: isAr ? "دجاج محلي طازج 100٪ يومياً في 8 فروع" : "100% fresh local chicken daily across 8 branches",
     metadataBase: new URL('https://broastsara.com'),
-    alternates: {
-      canonical: `https://broastsara.com/${lang}`,
-      languages: { 'ar-SA': '/ar', 'en-US': '/en' },
-    },
+    alternates: langAlternates(lang, ""),
    icons: {
      icon: [
       { url: '/favicon.ico', sizes: 'any' },
@@ -79,7 +83,7 @@ a.queue=[];var s='script';var r=t.createElement(s);r.async=!0;
 r.src=n;var u=t.getElementsByTagName(s)[0];
 u.parentNode.insertBefore(r,u);})(window,document,
 'https://sc-static.net/scevent.min.js');
-snaptr('init', '1234567890123456');
+snaptr('init', '592ab568-4f22-44b5-9e06-6f4a00c76555');
 snaptr('track', 'PAGE_VIEW');`}
 </Script>
 {/* TikTok Pixel */}
@@ -176,19 +180,7 @@ fbq('track', 'PageView');`}
 
         </LanguageProvider>
 
-        {/* Google Analytics (GA4) */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-M8Z6PPBCLC"
-          strategy="lazyOnload"
-        />
-        <Script id="google-analytics" strategy="lazyOnload">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-M8Z6PPBCLC');
-          `}
-        </Script>
+        {/* GA4 (G-M8Z6PPBCLC) is loaded through Google Tag Manager only. Do not add gtag.js here: it double-counts page views. */}
 
         {/* Microsoft Clarity */}
         <Script id="ms-clarity" strategy="lazyOnload">

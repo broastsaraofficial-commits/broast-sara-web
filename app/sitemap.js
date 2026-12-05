@@ -6,15 +6,15 @@ export default function sitemap() {
   const corePages = ["/menu", "/locations", "/about", "/blog", "/faq", "/order", "/legal"];
   const legalPages = ["/legal/food-safety", "/legal/privacy", "/legal/terms", "/legal/refund"];
   const branches = [
-    "al-aziziyyah", "al-hijrah", "imam-bukhari", "hil-bahr",
-    "aljwazat", "al-juruf", "yanbu", "abiar-al-mashi"
+    "al-daheetha", "al-hijrah", "imam-bukhari", "hil-bahr",
+    "shoran", "al-juruf", "yanbu", "abiar-al-mashi"
   ];
   const articles = blogPosts.map(post => post.slug);
 
   const getAlternates = (path) => ({
     languages: {
-      'ar-SA': `${baseUrl}/ar${path}`,
-      'en-US': `${baseUrl}/en${path}`,
+      'ar': `${baseUrl}/ar${path}`,
+      'en': `${baseUrl}/en${path}`,
       'x-default': `${baseUrl}/ar${path}`,
     },
   });
@@ -38,10 +38,10 @@ export default function sitemap() {
       { url: `${baseUrl}/en/locations/${branch}`, lastModified: now, changeFrequency: 'monthly', priority: 0.8, alternates: getAlternates(`/locations/${branch}`) }
     ]),
 
-    // 4. Blog Articles — use each post's real publishDate, not build time
+    // 4. Blog Articles: use each post's real publishDate, not build time
     ...blogPosts.flatMap(post => [
-      { url: `${baseUrl}/ar/blog/${post.slug}`, lastModified: post.publishDate ? new Date(post.publishDate) : now, changeFrequency: 'monthly', priority: 0.7, alternates: getAlternates(`/blog/${post.slug}`) },
-      { url: `${baseUrl}/en/blog/${post.slug}`, lastModified: post.publishDate ? new Date(post.publishDate) : now, changeFrequency: 'monthly', priority: 0.7, alternates: getAlternates(`/blog/${post.slug}`) }
+      { url: `${baseUrl}/ar/blog/${post.slug}`, lastModified: (post.updatedDate || post.publishDate) ? new Date(post.updatedDate || post.publishDate) : now, changeFrequency: 'monthly', priority: 0.7, alternates: getAlternates(`/blog/${post.slug}`) },
+      { url: `${baseUrl}/en/blog/${post.slug}`, lastModified: (post.updatedDate || post.publishDate) ? new Date(post.updatedDate || post.publishDate) : now, changeFrequency: 'monthly', priority: 0.7, alternates: getAlternates(`/blog/${post.slug}`) }
     ]),
 
     // 5. Legal Pages

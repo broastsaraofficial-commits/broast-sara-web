@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { langAlternates } from "@/lib/seo";
+import OpenStatus from "@/components/OpenStatus";
 
 export async function generateMetadata({ params }) {
   const resolvedParams = await params;
@@ -21,6 +22,7 @@ export async function generateMetadata({ params }) {
 const dict = {
   ar: {
     title: "فروعنا في المدينة المنورة",
+    intro: "لبروست سارة 8 فروع: 7 في المدينة المنورة وفرع في ينبع. فرع أبيار الماشي مفتوح 24 ساعة، وباقي الفروع تبقى مفتوحة حتى 3:00 أو 4:00 فجراً. الشاورما متوفرة في حي البحر وأبيار الماشي وينبع فقط، وستة فروع موجودة على هنقرستيشن، أما حي البحر وأبيار الماشي فالطلب منهما بالاتصال أو الواتساب.",
     ratingText: "تقييم",
     openNow: "مفتوح الآن",
     closedNow: "مغلق الآن",
@@ -31,6 +33,7 @@ const dict = {
   },
   en: {
     title: "Our Locations in Madinah",
+    intro: "Broast Sara has 8 branches: 7 in Madinah and 1 in Yanbu. Abyar Al Mashi is open 24 hours, and the other branches stay open until 3:00 or 4:00 AM. Shawarma is served only at Hay Al Bahr, Abyar Al Mashi and Yanbu. Six branches are on HungerStation, and Hay Al Bahr and Abyar Al Mashi take orders by phone or WhatsApp.",
     ratingText: "reviews",
     openNow: "Open Now",
     closedNow: "Closed Now",
@@ -42,60 +45,24 @@ const dict = {
 };
 
 const branchData = [
-  { slug: "al-aziziyyah", phone: "0596624929", hours: "12:30 PM - 3:30 PM, 6:30 PM - 3:30 AM", hsLink: "https://hungerstation.com/sa-en/restaurant/al-madinah-al-munawwarah/al-aziziah/112370", ar: { name: "الدعيثة", address: "ساكمة بن ابي سلمة، العزيزية، المدينة المنورة 42376" }, en: { name: "Al Daheetha", address: "Sakmah Ibn Abi Salamah, Al Aziziyyah, Madinah 42376" } },
-  { slug: "al-hijrah", phone: "0553793829", hours: "12:30 PM - 2:30 AM", hsLink: "https://hungerstation.com/sa-en/restaurant/al-madinah-al-munawwarah/al-jabirah/112366", ar: { name: "الهجرة", address: "شارع الأمير سلطان بن عبدالعزيز، الهجرة، المدينة المنورة 42392" }, en: { name: "Al Hijrah", address: "Prince Sultan Ibn Abd Al Aziz Rd, Al Hijrah, Madinah 42392" } },
-  { slug: "imam-bukhari", phone: "0533107787", hours: "6:30 PM - 4:00 AM", hsLink: "https://hungerstation.com/sa-en/restaurant/al-madinah-al-munawwarah/al-defaa/112370", ar: { name: "الإمام البخاري", address: "الإمام البخاري، الضيافة، المدينة المنورة 42374" }, en: { name: "Imam Bukhari", address: "Al Imam Al Boukhari, Ad Difa, Madinah 42374" } },
-  { slug: "hil-bahr", phone: "0533002270", hours: "12:30 PM - 3:00 AM", hsLink: null, ar: { name: "حي البحر", address: "الإمام أحمد بن حنبل، الجمعة، المدينة المنورة 42316" }, en: { name: "Hil Bahr", address: "Imam Ahmad ibn Hanbal, Al Jumuah, Madinah 42316" } },
-  { slug: "aljwazat", phone: "0540414841", hours: "12:30 PM - 4:00 AM", hsLink: "https://hungerstation.com/sa-en/qc/64212/Broast-Sara/branch/al-madinah-al-munawwarah~ar-rawabi~112364", ar: { name: "الجوازات", address: "7759 محمد بن أحمد بن أبي الصقر، الروابي، المدينة المنورة 42381" }, en: { name: "Aljwazat", address: "7759 Muhammad Bin Ahmad Bin Abi Al Saqr, Ar Rawabi, Madinah 42381" } },
-  { slug: "al-juruf", phone: "0551624234", hours: "7:30 PM - 3:00 AM", hsLink: "https://hungerstation.com/sa-en/qc/64212/Broast-Sara/branch/al-madinah-al-munawwarah~al-zahra~112366", ar: { name: "الجرف", address: "طريق الأمير نايف بن عبدالعزيز، الزهرة، المدينة المنورة 42334" }, en: { name: "Al Juruf", address: "Prince Naif Ibn Abdulaziz Rd, Az Zahrah, Madinah 42334" } },
-  { slug: "yanbu", phone: "0500978585", hours: "11:00 AM - 4:00 AM", hsLink: "https://hungerstation.com/sa-en/restaurant/yanbu/al-hawra/112657", ar: { name: "ينبع", address: "عمر بن الخطاب، العمارة، ينبع 46421" }, en: { name: "Yanbu", address: "Omar Bin Al Khattab, Al Amarah, Yanbu 46421" } },
-  { slug: "abiar-al-mashi", phone: "0530957742", hours: "24 Hours", hsLink: null, ar: { name: "أبيار الماشي", address: "DRJA6418، 5804، حي أبيار الماشي، المدينة المنورة 42542" }, en: { name: "Abiar Al Mashi", address: "DRJA6418, 5804, Abiar Al Mashi, Madinah 42542" } }
+  { slug: "al-daheetha", phone: "0596624929", schedule: { all: ["12:30-15:30", "18:30-03:30"] }, hsLink: "https://hungerstation.com/sa-en/restaurant/al-madinah-al-munawwarah/al-aziziah/112370", ar: { name: "الدعيثة", hours: "12:30 ظهراً – 3:30 عصراً، 6:30 مساءً – 3:30 فجراً", address: "ساكمة بن ابي سلمة، العزيزية، المدينة المنورة 42376" }, en: { name: "Al Daheetha", hours: "12:30 PM – 3:30 PM, 6:30 PM – 3:30 AM", address: "Sakmah Ibn Abi Salamah, Al Aziziyyah, Madinah 42376" } },
+  { slug: "al-hijrah", phone: "0553793829", schedule: { all: ["12:30-03:00"] }, hsLink: "https://hungerstation.com/sa-en/restaurant/al-madinah-al-munawwarah/al-jabirah/112366", ar: { name: "الهجرة", hours: "12:30 ظهراً – 3:00 فجراً", address: "شارع الأمير سلطان بن عبدالعزيز، الهجرة، المدينة المنورة 42392" }, en: { name: "Al Hijrah", hours: "12:30 PM – 3:00 AM", address: "Prince Sultan Ibn Abd Al Aziz Rd, Al Hijrah, Madinah 42392" } },
+  { slug: "imam-bukhari", phone: "0533107787", schedule: { all: ["13:00-03:30"] }, hsLink: "https://hungerstation.com/sa-en/restaurant/al-madinah-al-munawwarah/al-defaa/112370", ar: { name: "الإمام البخاري", hours: "1:00 ظهراً – 3:30 فجراً", address: "الإمام البخاري، الدفاع، المدينة المنورة 42374" }, en: { name: "Imam Bukhari", hours: "1:00 PM – 3:30 AM", address: "Al Imam Al Boukhari, Ad Difa, Madinah 42374" } },
+  { slug: "hil-bahr", phone: "0533002270", schedule: { all: ["12:30-03:00"] }, hsLink: null, ar: { name: "حي البحر", hours: "12:30 ظهراً – 3:00 فجراً", address: "الإمام أحمد بن حنبل، الجمعة، المدينة المنورة 42316" }, en: { name: "Hay Al Bahr", hours: "12:30 PM – 3:00 AM", address: "Imam Ahmad ibn Hanbal, Al Jumuah, Madinah 42316" } },
+  { slug: "shoran", phone: "0540414841", schedule: { all: ["12:30-04:00"] }, hsLink: "https://hungerstation.com/sa-en/qc/64212/Broast-Sara/branch/al-madinah-al-munawwarah~ar-rawabi~112364", ar: { name: "شوران", hours: "12:30 ظهراً – 4:00 فجراً", address: "7759 محمد بن أحمد بن أبي الصقر، الروابي، المدينة المنورة 42381" }, en: { name: "Shoran", hours: "12:30 PM – 4:00 AM", address: "7759 Muhammad Bin Ahmad Bin Abi Al Saqr, Ar Rawabi, Madinah 42381" } },
+  { slug: "al-juruf", phone: "0551624234", schedule: { all: ["16:00-03:00"] }, hsLink: "https://hungerstation.com/sa-en/qc/64212/Broast-Sara/branch/al-madinah-al-munawwarah~al-zahra~112366", ar: { name: "الجرف", hours: "4:00 عصراً – 3:00 فجراً", address: "طريق الأمير نايف بن عبدالعزيز، الزهرة، المدينة المنورة 42334" }, en: { name: "Al Juruf", hours: "4:00 PM – 3:00 AM", address: "Prince Naif Ibn Abdulaziz Rd, Az Zahrah, Madinah 42334" } },
+  { slug: "yanbu", phone: "0500978585", schedule: { all: ["12:30-04:00"] }, hsLink: "https://hungerstation.com/sa-en/restaurant/yanbu/al-hawra/112657", ar: { name: "ينبع", hours: "12:30 ظهراً – 4:00 فجراً", address: "عمر بن الخطاب، العمارة، ينبع 46421" }, en: { name: "Yanbu", hours: "12:30 PM – 4:00 AM", address: "Omar Bin Al Khattab, Al Amarah, Yanbu 46421" } },
+  { slug: "abiar-al-mashi", phone: "0530957742", schedule: "24h", hsLink: null, ar: { name: "أبيار الماشي", hours: "مفتوح 24 ساعة", address: "DRJA6418، 5804، حي أبيار الماشي، المدينة المنورة 42542" }, en: { name: "Abyar Al Mashi", hours: "Open 24 hours", address: "DRJA6418, 5804, Abyar Al Mashi, Madinah 42542" } }
 ];
 
-// Parses a single "h:mm AM/PM - h:mm AM/PM" range into minutes-from-midnight.
-// Handles overnight ranges (end time earlier than start time, e.g. 6:30 PM - 4:00 AM)
-// by treating the end time as falling on the next day.
-const parseRange = (rangeStr) => {
-  const [startStr, endStr] = rangeStr.split("-").map(s => s.trim());
+const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
 
-  const toMinutes = (timeStr) => {
-    const match = timeStr.match(/(\d+):(\d+)\s*(AM|PM)/i);
-    if (!match) return null;
-    let [, h, m, period] = match;
-    h = parseInt(h, 10);
-    m = parseInt(m, 10);
-    if (period.toUpperCase() === "PM" && h !== 12) h += 12;
-    if (period.toUpperCase() === "AM" && h === 12) h = 0;
-    return h * 60 + m;
-  };
-
-  const start = toMinutes(startStr);
-  const end = toMinutes(endStr);
-  if (start === null || end === null) return null;
-
-  return { start, end };
-};
-
-// Splits an hours string on commas to support branches with multiple
-// daily windows (e.g. Al Daheetha's "12:30 PM - 3:30 PM, 6:30 PM - 3:30 AM"),
-// then checks the current Saudi time against every window.
-const checkIsOpen = (hoursStr) => {
-  if (!hoursStr) return false;
-  if (hoursStr.trim().toLowerCase() === "24 hours") return true;
-
-  const saudiTime = new Date().toLocaleString("en-US", { timeZone: "Asia/Riyadh" });
-  const now = new Date(saudiTime);
-  const currentMinutes = now.getHours() * 60 + now.getMinutes();
-
-  const ranges = hoursStr.split(",").map(r => parseRange(r)).filter(Boolean);
-
-  return ranges.some(({ start, end }) => {
-    if (start <= end) {
-      // Same-day window, e.g. 12:30 PM - 3:30 PM
-      return currentMinutes >= start && currentMinutes < end;
-    }
-    // Overnight window, e.g. 6:30 PM - 4:00 AM
-    return currentMinutes >= start || currentMinutes < end;
+// schema.org openingHoursSpecification built from the same schedule.
+const hoursSpec = (schedule) => {
+  if (schedule === "24h") return [{ "@type": "OpeningHoursSpecification", "dayOfWeek": DAYS, "opens": "00:00", "closes": "23:59" }];
+  return schedule.all.map((w) => {
+    const [opens, closes] = w.split("-");
+    return { "@type": "OpeningHoursSpecification", "dayOfWeek": DAYS, opens, closes };
   });
 };
 
@@ -113,14 +80,15 @@ export default async function LocationsIndexPage({ params }) {
       "position": index + 1,
       "item": {
         "@type": "Restaurant",
-        "name": isEn ? `Broast Sara ${branch.en.name}` : `بروست سارة فرع ${branch.ar.name}`,
+        "name": isEn ? `Broast Sara ${branch.en.name}` : `بروست سارة ${branch.ar.name}`,
         "address": {
           "@type": "PostalAddress",
           "streetAddress": isEn ? branch.en.address : branch.ar.address,
-          "addressLocality": "Madinah",
+          "addressLocality": branch.slug === "yanbu" ? "Yanbu" : "Madinah",
           "addressCountry": "SA"
         },
-        "telephone": branch.phone,
+        "telephone": `+966${branch.phone.substring(1)}`,
+        "openingHoursSpecification": hoursSpec(branch.schedule),
         "url": `https://broastsara.com/${lang}/locations/${branch.slug}`
       }
     }))
@@ -130,14 +98,16 @@ export default async function LocationsIndexPage({ params }) {
     <div className="w-full pt-40 pb-32 px-0" dir={isEn ? "ltr" : "rtl"}>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <div className="max-w-5xl mx-auto">
-        <h1 className="text-5xl md:text-7xl mb-16 text-white font-bold font-instrument px-6 md:px-0">
+        <h1 className="text-5xl md:text-7xl mb-8 text-white font-bold font-instrument px-6 md:px-0">
           {t.title}
         </h1>
+        <p className="text-xl text-white leading-relaxed mb-16 max-w-3xl font-helvetica tracking-body px-6 md:px-0 text-start">
+          {t.intro}
+        </p>
 
         <div className="flex flex-col gap-10">
           {branchData.map((branch, i) => {
             const b = isEn ? branch.en : branch.ar;
-            const isOpen = checkIsOpen(branch.hours);
 
             return (
               <section key={i} className="liquid-glass p-10 flex flex-col justify-between items-start text-left">
@@ -152,11 +122,9 @@ export default async function LocationsIndexPage({ params }) {
                   </h2>
 
                   <div className="flex flex-col md:flex-row items-start gap-2 md:gap-6 text-lg text-white mb-8 font-helvetica tracking-body">
-                    <span className={`${isOpen ? 'text-[#25D366]' : 'text-[#FFD700]'} font-bold`}>
-                      {isOpen ? t.openNow : t.closedNow}
-                    </span>
+                    <OpenStatus schedule={branch.schedule} openLabel={t.openNow} closedLabel={t.closedNow} />
                     <span className="hidden md:inline">•</span>
-                    <span dir="ltr">{branch.hours}</span>
+                    <span>{b.hours}</span>
                   </div>
 
                   <p className="text-xl text-white leading-relaxed mb-10 max-w-2xl font-helvetica tracking-body text-start">
@@ -166,7 +134,7 @@ export default async function LocationsIndexPage({ params }) {
 
                 <div className="flex flex-col md:flex-row w-full gap-4 items-center">
                   <Link href={isEn ? `/en/locations/${branch.slug}` : `/ar/locations/${branch.slug}`} className="btn-secondary w-full md:w-auto px-8 py-4 text-lg no-underline text-white font-helvetica tracking-body font-normal flex-1 text-center">
-                    {t.pageBtn}
+                    {isEn ? `${b.name} branch details` : `تفاصيل فرع ${b.name}`}
                   </Link>
 
                   {branch.hsLink && (

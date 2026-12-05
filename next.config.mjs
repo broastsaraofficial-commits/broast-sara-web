@@ -22,6 +22,13 @@ const nextConfig = {
       { source: '/legal/privacy', destination: '/ar/legal/privacy', permanent: true },
       { source: '/legal/terms', destination: '/ar/legal/terms', permanent: true },
       { source: '/legal/refund', destination: '/ar/legal/refund', permanent: true },
+      // ── Renamed branch slugs (Dec 2026): al-aziziyyah → al-daheetha, aljwazat → shoran ──
+      { source: '/ar/locations/al-aziziyyah', destination: '/ar/locations/al-daheetha', permanent: true },
+      { source: '/en/locations/al-aziziyyah', destination: '/en/locations/al-daheetha', permanent: true },
+      { source: '/locations/al-aziziyyah', destination: '/ar/locations/al-daheetha', permanent: true },
+      { source: '/ar/locations/aljwazat', destination: '/ar/locations/shoran', permanent: true },
+      { source: '/en/locations/aljwazat', destination: '/en/locations/shoran', permanent: true },
+      { source: '/locations/aljwazat', destination: '/ar/locations/shoran', permanent: true },
       { source: '/locations/:slug*', destination: '/ar/locations/:slug*', permanent: true },
 
       // ── Consolidated posts (old slug → surviving post) ──
@@ -76,7 +83,19 @@ const nextConfig = {
       { source: '/blog/secrets-of-crispy-broast', destination: '/ar/blog/secrets-of-crispy-broast', permanent: true },
       { source: '/blog/food-safety-haccp', destination: '/ar/blog/food-safety-haccp', permanent: true },
       { source: '/blog/madinah-neighborhoods-branches', destination: '/ar/blog/madinah-neighborhoods-branches', permanent: true },
-      { source: '/blog/ramadan-meals-iftar', destination: '/ar/blog/ramadan-meals-iftar', permanent: true },
+      // Merged posts (Dec 2026)
+      { source: '/blog/ramadan-meals-iftar', destination: '/ar/blog/ramadan-food-guide-madinah', permanent: true },
+      { source: '/ar/blog/ramadan-meals-iftar', destination: '/ar/blog/ramadan-food-guide-madinah', permanent: true },
+      { source: '/en/blog/ramadan-meals-iftar', destination: '/en/blog/ramadan-food-guide-madinah', permanent: true },
+      { source: '/blog/24-7-fast-food-madinah', destination: '/ar/blog/late-night-food-madinah', permanent: true },
+      { source: '/ar/blog/24-7-fast-food-madinah', destination: '/ar/blog/late-night-food-madinah', permanent: true },
+      { source: '/en/blog/24-7-fast-food-madinah', destination: '/en/blog/late-night-food-madinah', permanent: true },
+      { source: '/blog/why-fresh-local-chicken', destination: '/ar/blog/fresh-vs-frozen-chicken-broast-sara-madinah', permanent: true },
+      { source: '/ar/blog/why-fresh-local-chicken', destination: '/ar/blog/fresh-vs-frozen-chicken-broast-sara-madinah', permanent: true },
+      { source: '/en/blog/why-fresh-local-chicken', destination: '/en/blog/fresh-vs-frozen-chicken-broast-sara-madinah', permanent: true },
+      { source: '/blog/what-is-broast', destination: '/ar/blog/broast-vs-fried-chicken', permanent: true },
+      { source: '/ar/blog/what-is-broast', destination: '/ar/blog/broast-vs-fried-chicken', permanent: true },
+      { source: '/en/blog/what-is-broast', destination: '/en/blog/broast-vs-fried-chicken', permanent: true },
 
       // ── Generic catch-all: must stay LAST ──
       { source: '/blog/:slug*', destination: '/ar/blog/:slug*', permanent: true },

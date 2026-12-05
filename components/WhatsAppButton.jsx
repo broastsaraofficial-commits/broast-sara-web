@@ -18,11 +18,11 @@ export default function WhatsAppButton() {
     { nameAr: "الدعيثة", nameEn: "Al Daheetha", number: "966596624929" },
     { nameAr: "الهجرة", nameEn: "Al Hijrah", number: "966553793829" },
     { nameAr: "الإمام البخاري", nameEn: "Imam Bukhari", number: "966533107787" },
-    { nameAr: "حي البحر", nameEn: "Hil Bahr", number: "966533002270" },
-    { nameAr: "الجوازات", nameEn: "Aljwazat", number: "966540414841" },
+    { nameAr: "حي البحر", nameEn: "Hay Al Bahr", number: "966533002270" },
+    { nameAr: "شوران", nameEn: "Shoran", number: "966540414841" },
     { nameAr: "الجرف", nameEn: "Al Juruf", number: "966551624234" },
     { nameAr: "ينبع", nameEn: "Yanbu", number: "966500978585" },
-    { nameAr: "أبيار الماشي (٢٤ ساعة)", nameEn: "Abiar Al Mashi", number: "966530957742" }
+    { nameAr: "أبيار الماشي (٢٤ ساعة)", nameEn: "Abyar Al Mashi", number: "966530957742" }
   ];
 
   const WhatsAppIcon = ({ size = "32", color = "white" }) => (

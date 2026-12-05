@@ -6,8 +6,8 @@ export async function generateMetadata({ params }) {
   const lang = resolvedParams.lang || "ar";
   const isEn = lang === "en";
 
-  const title = isEn ? "Broast Sara Blog | Recipes, News & Food Tips" : "مدونة بروست سارة | وصفات، أخبار المطعم، ونصائح الطعام في المدينة المنورة";
-  const description = isEn ? "Follow Broast Sara's blog for crispy chicken recipes, branch news, seasonal offers, and food safety tips." : "تابع مدونة بروست سارة للحصول على وصفات الدجاج المقرمش، أخبار فروعنا في المدينة المنورة، عروض رمضان والمواسم، ونصائح سلامة الغذاء.";
+  const title = isEn ? "Broast Sara Blog | Broast Guides for Madinah" : "مدونة بروست سارة | أدلة البروست في المدينة المنورة";
+  const description = isEn ? "Broast Sara guides for Madinah: what broast is, menu prices, late night and 24 hour food, Ramadan 2027, delivery and halal standards." : "أدلة بروست سارة في المدينة المنورة: ما هو البروست، وأسعار المنيو، والمطاعم المفتوحة الآن، ورمضان 2027، والتوصيل، ومعايير الحلال.";
   const url = `https://broastsara.com/${lang}/blog`;
 
   return {

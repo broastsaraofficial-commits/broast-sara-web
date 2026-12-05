@@ -6,13 +6,13 @@ export async function generateMetadata({ params }) {
   const lang = resolvedParams.lang || "ar";
   const isEn = lang === "en";
   return {
-    title: isEn ? "Food Safety Policy — Broast Sara" : "سياسة سلامة الغذاء — بروست سارة",
+    title: isEn ? "Food Safety Policy | Broast Sara" : "سياسة سلامة الغذاء | بروست سارة",
     description: isEn
       ? "Broast Sara's food safety policy explains the HACCP protocols, daily halal sourcing, and hygiene standards behind every meal served in Madinah."
       : "تشرح سياسة سلامة الغذاء في بروست سارة بروتوكولات HACCP والمصادر الحلال اليومية ومعايير النظافة خلف كل وجبة تُقدَّم في المدينة المنورة.",
     alternates: langAlternates(lang, "/legal/food-safety"),
        openGraph: {
-     title: isEn ? "Food Safety Policy — Broast Sara" : "سياسة سلامة الغذاء — بروست سارة",
+     title: isEn ? "Food Safety Policy | Broast Sara" : "سياسة سلامة الغذاء | بروست سارة",
      description: isEn ? "Broast Sara's food safety policy explains the HACCP protocols, daily halal sourcing, and hygiene standards behind every meal served in Madinah." : "تشرح سياسة سلامة الغذاء في بروست سارة بروتوكولات HACCP والمصادر الحلال اليومية ومعايير النظافة.",
      url: `https://broastsara.com/${lang}/legal/food-safety`,
     type: 'website',
@@ -205,7 +205,7 @@ export default async function FoodSafetyPage({ params }) {
             <Link href={t.footerLinks.aboutHref} className="text-[#FFD700] hover:underline hover:text-white transition-colors">
               {t.footerLinks.aboutText}
             </Link>
-            {isEn ? " — or return to the " : " — أو عُد إلى "}
+            {isEn ? ", or return to the " : "، أو عُد إلى "}
             <Link href={t.footerLinks.homeHref} className="text-[#FFD700] hover:underline hover:text-white transition-colors">
               {t.footerLinks.homeText}
             </Link>.

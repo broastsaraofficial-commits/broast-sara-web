@@ -10,8 +10,8 @@ export async function generateMetadata({ params }) {
   const isEn = lang === "en";
 
   const title = isEn 
-    ? "Broast Sara | Best Broast in Madinah | Fresh Chicken Daily" 
-    : "بروست سارة | أفضل مطعم بروست في المدينة المنورة | فروج طازج";
+    ? "Broast Sara | Broast Restaurant in Madinah | Fresh Chicken" 
+    : "بروست سارة | مطعم بروست في المدينة المنورة | فروج طازج";
   const description = isEn 
     ? "Madinah's most established broast chain. 100% fresh, never-frozen Saudi chicken, daily halal slaughter, 8 branches across Madinah and Yanbu." 
     : "أعرق مطعم بروست في المدينة المنورة. فروج سعودي طازج 100٪ غير مجمد، ذبح حلال يومي، 8 فروع في المدينة المنورة وينبع.";
@@ -28,9 +28,9 @@ export async function generateMetadata({ params }) {
 const dict = {
   ar: {
     order: "اطلب الآن", menu: "قائمة الطعام", call: "📞 اتصل بنا",
-    title: "أفضل بروست في المدينة المنورة",
+    title: "مطعم بروست طازج في المدينة المنورة",
     desc: "أعرق سلسلة بروست في المدينة المنورة. دجاج سعودي محلي طازج 100٪ لم يتعرض للتجميد قط، يُذبح يدوياً يومياً بالطريقة الإسلامية الحلال، في 8 فروع بالمدينة المنورة وينبع.",
-    ratingText: "4.1 من 5 — 1,639 تقييم على خرائط جوجل",
+    ratingText: "4.1 من 5 على خرائط جوجل من 1,639 تقييم",
     pillars: [
       { t: "دجاج طازج يومياً", d: "لا نستخدم المجمد أبداً. دجاج عالي الجودة يُذبح يومياً." },
       { t: "حلال 100٪ معتمد", d: "نلتزم بدقة بالشريعة الإسلامية ومعايير HACCP." },
@@ -41,7 +41,7 @@ const dict = {
       { img: "The Signature Broast.webp", n: "بروست سارة الأصلي", d: "وصفة المدينة الأصيلة. دجاج طازج محلي يُتبل لأكثر من 12 ساعة، مقلي بالضغط ليمنحك قشرة ذهبية مقرمشة من الخارج ولحماً طرياً عصارياً من الداخل." },
       { img: "The Spicy Broast.webp", n: "بروست حراق الحار", d: "نفس الدجاج الطازج وطريقة القلي بالضغط، مع تتبيلة حارة تتصاعد تدريجياً عبر الوجبة بدلاً من أن تُحس على السطح فقط." },
       { img: "The Legendary Shawarma.webp", n: "شاورما صاروخ", d: "تُصنع من نفس الدجاج الطازج المذبوح يومياً المستخدم في البروست. تُقدَّم في خبز ساج طازج محمص مع صلصة الثوم الأسطورية والمخللات." },
-      { img: "The Golden Shrimp.webp", n: "الروبيان الذهبي", d: "روبيان مقلي بالضغط، 15 قطعة، يُقدَّم مع صلصة الثوم الأسطورية — خيار بروست سارة غير الدجاج للمجموعات المختلطة." }
+      { img: "The Golden Shrimp.webp", n: "الجمبري الذهبي", d: "جمبري مقلي بالضغط، 15 قطعة، يُقدَّم مع صلصة الثوم الأسطورية. خيار بروست سارة من غير الدجاج للمجموعات المختلطة." }
     ],
     whyTitle: "لماذا بروست سارة؟",
     whyItems: [
@@ -59,16 +59,16 @@ const dict = {
     readStory: "اقرأ المقال ←",
     branchesTitle: "فروعنا في خدمتك",
     branches: [
-      { name: "الدعيثة", slug: "al-aziziyyah" }, { name: "الهجرة", slug: "al-hijrah" },
+      { name: "الدعيثة (العزيزية)", slug: "al-daheetha" }, { name: "الهجرة", slug: "al-hijrah" },
       { name: "الإمام البخاري", slug: "imam-bukhari" }, { name: "حي البحر", slug: "hil-bahr" },
-      { name: "الجوازات", slug: "aljwazat" }, { name: "الجرف", slug: "al-juruf" },
+      { name: "شوران", slug: "shoran" }, { name: "الجرف", slug: "al-juruf" },
       { name: "ينبع", slug: "yanbu" }, { name: "أبيار الماشي", slug: "abiar-al-mashi", badge: "24/7" }
     ],
     allBranches: "عرض جميع الفروع",
     faqTitle: "الأسئلة الشائعة",
     faqs: [
       { q: "هل دجاج بروست سارة حلال؟", a: "نعم، جميع دجاجنا محلي طازج ويُذبح يدوياً بالطريقة الإسلامية يومياً، مع شهادات مطابقة من مركز الحلال السعودي لكل دفعة. لا نستخدم الدجاج المجمد أبداً." },
-      { q: "هل بروست سارة مفتوح الآن؟", a: "فرع أبيار الماشي مفتوح على مدار 24 ساعة، سبعة أيام في الأسبوع، على الرقم 0530957742. باقي الفروع لها ساعات عمل مختلفة حسب الفرع — راجع صفحة الفروع لمعرفة الساعات الدقيقة لأقرب فرع منك." },
+      { q: "هل بروست سارة مفتوح الآن؟", a: "فرع أبيار الماشي مفتوح على مدار 24 ساعة، سبعة أيام في الأسبوع، على الرقم 0530957742. باقي الفروع لها ساعات عمل مختلفة حسب الفرع. راجع صفحة الفروع لمعرفة الساعات الدقيقة لأقرب فرع منك." },
       { q: "ما هي أوقات عمل فروع بروست سارة؟", a: "تختلف ساعات العمل حسب الفرع. فرع أبيار الماشي يعمل 24 ساعة. باقي الفروع تفتح بين الظهر والمساء وتغلق بين الساعة 3 و4 فجراً. راجع صفحة الفروع للساعات الدقيقة لكل فرع." },
       { q: "كيف أطلب للتوصيل؟", a: "يمكنك الطلب عبر منصة هنقرستيشن، أو بالتواصل مع أقرب فرع إليك عبر الواتساب أو الهاتف مباشرة." }
     ],
@@ -79,9 +79,9 @@ const dict = {
   },
   en: {
     order: "Order Now", menu: "View Menu", call: "📞 Call Us",
-    title: "The Best Broast in Madinah",
+    title: "Fresh Broast Restaurant in Madinah",
     desc: "Madinah's most established broast chain. 100% fresh, never-frozen local Saudi chicken, hand-slaughtered daily using the Islamic halal method, across 8 branches in Madinah and Yanbu.",
-    ratingText: "4.1 out of 5 — 1,639 Google reviews",
+    ratingText: "4.1 out of 5 from 1,639 Google reviews",
     pillars: [
       { t: "Fresh Daily Chicken", d: "Never frozen. High-quality chicken slaughtered daily." },
       { t: "100% Certified Halal", d: "Following strict Islamic Sharia and global HACCP standards." },
@@ -110,17 +110,17 @@ const dict = {
     readStory: "Read the Full Post →",
     branchesTitle: "Our Branches at Your Service",
     branches: [
-      { name: "Al Daheetha", slug: "al-aziziyyah" }, { name: "Al Hijrah", slug: "al-hijrah" },
-      { name: "Imam Bukhari", slug: "imam-bukhari" }, { name: "Hil Bahr", slug: "hil-bahr" },
-      { name: "Aljwazat", slug: "aljwazat" }, { name: "Al Juruf", slug: "al-juruf" },
-      { name: "Yanbu", slug: "yanbu" }, { name: "Abiar Al Mashi", slug: "abiar-al-mashi", badge: "24/7" }
+      { name: "Al Daheetha (Al Aziziyyah)", slug: "al-daheetha" }, { name: "Al Hijrah", slug: "al-hijrah" },
+      { name: "Imam Bukhari", slug: "imam-bukhari" }, { name: "Hay Al Bahr", slug: "hil-bahr" },
+      { name: "Shoran", slug: "shoran" }, { name: "Al Juruf", slug: "al-juruf" },
+      { name: "Yanbu", slug: "yanbu" }, { name: "Abyar Al Mashi", slug: "abiar-al-mashi", badge: "24/7" }
     ],
     allBranches: "View All Locations",
     faqTitle: "Frequently Asked Questions",
     faqs: [
       { q: "Is Broast Sara's chicken halal?", a: "Yes, all our chicken is local, fresh, and hand-slaughtered daily using the Islamic halal method, with official conformity certificates from the Saudi Halal Center for every batch. We never use frozen chicken." },
-      { q: "Is Broast Sara open now?", a: "The Abiar Al Mashi branch is open 24 hours a day, seven days a week, reachable at 0530957742. Other branches have different hours by location — check the Locations page for your nearest branch's exact opening hours." },
-      { q: "What are Broast Sara's opening hours?", a: "Hours vary by branch. The Abiar Al Mashi branch operates 24 hours a day. Most other branches open in the afternoon or evening and close between 3 AM and 4 AM. Check the Locations page for the exact hours of your nearest branch." },
+      { q: "Is Broast Sara open now?", a: "The Abyar Al Mashi branch is open 24 hours a day, seven days a week, reachable at 0530957742. Other branches have different hours by location. Check the Locations page for your nearest branch's exact opening hours." },
+      { q: "What are Broast Sara's opening hours?", a: "Hours vary by branch. The Abyar Al Mashi branch operates 24 hours a day. Most other branches open in the afternoon or evening and close between 3 AM and 4 AM. Check the Locations page for the exact hours of your nearest branch." },
       { q: "How do I order delivery?", a: "You can order via HungerStation, or by contacting your nearest branch directly via WhatsApp or phone." }
     ],
     allFaq: "View All FAQs",
@@ -169,11 +169,6 @@ export default async function HomePage({ params }) {
     "image": "https://broastsara.com/broast-sara-logo.webp",
     "priceRange": "SAR 5 - SAR 25",
     "servesCuisine": ["Middle Eastern", "Fried Chicken", "Fast Food", "Shawarma"],
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.1",
-      "reviewCount": "1639"
-    },
     "areaServed": isAr ? "المدينة المنورة وينبع، المملكة العربية السعودية" : "Madinah and Yanbu, Saudi Arabia",
     "sameAs": ["https://maps.app.goo.gl/NaC1TNvGSqsYUtsT8"]
   };

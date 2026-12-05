@@ -7,8 +7,8 @@ export async function generateMetadata({ params }) {
   const lang = resolvedParams.lang || "ar";
   const isEn = lang === "en";
 
-  const title = isEn ? "Order Broast Sara Online — Delivery in Madinah" : "اطلب بروست سارة أون لاين — توصيل في المدينة المنورة وينبع";
-  const description = isEn ? "Order now from Broast Sara via HungerStation. Fast delivery for crispy chicken and shawarma to all Madinah neighborhoods." : "اطلب الآن من بروست سارة عبر هنقرستيشن. نوفر توصيل سريع للدجاج المقرمش والشاورما لجميع أحياء المدينة المنورة. اطلب وجبتك الساخنة الآن!";
+  const title = isEn ? "Order Broast Sara Online | Delivery in Madinah" : "اطلب بروست سارة أون لاين | توصيل في المدينة المنورة وينبع";
+  const description = isEn ? "Order Broast Sara in Madinah and Yanbu on HungerStation, WhatsApp or by phone. Pick your branch for delivery or pickup, including the 24 hour branch." : "اطلب بروست سارة في المدينة المنورة وينبع عبر هنقرستيشن أو الواتساب أو الاتصال. اختر فرعك للتوصيل أو الاستلام، ومنها الفرع المفتوح 24 ساعة.";
   const url = `https://broastsara.com/${lang}/order`;
 
   return {
@@ -33,7 +33,14 @@ const dict = {
     menuBtn: "عرض قائمة الطعام",
     hsBtn: "هنقرستيشن",
     waBtn: "طلب واتساب",
-    callBtn: "اتصل بالفرع"
+    callBtn: "اتصل بالفرع",
+    guideTitle: "طرق الطلب من بروست سارة",
+    guide: [
+      { b: "توصيل هنقرستيشن:", text: " فروع الدعيثة والهجرة والإمام البخاري وشوران والجرف وينبع موجودة على هنقرستيشن. اضغط الزر الأصفر في بطاقة الفرع لفتحه في التطبيق." },
+      { b: "واتساب واتصال:", text: " كل الفروع تستقبل الطلبات بالواتساب والاتصال للاستلام. فرعا حي البحر وأبيار الماشي غير موجودين على هنقرستيشن، فاطلب منهما بالواتساب أو الاتصال." },
+      { b: "في آخر الليل:", text: " فرع أبيار الماشي مفتوح 24 ساعة، وشوران وينبع حتى 4:00 فجراً. مواعيد إغلاق كل الفروع في ", linkText: "دليل المطاعم المفتوحة الآن", href: "/ar/blog/late-night-food-madinah" },
+      { b: "الطلبات الكبيرة:", text: " للمناسبات أو الإفطار الجماعي، أرسل الكمية على الواتساب مسبقاً حتى يجهّزها المطبخ في وقتها. الأسعار كاملة في ", linkText: "المنيو", href: "/ar/menu" }
+    ]
   },
   en: {
     title: "Order Now",
@@ -41,19 +48,26 @@ const dict = {
     menuBtn: "View Menu",
     hsBtn: "HungerStation",
     waBtn: "WhatsApp Order",
-    callBtn: "Call Branch"
+    callBtn: "Call Branch",
+    guideTitle: "How to Order from Broast Sara",
+    guide: [
+      { b: "HungerStation delivery:", text: " Al Daheetha, Al Hijrah, Imam Bukhari, Shoran, Al Juruf and Yanbu are on HungerStation. Tap the yellow button on a branch card to open that branch in the app." },
+      { b: "WhatsApp and phone:", text: " every branch takes orders on WhatsApp and by phone for pickup. Hay Al Bahr and Abyar Al Mashi are not on HungerStation, so order from them by WhatsApp or phone." },
+      { b: "Late at night:", text: " Abyar Al Mashi is open 24 hours, and Shoran and Yanbu stay open until 4:00 AM. Every closing time is in the ", linkText: "late night food guide", href: "/en/blog/late-night-food-madinah" },
+      { b: "Large orders:", text: " for gatherings or a group iftar, send the quantity on WhatsApp in advance so the kitchen can have it ready on time. Full prices are on the ", linkText: "menu", href: "/en/menu" }
+    ]
   }
 };
 
 const branchData = [
-  { slug: "al-aziziyyah", phone: "0596624929", hsLink: "https://hungerstation.com/sa-en/restaurant/al-madinah-al-munawwarah/al-aziziah/112370", ar: { name: "الدعيثة" }, en: { name: "Al Daheetha" } },
+  { slug: "al-daheetha", phone: "0596624929", hsLink: "https://hungerstation.com/sa-en/restaurant/al-madinah-al-munawwarah/al-aziziah/112370", ar: { name: "الدعيثة" }, en: { name: "Al Daheetha" } },
   { slug: "al-hijrah", phone: "0553793829", hsLink: "https://hungerstation.com/sa-en/restaurant/al-madinah-al-munawwarah/al-jabirah/112366", ar: { name: "الهجرة" }, en: { name: "Al Hijrah" } },
   { slug: "imam-bukhari", phone: "0533107787", hsLink: "https://hungerstation.com/sa-en/restaurant/al-madinah-al-munawwarah/al-defaa/112370", ar: { name: "الإمام البخاري" }, en: { name: "Imam Bukhari" } },
-  { slug: "hil-bahr", phone: "0533002270", hsLink: null, ar: { name: "حي البحر" }, en: { name: "Hil Bahr" } },
-  { slug: "aljwazat", phone: "0540414841", hsLink: "https://hungerstation.com/sa-en/qc/64212/Broast-Sara/branch/al-madinah-al-munawwarah~ar-rawabi~112364", ar: { name: "الجوازات" }, en: { name: "Aljwazat" } },
+  { slug: "hil-bahr", phone: "0533002270", hsLink: null, ar: { name: "حي البحر" }, en: { name: "Hay Al Bahr" } },
+  { slug: "shoran", phone: "0540414841", hsLink: "https://hungerstation.com/sa-en/qc/64212/Broast-Sara/branch/al-madinah-al-munawwarah~ar-rawabi~112364", ar: { name: "شوران" }, en: { name: "Shoran" } },
   { slug: "al-juruf", phone: "0551624234", hsLink: "https://hungerstation.com/sa-en/qc/64212/Broast-Sara/branch/al-madinah-al-munawwarah~al-zahra~112366", ar: { name: "الجرف" }, en: { name: "Al Juruf" } },
   { slug: "yanbu", phone: "0500978585", hsLink: "https://hungerstation.com/sa-en/restaurant/yanbu/al-hawra/112657", ar: { name: "ينبع" }, en: { name: "Yanbu" } },
-  { slug: "abiar-al-mashi", phone: "0530957742", hsLink: null, ar: { name: "أبيار الماشي" }, en: { name: "Abiar Al Mashi" } }
+  { slug: "abiar-al-mashi", phone: "0530957742", hsLink: null, ar: { name: "أبيار الماشي" }, en: { name: "Abyar Al Mashi" } }
 ];
 
 export default async function OrderPage({ params }) {
@@ -152,6 +166,18 @@ export default async function OrderPage({ params }) {
             );
           })}
         </div>
+
+        <section className="w-full max-w-4xl mt-20 text-white">
+          <h2 className="text-3xl md:text-4xl font-bold font-instrument mb-8 text-center">{t.guideTitle}</h2>
+          <ul className="flex flex-col gap-5 text-lg leading-relaxed">
+            {t.guide.map((g, i) => (
+              <li key={i} className="liquid-glass p-6">
+                <strong className="text-[#FFD700]">{g.b}</strong>{g.text}
+                {g.href && (<><Link href={g.href} className="text-[#FFD700] underline hover:text-white">{g.linkText}</Link>.</>)}
+              </li>
+            ))}
+          </ul>
+        </section>
       </div>
     </main>
   );

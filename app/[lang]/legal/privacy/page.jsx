@@ -6,17 +6,17 @@ export async function generateMetadata({ params }) {
   const lang = resolvedParams.lang || "ar";
   const isEn = lang === "en";
   return {
-    title: isEn ? "Privacy Policy — Broast Sara" : "سياسة الخصوصية — بروست سارة",
+    title: isEn ? "Privacy Policy | Broast Sara" : "سياسة الخصوصية | بروست سارة",
     description: isEn
       ? "Broast Sara's privacy policy explains how we handle personal data in compliance with Saudi Arabia's PDPL (Royal Decree M/19, 1443H)."
-      : "تشرح سياسة خصوصية بروست سارة كيفية تعاملنا مع البيانات الشخصية وفقًا لنظام حماية البيانات الشخصية PDPL في المملكة العربية السعودية (المرسوم الملكي م/19، 1443هـ).",
+      : "كيف تتعامل بروست سارة مع بياناتك الشخصية وفق نظام حماية البيانات الشخصية في المملكة العربية السعودية (المرسوم الملكي م/19، 1443هـ).",
     alternates: langAlternates(lang, "/legal/privacy"),
        openGraph: {
-     title: isEn ? "Food Safety Policy — Broast Sara" : "سياسة سلامة الغذاء — بروست سارة",
-     description: isEn ? "Broast Sara's food safety policy explains the HACCP protocols, daily halal sourcing, and hygiene standards behind every meal served in Madinah." : "تشرح سياسة سلامة الغذاء في بروست سارة بروتوكولات HACCP والمصادر الحلال اليومية ومعايير النظافة.",
-    url: `https://broastsara.com/${lang}/legal/food-safety`,
+     title: isEn ? "Privacy Policy | Broast Sara" : "سياسة الخصوصية | بروست سارة",
+     description: isEn ? "How Broast Sara handles personal data in line with Saudi Arabia's Personal Data Protection Law (PDPL)." : "كيف تتعامل بروست سارة مع البيانات الشخصية وفق نظام حماية البيانات الشخصية في المملكة العربية السعودية.",
+    url: `https://broastsara.com/${lang}/legal/privacy`,
      type: 'website',
-     images: [{ url: '/broast-sara-logo.webp', width: 1080, height: 1350, alt: isEn ? 'Broast Sara Food Safety' : 'سلامة غذاء بروست سارة' }],
+     images: [{ url: '/broast-sara-logo.webp', width: 1080, height: 1350, alt: isEn ? 'Broast Sara Privacy Policy' : 'سياسة الخصوصية في بروست سارة' }],
    },
   };
 }
@@ -36,7 +36,7 @@ const dict = {
       },
       {
         h2: "Data Sharing with Delivery Partners",
-        p: "To fulfil delivery orders placed through HungerStation, Broast Sara shares the minimum personal data required for that purpose — specifically, your name, phone number, and delivery address — with HungerStation as our delivery partner. This data is shared solely to enable the delivery of your order and for no other purpose. Broast Sara does not sell, rent, or transfer your personal data to any third party for commercial, marketing, or any other purpose. HungerStation does not receive permission to use your data for its own marketing activities as a result of this sharing. No other third parties receive your personal data from Broast Sara."
+        p: "To fulfil delivery orders placed through HungerStation, Broast Sara shares the minimum personal data required for that purpose, specifically your name, phone number, and delivery address, with HungerStation as our delivery partner. This data is shared solely to enable the delivery of your order and for no other purpose. Broast Sara does not sell, rent, or transfer your personal data to any third party for commercial, marketing, or any other purpose. HungerStation does not receive permission to use your data for its own marketing activities as a result of this sharing. No other third parties receive your personal data from Broast Sara."
       },
       {
         h2: "Your Rights Under the PDPL",
@@ -72,7 +72,7 @@ const dict = {
       },
       {
         h2: "مشاركة البيانات مع شركاء التوصيل",
-        p: "لتنفيذ طلبات التوصيل المُقدَّمة عبر HungerStation، تشارك بروست سارة الحد الأدنى من البيانات الشخصية المطلوبة لذلك الغرض — تحديدًا اسمك ورقم هاتفك وعنوان التوصيل — مع HungerStation بوصفه شريك التوصيل لدينا. تُشارَك هذه البيانات حصريًا لتمكين توصيل طلبك ولا لغرض آخر. لا تبيع بروست سارة بياناتك الشخصية أو تؤجرها أو تنقلها إلى أي طرف ثالث لأغراض تجارية أو تسويقية أو أي غرض آخر. لا تحصل HungerStation على إذن باستخدام بياناتك لأنشطتها التسويقية الخاصة نتيجة هذه المشاركة. لا تتلقى أي أطراف ثالثة أخرى بياناتك الشخصية من بروست سارة."
+        p: "لتنفيذ طلبات التوصيل المُقدَّمة عبر HungerStation، تشارك بروست سارة الحد الأدنى من البيانات الشخصية المطلوبة لذلك الغرض، وتحديدًا اسمك ورقم هاتفك وعنوان التوصيل، مع HungerStation بوصفه شريك التوصيل لدينا. تُشارَك هذه البيانات حصريًا لتمكين توصيل طلبك ولا لغرض آخر. لا تبيع بروست سارة بياناتك الشخصية أو تؤجرها أو تنقلها إلى أي طرف ثالث لأغراض تجارية أو تسويقية أو أي غرض آخر. لا تحصل HungerStation على إذن باستخدام بياناتك لأنشطتها التسويقية الخاصة نتيجة هذه المشاركة. لا تتلقى أي أطراف ثالثة أخرى بياناتك الشخصية من بروست سارة."
       },
       {
         h2: "حقوقك بموجب نظام حماية البيانات الشخصية",
@@ -163,7 +163,7 @@ export default async function PrivacyPage({ params }) {
             <Link href={t.footerLinks.aboutHref} className="text-[#FFD700] hover:underline hover:text-white transition-colors">
               {t.footerLinks.aboutText}
             </Link>
-            {isEn ? " — " : " — "}
+            {isEn ? " | " : " | "}
             <Link href={t.footerLinks.homeHref} className="text-[#FFD700] hover:underline hover:text-white transition-colors">
               {t.footerLinks.homeText}
             </Link>.

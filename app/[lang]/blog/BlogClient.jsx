@@ -40,7 +40,7 @@ export default function BlogClient({ lang }) {
       <div className="max-w-7xl mx-auto">
         <div className="text-center mb-16">
           <h1 className="text-5xl md:text-7xl mb-6 text-white font-bold font-instrument">
-            {isEn ? "Broast Sara Blog — Recipes, News, and Food Tips" : "مدونة بروست سارة — وصفات، أخبار، ونصائح الطعام"}
+            {isEn ? "Broast Sara Blog: Broast Guides for Madinah" : "مدونة بروست سارة: أدلة البروست في المدينة المنورة"}
           </h1>
           <p className="text-xl text-white max-w-2xl mx-auto leading-relaxed">
             {isEn ? "Follow the Broast Sara blog for the latest news, food safety tips, and Madinah food culture." : "تابع مدونة بروست سارة للحصول على أحدث الأخبار، ونصائح سلامة الغذاء، وثقافة الطعام في المدينة المنورة."}

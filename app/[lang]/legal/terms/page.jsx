@@ -6,17 +6,17 @@ export async function generateMetadata({ params }) {
   const lang = resolvedParams.lang || "ar";
   const isEn = lang === "en";
   return {
-    title: isEn ? "Terms and Conditions — Broast Sara" : "الشروط والأحكام — بروست سارة",
+    title: isEn ? "Terms and Conditions | Broast Sara" : "الشروط والأحكام | بروست سارة",
     description: isEn
       ? "Broast Sara's terms and conditions covering VAT, menu availability, allergens, and intellectual property, governed by the laws of Saudi Arabia."
       : "تغطي شروط وأحكام بروست سارة ضريبة القيمة المضافة وتوفر القائمة والمواد المسببة للحساسية والملكية الفكرية، وتخضع لقوانين المملكة العربية السعودية.",
     alternates: langAlternates(lang, "/legal/terms"),
            openGraph: {
-     title: isEn ? "Food Safety Policy — Broast Sara" : "سياسة سلامة الغذاء — بروست سارة",
-     description: isEn ? "Broast Sara's food safety policy explains the HACCP protocols, daily halal sourcing, and hygiene standards behind every meal served in Madinah." : "تشرح سياسة سلامة الغذاء في بروست سارة بروتوكولات HACCP والمصادر الحلال اليومية ومعايير النظافة.",
-    url: `https://broastsara.com/${lang}/legal/food-safety`,
+     title: isEn ? "Terms and Conditions | Broast Sara" : "الشروط والأحكام | بروست سارة",
+     description: isEn ? "The terms and conditions for ordering from Broast Sara in Madinah and Yanbu, in branch, by phone, WhatsApp or HungerStation." : "الشروط والأحكام للطلب من بروست سارة في المدينة المنورة وينبع، من الفرع أو بالاتصال أو الواتساب أو هنقرستيشن.",
+    url: `https://broastsara.com/${lang}/legal/terms`,
      type: 'website',
-     images: [{ url: '/broast-sara-logo.webp', width: 1080, height: 1350, alt: isEn ? 'Broast Sara Food Safety' : 'سلامة غذاء بروست سارة' }],
+     images: [{ url: '/broast-sara-logo.webp', width: 1080, height: 1350, alt: isEn ? 'Broast Sara Terms' : 'شروط بروست سارة' }],
    },
   };
 }
@@ -165,7 +165,7 @@ export default async function TermsPage({ params }) {
             <Link href={t.footerLinks.aboutHref} className="text-[#FFD700] hover:underline hover:text-white transition-colors">
               {t.footerLinks.aboutText}
             </Link>
-            {isEn ? " — " : " — "}
+            {isEn ? " | " : " | "}
             <Link href={t.footerLinks.homeHref} className="text-[#FFD700] hover:underline hover:text-white transition-colors">
               {t.footerLinks.homeText}
             </Link>.

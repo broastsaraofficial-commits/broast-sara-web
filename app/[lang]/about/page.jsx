@@ -8,12 +8,12 @@ const aboutData = {
     title: "About Broast Sara: Fresh Halal Broast in Madinah",
     alt: "Broast Sara restaurant branch storefront with fresh halal broast signage in Madinah Al-Munawwarah.",
     description: "Learn about Broast Sara, one of Madinah Al-Munawwarah's most established broast chains, with 8 branches, daily halal slaughter, and HACCP-certified kitchens.",
-    snippet: "Broast Sara is a Saudi-owned broast restaurant chain operating 8 branches — 7 in Madinah Al-Munawwarah and 1 in Yanbu — and is one of the most established broast chains in the city. Every chicken served is sourced from local Saudi farms, hand-slaughtered daily using the Islamic halal method with official halal conformity certificates from the Saudi Halal Center, and has never been frozen. Signature dishes include Original Broast, Spicy Haraq Broast, Sarookh Shawarma, and the in-house Legendary Garlic Thoum Sauce. All branches operate under HACCP food safety protocols with a published Food Safety Policy. Orders are available through HungerStation and WhatsApp, with the Abiar Al Mashi branch open 24 hours a day, seven days a week.",
+    snippet: "Broast Sara is a Saudi-owned broast restaurant chain operating 8 branches, 7 in Madinah Al-Munawwarah and 1 in Yanbu, and is one of the most established broast chains in the city. Every chicken served is sourced from local Saudi farms, hand-slaughtered daily using the Islamic halal method with official halal conformity certificates from the Saudi Halal Center, and has never been frozen. Signature dishes include Original Broast, Spicy Haraq Broast, Sarookh Shawarma, and the in-house Legendary Garlic Thoum Sauce. All branches operate under HACCP food safety protocols with a published Food Safety Policy. Orders are available through HungerStation and WhatsApp, with the Abyar Al Mashi branch open 24 hours a day, seven days a week.",
     content: `
 
 ## Who Broast Sara Is
 
-Broast Sara is a Saudi-owned broast restaurant chain based in Madinah Al-Munawwarah, operating 8 branches across two cities. Seven branches serve Madinah's residential and commercial districts — Al Aziziyyah, Ad Difa, Al Hijrah, Al Jumuah, Ar Rawabi, Az Zahrah, and Abiar Al Mashi — and one branch serves Yanbu on the Red Sea coast. Every branch serves the same menu, prepared to the same kitchen standard, from the same daily fresh halal chicken supply. Delivery is available through HungerStation and WhatsApp across all branches, with the Imam Bukhari branch reachable at 0533107787 and the Abiar Al Mashi branch reachable at 0530957742.
+Broast Sara is a Saudi-owned broast restaurant chain based in Madinah Al-Munawwarah, operating 8 branches across two cities. Seven branches serve Madinah's residential and commercial districts: Al Aziziyyah, Ad Difa, Al Hijrah, Al Jumuah, Ar Rawabi, Al Juruf, and Abyar Al Mashi, and one branch serves Yanbu on the Red Sea coast. Every branch serves the same core menu, prepared to the same kitchen standard, from the same daily fresh halal chicken supply; shawarma is served at the Hay Al Bahr, Abyar Al Mashi, and Yanbu branches only. Delivery is available through HungerStation and WhatsApp across all branches, with the Imam Bukhari branch reachable at 0533107787 and the Abyar Al Mashi branch reachable at 0530957742.
 
 Broast Sara is not a franchise or a chain that built outward from a corporate template. It is a local Saudi business that grew branch by branch across Madinah's neighbourhoods, building its presence through consistent operational standards rather than advertising. The result is a network that covers most of Madinah's main residential zones, with customers who have been ordering from the same branch for years.
 
@@ -23,7 +23,7 @@ Broast Sara was built on three operational commitments that are verifiable at an
 
 The commitment to fresh-only chicken means Broast Sara sources locally from Saudi poultry suppliers and does not use imported frozen chicken at any branch. Daily halal slaughter means the chicken on a customer's tray was alive within 24 hours of the order, processed at a Saudi Halal Center certified facility. The published Food Safety Policy means the kitchen standards that produce the food are documented, not informal.
 
-Broast Sara also became the first broast chain in the Abiar Al Mashi area to introduce 24-hour service, recognising that Madinah's late-night demand — from pilgrims returning from prayer, highway travellers, and shift workers — required a kitchen that stayed open rather than one that closed when volume dropped. That branch has operated around the clock since opening, including through Ramadan, public holidays, and Hajj season.
+Broast Sara also became the first broast chain in the Abyar Al Mashi area to introduce 24-hour service, recognising that Madinah's late-night demand, from pilgrims returning from prayer, highway travellers, and shift workers, required a kitchen that stayed open rather than one that closed when volume dropped. That branch has operated around the clock since opening, including through Ramadan, public holidays, and Hajj season.
 
 ## How We Cook: The Broast Method
 
@@ -31,7 +31,7 @@ Broast is made in a sealed pressure fryer, not an open vat. That distinction pro
 
 In an open fryer, moisture escapes from the chicken as steam throughout the cooking cycle. That escaping moisture softens the crust from inside and dries the meat as it cooks. In a pressure fryer, the cooking chamber seals shut. The steam generated by the chicken builds internal pressure rather than escaping. That pressurised environment raises the effective boiling point of water inside the meat, driving heat into the interior from both the oil and the steam side simultaneously. The crust sets harder and thinner under containment. The interior holds its juices because they were not driven out during cooking.
 
-At Broast Sara, every chicken piece is marinated for a minimum of 12 hours before pressure frying. Marination on fresh chicken with intact cell walls works through osmosis — flavour compounds migrate inward through the cell membranes over time, distributing seasoning through the cross-section of the meat rather than concentrating it at the outer layer. Frozen chicken, where the freeze-thaw cycle has ruptured cell walls and depleted 3 to 8 percent of natural moisture, cannot absorb a marinade the same way. The [Broast vs Fried Chicken post](/en/blog/broast-vs-fried-chicken) covers the full technical comparison.
+At Broast Sara, every chicken piece is marinated for a minimum of 12 hours before pressure frying. Marination on fresh chicken with intact cell walls works through osmosis: flavour compounds migrate inward through the cell membranes over time, distributing seasoning through the cross-section of the meat rather than concentrating it at the outer layer. Frozen chicken, where the freeze-thaw cycle has ruptured cell walls and depleted 3 to 8 percent of natural moisture, cannot absorb a marinade the same way. The [Broast vs Fried Chicken post](/en/blog/broast-vs-fried-chicken) covers the full technical comparison.
 
 ## Our Standards: Fresh Chicken, Daily Halal Slaughter, and Food Safety
 
@@ -51,7 +51,7 @@ This is materially different from restaurants that serve imported frozen halal c
 
 Broast Sara applies HACCP (Hazard Analysis and Critical Control Points) protocols across all 8 branches. HACCP is a preventive food safety framework that identifies and controls risks at every specific step in the food preparation process: raw chicken receiving and temperature verification, cold storage monitoring, marination temperature control, pressure frying to a minimum internal temperature of 74 degrees Celsius, and cross-contamination prevention between raw and cooked product.
 
-Broast Sara's Food Safety Policy is published and publicly available on the [Food Safety Policy page](/en/legal/food-safety). The documentation is not a marketing claim — it is a formal record of the kitchen standards applied at every branch, available for any customer, inspector, or partner to review.
+Broast Sara's Food Safety Policy is published and publicly available on the [Food Safety Policy page](/en/legal/food-safety). The documentation is not a marketing claim. It is a formal record of the kitchen standards applied at every branch, available for any customer, inspector, or partner to review.
 
 Local staff carry out these protocols at every branch. Broast Sara employs local Saudi and Madinah-based staff across its branch network, and food safety training is part of the operational standard applied at every location.
 
@@ -64,10 +64,10 @@ Madinah branches by district:
 - **Al Daheetha**: on Sakmah Ibn Abi Salamah Street, Al Aziziyyah district, reachable at 0596624929
 - **Ad Difa (Imam Bukhari)**: the main branch, serving the northeastern residential belt
 - **Al Hijrah**: on Prince Sultan Street, serving Al Hijrah and Ash Shaibiyah District
-- **Al Jumuah (Hil Bahr)**: on Jaber Ibn Atik Street in the Al Jumuah district
-- **Ar Rawabi (Aljwazat)**: near the Jawazat area in northern Madinah
-- **Az Zahrah (Al Juruf)**: on Prince Naif Bin Abdulaziz Street in northern Madinah
-- **Abiar Al Mashi**: open 24 hours a day, seven days a week, reachable at 0530957742
+- **Al Jumuah (Hay Al Bahr)**: on Jaber Ibn Atik Street in the Al Jumuah district
+- **Ar Rawabi (Shoran)**: near the Jawazat area in northern Madinah
+- **Al Juruf**: on Prince Naif Bin Abdulaziz Street in northern Madinah
+- **Abyar Al Mashi**: open 24 hours a day, seven days a week, reachable at 0530957742
 
 The Yanbu branch on Omar Bin Khattab Street in the Al Amarah district serves the full Broast Sara menu to the same fresh-chicken and HACCP standard as all Madinah locations.
 
@@ -81,32 +81,32 @@ Most broast restaurants in Saudi Arabia source imported frozen chicken because i
 
 Broast Sara's halal standard is also more specific than "halal certified" language suggests. Daily local slaughter with per-batch Saudi Halal Center certificates is a different standard from imported frozen halal that may have been certified at the point of slaughter months earlier in another country.
 
-The 24-hour operation at Abiar Al Mashi is also not standard across the Madinah broast market. It reflects an understanding of how Madinah operates — as a city whose food demand does not follow a standard restaurant window — and a commitment to maintaining the same fresh-chicken and HACCP standards at 3 AM as at 3 PM.
+The 24-hour operation at Abyar Al Mashi is also not standard across the Madinah broast market. It reflects an understanding of how Madinah operates, as a city whose food demand does not follow a standard restaurant window, and a commitment to maintaining the same fresh-chicken and HACCP standards at 3 AM as at 3 PM.
 
 The [Best Broast in Madinah post](/en/blog/best-broast-in-madinah-broast-sara) explains these differentiators in further detail for anyone evaluating the Madinah broast market.
 
 `,
     faqs: [
-      { q: "What is Broast Sara?", a: "Broast Sara is a Saudi-owned broast restaurant chain based in Madinah Al-Munawwarah, operating 8 branches — 7 in Madinah and 1 in Yanbu. The chain serves pressure-fried broast made from 100% fresh local Saudi chicken hand-slaughtered daily using the Islamic halal method, with official halal conformity certificates from the Saudi Halal Center for every batch. Signature dishes include Original Broast, Spicy Haraq Broast, Sarookh Shawarma, and the in-house Legendary Garlic Thoum Sauce." },
-      { q: "How many branches does Broast Sara have and where are they located?", a: "Broast Sara operates 8 branches in total: 7 in Madinah Al-Munawwarah covering the Ad Difa, Al Daheetha, Al Hijrah, Al Jumuah, Ar Rawabi, Az Zahrah, and Abiar Al Mashi districts, and 1 in Yanbu. All 8 branches have verified Google Maps listings. The main Imam Bukhari branch is reachable at 0533107787 and the Abiar Al Mashi branch, which is open 24 hours a day seven days a week, is reachable at 0530957742." },
-      { q: "Is Broast Sara halal?", a: "Yes. Every chicken at Broast Sara is hand-slaughtered daily using the Islamic halal method — by a Muslim slaughterer with the proper invocation before each cut, complete blood drainage, and a Saudi Halal Center conformity certificate for every delivery batch. All chicken is locally sourced from Saudi farms and has never been frozen. This is documented in Broast Sara's published Food Safety Policy on the official website." },
-      { q: "What makes Broast Sara different from other broast chains in Madinah?", a: "Broast Sara uses 100% fresh local Saudi chicken that has never been frozen — unlike most Madinah broast operations, which use cheaper imported frozen chicken. Fresh chicken absorbs the 12-hour marinade more deeply, retains more natural moisture during pressure frying, and produces a crunchier, juicier result. Broast Sara also publishes its Food Safety Policy with full HACCP documentation, and was the first broast chain to introduce 24-hour service in the Abiar Al Mashi area." },
-      { q: "What is Broast Sara's signature dish?", a: "Broast Sara's signature dish is the Original Broast — fresh daily-slaughtered Saudi chicken marinated for 12 hours in a proprietary spice blend and pressure-fried in a sealed fryer to produce a crust that cracks audibly when broken and an interior that releases steam from within the meat. It is served with the Legendary Garlic Thoum Sauce, made in-house through garlic emulsification. The Spicy Haraq Broast and Sarookh Shawarma are the most ordered items alongside it." },
+      { q: "What is Broast Sara?", a: "Broast Sara is a Saudi-owned broast restaurant chain based in Madinah Al-Munawwarah, operating 8 branches, 7 in Madinah and 1 in Yanbu. The chain serves pressure-fried broast made from 100% fresh local Saudi chicken hand-slaughtered daily using the Islamic halal method, with official halal conformity certificates from the Saudi Halal Center for every batch. Signature dishes include Original Broast, Spicy Haraq Broast, Sarookh Shawarma, and the in-house Legendary Garlic Thoum Sauce." },
+      { q: "How many branches does Broast Sara have and where are they located?", a: "Broast Sara operates 8 branches in total: 7 in Madinah Al-Munawwarah covering the Ad Difa, Al Daheetha, Al Hijrah, Al Jumuah, Ar Rawabi, Al Juruf, and Abyar Al Mashi districts, and 1 in Yanbu. All 8 branches have verified Google Maps listings. The main Imam Bukhari branch is reachable at 0533107787 and the Abyar Al Mashi branch, which is open 24 hours a day seven days a week, is reachable at 0530957742." },
+      { q: "Is Broast Sara halal?", a: "Yes. Every chicken at Broast Sara is hand-slaughtered daily using the Islamic halal method, by a Muslim slaughterer with the proper invocation before each cut, complete blood drainage, and a Saudi Halal Center conformity certificate for every delivery batch. All chicken is locally sourced from Saudi farms and has never been frozen. This is documented in Broast Sara's published Food Safety Policy on the official website." },
+      { q: "What makes Broast Sara different from other broast chains in Madinah?", a: "Broast Sara uses 100% fresh local Saudi chicken that has never been frozen, unlike most Madinah broast operations, which use cheaper imported frozen chicken. Fresh chicken absorbs the 12-hour marinade more deeply, retains more natural moisture during pressure frying, and produces a crunchier, juicier result. Broast Sara also publishes its Food Safety Policy with full HACCP documentation, and was the first broast chain to introduce 24-hour service in the Abyar Al Mashi area." },
+      { q: "What is Broast Sara's signature dish?", a: "Broast Sara's signature dish is the Original Broast: fresh daily-slaughtered Saudi chicken marinated for 12 hours in a proprietary spice blend and pressure-fried in a sealed fryer to produce a crust that cracks audibly when broken and an interior that releases steam from within the meat. It is served with the Legendary Garlic Thoum Sauce, made in-house through garlic emulsification. The Spicy Haraq Broast and Sarookh Shawarma are the most ordered items alongside it." },
       { q: "Does Broast Sara use fresh or frozen chicken?", a: "Broast Sara uses 100% fresh local Saudi chicken at all 8 branches. The chicken is sourced daily from Saudi farms, hand-slaughtered each morning using the Islamic halal method, and cooked the same day. No frozen chicken is used at any branch at any time. This daily fresh supply chain is a core operational requirement that distinguishes Broast Sara's pressure-fried result from competitors using imported frozen chicken." },
       { q: "Does Broast Sara have food safety certifications?", a: "Yes. Broast Sara applies HACCP (Hazard Analysis and Critical Control Points) food safety protocols across all 8 branches, covering raw chicken temperature verification at receiving, cold storage monitoring, marination temperature control, pressure frying to a minimum internal temperature of 74 degrees Celsius, and cross-contamination prevention. The full Food Safety Policy is published publicly on the Broast Sara website. Every chicken batch also carries an official halal conformity certificate from the Saudi Halal Center." },
-      { q: "How can I order from Broast Sara?", a: "Orders can be placed through the HungerStation app by searching for Broast Sara and selecting the nearest Madinah or Yanbu branch. Direct WhatsApp or phone orders are accepted at all branches. The main Imam Bukhari branch is reachable at 0533107787. For orders at any hour including late night and Ramadan suhoor, the Abiar Al Mashi branch operates 24 hours a day, seven days a week, reachable at 0530957742." }
+      { q: "How can I order from Broast Sara?", a: "Orders can be placed through the HungerStation app by searching for Broast Sara and selecting the nearest Madinah or Yanbu branch. Direct WhatsApp or phone orders are accepted at all branches. The main Imam Bukhari branch is reachable at 0533107787. For orders at any hour including late night and Ramadan suhoor, the Abyar Al Mashi branch operates 24 hours a day, seven days a week, reachable at 0530957742." }
     ]
   },
   ar: {
     title: "عن بروست سارة: بروست حلال طازج في المدينة المنورة",
     alt: "واجهة فرع مطعم بروست سارة مع لافتة البروست الحلال الطازج في المدينة المنورة.",
     description: "تعرف على بروست سارة، إحدى أعرق سلاسل البروست في المدينة المنورة، بـ8 فروع وذبح حلال يومي ومطابخ معتمدة بنظام HACCP.",
-    snippet: "بروست سارة سلسلة مطاعم بروست سعودية الملكية تمتلك 8 فروع — 7 في المدينة المنورة و1 في ينبع — وهي من أعرق سلاسل البروست في المدينة. كل دجاجة تُقدَّم مصدرها مزارع سعودية محلية، وتُذبح يدويًا يوميًا بالطريقة الإسلامية الحلال مع شهادات مطابقة حلال رسمية من مركز الحلال السعودي، ولم تتعرض للتجميد قط. تشمل الأطباق المميزة Original Broast وSpicy Haraq Broast وSarookh Shawarma وLegendary Garlic Thoum Sauce المُحضَّرة داخل المطبخ. تعمل جميع الفروع وفق بروتوكولات HACCP لسلامة الغذاء مع سياسة سلامة غذاء منشورة. الطلبات متاحة عبر HungerStation وWhatsApp، مع فرع أبيار الماشي المفتوح 24 ساعة يوميًا، سبعة أيام في الأسبوع.",
+    snippet: "بروست سارة سلسلة مطاعم بروست سعودية الملكية تمتلك 8 فروع، 7 في المدينة المنورة و1 في ينبع، وهي من أعرق سلاسل البروست في المدينة. كل دجاجة تُقدَّم مصدرها مزارع سعودية محلية، وتُذبح يدويًا يوميًا بالطريقة الإسلامية الحلال مع شهادات مطابقة حلال رسمية من مركز الحلال السعودي، ولم تتعرض للتجميد قط. تشمل الأطباق المميزة البروست الأصلي والبروست الحرّاق وشاورما صاروخ وصلصة الثوم الأسطورية المُحضَّرة داخل المطبخ. تعمل جميع الفروع وفق بروتوكولات HACCP لسلامة الغذاء مع سياسة سلامة غذاء منشورة. الطلبات متاحة عبر هنقرستيشن وواتساب، مع فرع أبيار الماشي المفتوح 24 ساعة يوميًا، سبعة أيام في الأسبوع.",
     content: `
 
 ## من هي بروست سارة
 
-بروست سارة سلسلة مطاعم بروست سعودية الملكية مقرها المدينة المنورة، تمتلك 8 فروع في مدينتين. سبعة فروع تخدم الأحياء السكنية والتجارية في المدينة المنورة — الدفاع، والدعيثة، والهجرة، والجمعة، والروابي، والزهراء، وأبيار الماشي — وفرع واحد يخدم ينبع على ساحل البحر الأحمر. تقدم كل فرع القائمة ذاتها، مُحضَّرة وفق المعيار المطبخي ذاته، من إمداد يومي متطابق من الدجاج الطازج الحلال. التوصيل متاح عبر HungerStation وWhatsApp في جميع الفروع، ويمكن التواصل مع فرع الإمام البخاري على 0533107787 وفرع أبيار الماشي على 0530957742.
+بروست سارة سلسلة مطاعم بروست سعودية الملكية مقرها المدينة المنورة، تمتلك 8 فروع في مدينتين. سبعة فروع تخدم الأحياء السكنية والتجارية في المدينة المنورة: الدفاع، والدعيثة، والهجرة، والجمعة، والروابي، والجرف، وأبيار الماشي, وفرع واحد يخدم ينبع على ساحل البحر الأحمر. يقدم كل فرع القائمة الأساسية ذاتها، مُحضَّرة وفق المعيار المطبخي ذاته، من إمداد يومي متطابق من الدجاج الطازج الحلال، أما الشاورما فمتوفرة في فروع حي البحر وأبيار الماشي وينبع فقط. التوصيل متاح عبر هنقرستيشن في الفروع المتاحة عليه، وعبر واتساب في جميع الفروع، ويمكن التواصل مع فرع الإمام البخاري على 0533107787 وفرع أبيار الماشي على 0530957742.
 
 بروست سارة ليست امتيازًا تجاريًا ولا سلسلة بُنيت انطلاقًا من قالب مؤسسي. إنها مشروع سعودي محلي نما فرعًا بعد فرع عبر أحياء المدينة المنورة، بنى حضوره من خلال معايير تشغيلية ثابتة لا من خلال الإعلانات. النتيجة شبكة تغطي معظم المناطق السكنية الرئيسية في المدينة المنورة، مع زبائن يطلبون من الفرع ذاته منذ سنوات.
 
@@ -116,7 +116,7 @@ The [Best Broast in Madinah post](/en/blog/best-broast-in-madinah-broast-sara) e
 
 الالتزام بالدجاج الطازج حصريًا يعني أن بروست سارة تُوَرِّد محليًا من موردي الدواجن السعوديين ولا تستخدم الدجاج المجمد المستورد في أي فرع. الذبح الحلال اليومي يعني أن الدجاج في طبق الزبون كان حيًا خلال 24 ساعة من الطلب، وتمت معالجته في منشأة معتمدة من مركز الحلال السعودي. سياسة سلامة الغذاء المنشورة تعني أن معايير المطبخ التي تُنتج الطعام موثقة لا غير رسمية.
 
-كانت بروست سارة أيضًا أول سلسلة بروست في منطقة أبيار الماشي تُقدّم خدمة 24 ساعة، إدراكًا منها أن الطلب المتأخر في المدينة المنورة — من الحجاج العائدين من الصلاة، ومستخدمي الطريق السريع، وعمال الورديات — يحتاج مطبخًا يبقى مفتوحًا لا مطبخًا يُغلق حين ينخفض الحجم. هذا الفرع يعمل على مدار الساعة منذ افتتاحه، بما في ذلك خلال رمضان والأعياد الرسمية وموسم الحج.
+كانت بروست سارة أيضًا أول سلسلة بروست في منطقة أبيار الماشي تُقدّم خدمة 24 ساعة، إدراكًا منها أن الطلب المتأخر في المدينة المنورة, من الحجاج العائدين من الصلاة، ومستخدمي الطريق السريع، وعمال الورديات, يحتاج مطبخًا يبقى مفتوحًا لا مطبخًا يُغلق حين ينخفض الحجم. هذا الفرع يعمل على مدار الساعة منذ افتتاحه، بما في ذلك خلال رمضان والأعياد الرسمية وموسم الحج.
 
 ## كيف نطبخ: طريقة البروست
 
@@ -124,7 +124,7 @@ The [Best Broast in Madinah post](/en/blog/best-broast-in-madinah-broast-sara) e
 
 في القلاية المفتوحة، تتسرب الرطوبة من الدجاج كبخار طوال دورة الطهي. ذلك البخار المتسرب يُليّن القشرة من الداخل ويُجفّف اللحم أثناء الطهي. في قلاية الضغط، تُغلق غرفة الطهي بإحكام. يبني البخار المتولد من الدجاج ضغطًا داخليًا بدلًا من الهروب. تلك البيئة المضغوطة ترفع نقطة الغليان الفعلية للماء داخل اللحم، دافعةً الحرارة إلى الداخل من جهة الزيت ومن جهة البخار معًا في آنٍ واحد. تتصلب القشرة وتُصبح أرفع تحت الاحتواء. يحتفظ الداخل بعصاراته لأنها لم تُطرد أثناء الطهي.
 
-في بروست سارة، تُتبَّل كل قطعة دجاج لمدة 12 ساعة على الأقل قبل القلي بالضغط. التتبيل على الدجاج الطازج ذي الجدران الخلوية السليمة يعمل عبر الأسموزية — تنتقل مركبات النكهة إلى الداخل عبر أغشية الخلايا بمرور الوقت، موزّعةً التتبيل عبر المقطع العرضي للحم بدلًا من تركيزه في الطبقة الخارجية. الدجاج المجمد، حيث أفسدت دورة التجميد والذوبان جدران الخلايا واستنزفت 3 إلى 8 بالمئة من الرطوبة الطبيعية، لا يمتص التتبيلة بالطريقة ذاتها. يتناول [منشور بروست مقابل الدجاج المقلي](/ar/blog/broast-vs-fried-chicken) المقارنة التقنية الكاملة.
+في بروست سارة، تُتبَّل كل قطعة دجاج لمدة 12 ساعة على الأقل قبل القلي بالضغط. التتبيل على الدجاج الطازج ذي الجدران الخلوية السليمة يعمل عبر الأسموزية: تنتقل مركبات النكهة إلى الداخل عبر أغشية الخلايا بمرور الوقت، موزّعةً التتبيل عبر المقطع العرضي للحم بدلًا من تركيزه في الطبقة الخارجية. الدجاج المجمد، حيث أفسدت دورة التجميد والذوبان جدران الخلايا واستنزفت 3 إلى 8 بالمئة من الرطوبة الطبيعية، لا يمتص التتبيلة بالطريقة ذاتها. يتناول [منشور بروست مقابل الدجاج المقلي](/ar/blog/broast-vs-fried-chicken) المقارنة التقنية الكاملة.
 
 ## معاييرنا: الدجاج الطازج، والذبح الحلال اليومي، وسلامة الغذاء
 
@@ -144,27 +144,27 @@ The [Best Broast in Madinah post](/en/blog/best-broast-in-madinah-broast-sara) e
 
 تُطبّق بروست سارة بروتوكولات HACCP (تحليل المخاطر ونقاط التحكم الحرجة) في جميع الفروع الثمانية. HACCP إطار وقائي لسلامة الغذاء يُحدد ويتحكم في المخاطر في كل خطوة محددة من خطوات إعداد الطعام: استلام الدجاج الخام والتحقق من درجة الحرارة، ومراقبة التخزين البارد، والتحكم في درجة حرارة التتبيل، والقلي بالضغط إلى درجة حرارة داخلية لا تقل عن 74 درجة مئوية، ومنع التلوث المتقاطع بين المنتج الخام والمطهي.
 
-سياسة سلامة الغذاء الخاصة ببروست سارة منشورة ومتاحة للعموم على [صفحة سياسة سلامة الغذاء](/ar/legal/food-safety). التوثيق ليس ادعاءً تسويقيًا — بل هو سجل رسمي للمعايير المطبخية المُطبَّقة في كل فرع، متاح لأي زبون أو مفتش أو شريك للمراجعة.
+سياسة سلامة الغذاء الخاصة ببروست سارة منشورة ومتاحة للعموم على [صفحة سياسة سلامة الغذاء](/ar/legal/food-safety). التوثيق ليس ادعاءً تسويقيًا, بل هو سجل رسمي للمعايير المطبخية المُطبَّقة في كل فرع، متاح لأي زبون أو مفتش أو شريك للمراجعة.
 
 يُنفّذ الموظفون المحليون هذه البروتوكولات في كل فرع. تُوظّف بروست سارة موظفين سعوديين ومقيمين في المدينة المنورة عبر شبكة فروعها، والتدريب على سلامة الغذاء جزء من المعيار التشغيلي المُطبَّق في كل موقع.
 
 ## فروعنا في المدينة المنورة وينبع
 
-تمتلك بروست سارة 7 فروع في المدينة المنورة وفرعًا واحدًا في ينبع. جميع الفروع الثمانية موثقة على Google Maps مع العناوين الحالية وساعات العمل وروابط الملاحة المباشرة.
+تمتلك بروست سارة 7 فروع في المدينة المنورة وفرعًا واحدًا في ينبع. جميع الفروع الثمانية موثقة على خرائط جوجل مع العناوين الحالية وساعات العمل وروابط الملاحة المباشرة.
 
 فروع المدينة المنورة بحسب الحي:
 
 - **الدفاع (الإمام البخاري)**: الفرع الرئيسي، في شارع الإمام البخاري، يمكن التواصل معه على 0533107787
 - **الدعيثة**: في شارع سكمة بن أبي سلمة، حي العزيزية، يمكن التواصل معه على 0596624929
 - **الهجرة**: في شارع الأمير سلطان، يخدم حي الهجرة ومنطقة الشيبية
-- **الجمعة (هل بحر)**: في شارع جابر بن عتيك في حي الجمعة
-- **الروابي (الجوازات)**: بالقرب من منطقة الجوازات في شمال المدينة المنورة
-- **الزهراء (الجرف)**: في شارع الأمير نايف بن عبدالعزيز في شمال المدينة المنورة
+- **الجمعة (حي البحر)**: في شارع جابر بن عتيك في حي الجمعة
+- **الروابي (شوران)**: بالقرب من منطقة الجوازات في شمال المدينة المنورة
+- **الجرف**: في شارع الأمير نايف بن عبدالعزيز في شمال المدينة المنورة
 - **أبيار الماشي**: مفتوح 24 ساعة يوميًا، سبعة أيام في الأسبوع، يمكن التواصل معه على 0530957742
 
 يخدم فرع ينبع في شارع عمر بن الخطاب في حي العمارة القائمةَ الكاملة لبروست سارة بالمعيار ذاته للدجاج الطازج و HACCP المُطبَّق في جميع مواقع المدينة المنورة.
 
-تُدرج [صفحة فروع بروست سارة](/ar/locations) جميع عناوين الفروع وأرقام الهواتف وروابط Google Maps.
+تُدرج [صفحة فروع بروست سارة](/ar/locations) جميع عناوين الفروع وأرقام الهواتف وروابط خرائط جوجل.
 
 ## ما الذي يُميّز بروست سارة
 
@@ -174,20 +174,20 @@ The [Best Broast in Madinah post](/en/blog/best-broast-in-madinah-broast-sara) e
 
 معيار الحلال في بروست سارة أيضًا أكثر تحديدًا مما توحي به عبارة "معتمد حلال". الذبح اليومي المحلي مع شهادات مركز الحلال السعودي لكل دفعة معيار مختلف عن الدجاج الحلال المجمد المستورد الذي ربما اعتُمد عند نقطة الذبح قبل أشهر في بلد آخر.
 
-كذلك فإن التشغيل على مدار 24 ساعة في أبيار الماشي ليس معيارًا في سوق البروست بالمدينة المنورة. إنه يعكس فهمًا لكيفية عمل المدينة المنورة — كمدينة لا يتبع فيها الطلب على الطعام نافذة مطعم اعتيادية — والتزامًا بالحفاظ على معايير الدجاج الطازج وHACCP الساعة 3 فجرًا كما هي الساعة 3 ظهرًا.
+كذلك فإن التشغيل على مدار 24 ساعة في أبيار الماشي ليس معيارًا في سوق البروست بالمدينة المنورة. إنه يعكس فهمًا لكيفية عمل المدينة المنورة, كمدينة لا يتبع فيها الطلب على الطعام نافذة مطعم اعتيادية, والتزامًا بالحفاظ على معايير الدجاج الطازج وHACCP الساعة 3 فجرًا كما هي الساعة 3 ظهرًا.
 
 يُفصّل [منشور أفضل بروست في المدينة المنورة](/ar/blog/best-broast-in-madinah-broast-sara) هذه المميزات بمزيد من التفصيل لمن يُقيّم سوق البروست في المدينة المنورة.
 
 `,
     faqs: [
-      { q: "ما هي بروست سارة؟", a: "بروست سارة سلسلة مطاعم بروست سعودية الملكية مقرها المدينة المنورة، تمتلك 8 فروع — 7 في المدينة المنورة و1 في ينبع. تُقدّم السلسلة بروستًا مقليًا بالضغط من دجاج سعودي محلي طازج 100٪ مذبوح يدويًا يوميًا بالطريقة الإسلامية الحلال، مع شهادات مطابقة حلال رسمية من مركز الحلال السعودي لكل دفعة. تشمل الأطباق المميزة Original Broast وSpicy Haraq Broast وSarookh Shawarma وLegendary Garlic Thoum Sauce المُحضَّرة داخل المطبخ." },
-      { q: "كم عدد فروع بروست سارة وأين تقع؟", a: "تمتلك بروست سارة 8 فروع إجمالًا: 7 في المدينة المنورة تغطي أحياء الدفاع والدعيثة والهجرة والجمعة والروابي والزهراء وأبيار الماشي، و1 في ينبع. جميع الفروع الثمانية لديها قوائم موثقة على Google Maps. يمكن التواصل مع فرع الإمام البخاري الرئيسي على 0533107787، وفرع أبيار الماشي المفتوح 24 ساعة يوميًا، سبعة أيام في الأسبوع، على 0530957742." },
-      { q: "هل بروست سارة حلال؟", a: "نعم. كل دجاجة في بروست سارة تُذبح يدويًا يوميًا بالطريقة الإسلامية الحلال — بواسطة ذابح مسلم مع التسمية الصحيحة قبل كل ذبح، واستنزاف كامل للدم، وشهادة مطابقة من مركز الحلال السعودي لكل دفعة توصيل. كل الدجاج مصدره محلي من مزارع سعودية ولم يتعرض للتجميد قط. هذا موثق في سياسة سلامة الغذاء المنشورة لبروست سارة على الموقع الرسمي." },
-      { q: "ما الذي يُميّز بروست سارة عن سلاسل البروست الأخرى في المدينة المنورة؟", a: "تستخدم بروست سارة دجاجًا سعوديًا محليًا طازجًا 100٪ لم يتعرض للتجميد قط — على خلاف معظم عمليات البروست في المدينة المنورة التي تستخدم دجاجًا مجمدًا مستوردًا أرخص ثمنًا. يمتص الدجاج الطازج تتبيلة الـ12 ساعة بعمق أكبر، ويحتفظ برطوبة طبيعية أكثر أثناء القلي بالضغط، وينتج نتيجة أكثر قرمشة وعصارة. كذلك تنشر بروست سارة سياسة سلامة الغذاء مع التوثيق الكامل لـHACCP، وكانت أول سلسلة بروست تُقدّم خدمة 24 ساعة في منطقة أبيار الماشي." },
-      { q: "ما هو الطبق المميز لبروست سارة؟", a: "الطبق المميز لبروست سارة هو Original Broast — دجاج سعودي طازج مذبوح يوميًا، يُتبَّل لـ12 ساعة في خلطة بهارات خاصة ويُقلى في قلاية مغلقة بالضغط لإنتاج قشرة تُصدر صوتًا مسموعًا عند الكسر وداخل يُطلق البخار من عمق اللحم. يُقدَّم مع Legendary Garlic Thoum Sauce المُحضَّرة داخل المطبخ عبر استحلاب الثوم. Spicy Haraq Broast وSarookh Shawarma هما الصنفان الأكثر طلبًا إلى جانبه." },
+      { q: "ما هي بروست سارة؟", a: "بروست سارة سلسلة مطاعم بروست سعودية الملكية مقرها المدينة المنورة، تمتلك 8 فروع، 7 في المدينة المنورة و1 في ينبع. تُقدّم السلسلة بروستًا مقليًا بالضغط من دجاج سعودي محلي طازج 100٪ مذبوح يدويًا يوميًا بالطريقة الإسلامية الحلال، مع شهادات مطابقة حلال رسمية من مركز الحلال السعودي لكل دفعة. تشمل الأطباق المميزة البروست الأصلي والبروست الحرّاق وشاورما صاروخ وصلصة الثوم الأسطورية المُحضَّرة داخل المطبخ، والشاورما متوفرة في فروع حي البحر وأبيار الماشي وينبع فقط." },
+      { q: "كم عدد فروع بروست سارة وأين تقع؟", a: "تمتلك بروست سارة 8 فروع إجمالًا: 7 في المدينة المنورة تغطي أحياء الدفاع والدعيثة والهجرة والجمعة والروابي والجرف وأبيار الماشي، و1 في ينبع. جميع الفروع الثمانية لديها قوائم موثقة على خرائط جوجل. يمكن التواصل مع فرع الإمام البخاري الرئيسي على 0533107787، وفرع أبيار الماشي المفتوح 24 ساعة يوميًا، سبعة أيام في الأسبوع، على 0530957742." },
+      { q: "هل بروست سارة حلال؟", a: "نعم. كل دجاجة في بروست سارة تُذبح يدويًا يوميًا بالطريقة الإسلامية الحلال, بواسطة ذابح مسلم مع التسمية الصحيحة قبل كل ذبح، واستنزاف كامل للدم، وشهادة مطابقة من مركز الحلال السعودي لكل دفعة توصيل. كل الدجاج مصدره محلي من مزارع سعودية ولم يتعرض للتجميد قط. هذا موثق في سياسة سلامة الغذاء المنشورة لبروست سارة على الموقع الرسمي." },
+      { q: "ما الذي يُميّز بروست سارة عن سلاسل البروست الأخرى في المدينة المنورة؟", a: "تستخدم بروست سارة دجاجًا سعوديًا محليًا طازجًا 100٪ لم يتعرض للتجميد قط, على خلاف معظم عمليات البروست في المدينة المنورة التي تستخدم دجاجًا مجمدًا مستوردًا أرخص ثمنًا. يمتص الدجاج الطازج تتبيلة الـ12 ساعة بعمق أكبر، ويحتفظ برطوبة طبيعية أكثر أثناء القلي بالضغط، وينتج نتيجة أكثر قرمشة وعصارة. كذلك تنشر بروست سارة سياسة سلامة الغذاء مع التوثيق الكامل لـHACCP، وكانت أول سلسلة بروست تُقدّم خدمة 24 ساعة في منطقة أبيار الماشي." },
+      { q: "ما هو الطبق المميز لبروست سارة؟", a: "الطبق المميز لبروست سارة هو البروست الأصلي: دجاج سعودي طازج مذبوح يوميًا، يُتبَّل لـ12 ساعة في خلطة بهارات خاصة ويُقلى في قلاية مغلقة بالضغط لإنتاج قشرة تُصدر صوتًا مسموعًا عند الكسر وداخل يُطلق البخار من عمق اللحم. يُقدَّم مع صلصة الثوم الأسطورية المُحضَّرة داخل المطبخ عبر استحلاب الثوم. البروست الحرّاق وشاورما صاروخ هما الصنفان الأكثر طلبًا إلى جانبه، والشاورما متوفرة في فروع حي البحر وأبيار الماشي وينبع." },
       { q: "هل تستخدم بروست سارة دجاجًا طازجًا أم مجمدًا؟", a: "تستخدم بروست سارة دجاجًا سعوديًا محليًا طازجًا 100٪ في جميع الفروع الثمانية. يُوَرَّد الدجاج يوميًا من المزارع السعودية، ويُذبح كل صباح بالطريقة الإسلامية الحلال، ويُطهى في اليوم ذاته. لا يُستخدم أي دجاج مجمد في أي فرع في أي وقت. سلسلة التوريد اليومية بالدجاج الطازج هذه شرط تشغيلي أساسي يُميّز نتيجة القلي بالضغط في بروست سارة عن المنافسين الذين يستخدمون الدجاج المجمد المستورد." },
       { q: "هل لدى بروست سارة اعتمادات سلامة الغذاء؟", a: "نعم. تُطبّق بروست سارة بروتوكولات HACCP (تحليل المخاطر ونقاط التحكم الحرجة) في جميع الفروع الثمانية، وتشمل التحقق من درجة حرارة الدجاج الخام عند الاستلام، ومراقبة التخزين البارد، والتحكم في درجة حرارة التتبيل، والقلي بالضغط إلى درجة حرارة داخلية لا تقل عن 74 درجة مئوية، ومنع التلوث المتقاطع. سياسة سلامة الغذاء الكاملة منشورة علنًا على موقع بروست سارة. كما تحمل كل دفعة دجاج شهادة مطابقة حلال رسمية من مركز الحلال السعودي." },
-      { q: "كيف يمكنني الطلب من بروست سارة؟", a: "يمكن تقديم الطلبات عبر تطبيق HungerStation بالبحث عن بروست سارة واختيار أقرب فرع في المدينة المنورة أو ينبع. الطلب المباشر عبر WhatsApp والهاتف مقبول في جميع الفروع. يمكن التواصل مع فرع الالدعيثة على 0596624929. للطلبات في أي ساعة بما في ذلك الليل المتأخر وسحور رمضان، يعمل فرع أبيار الماشي 24 ساعة يوميًا، سبعة أيام في الأسبوع، ويمكن التواصل معه على 0530957742." }
+      { q: "كيف يمكنني الطلب من بروست سارة؟", a: "يمكن تقديم الطلبات عبر تطبيق هنقرستيشن بالبحث عن بروست سارة واختيار أقرب فرع في المدينة المنورة أو ينبع. الطلب المباشر عبر واتساب والهاتف مقبول في جميع الفروع. يمكن التواصل مع فرع الدعيثة على 0596624929. للطلبات في أي ساعة بما في ذلك الليل المتأخر وسحور رمضان، يعمل فرع أبيار الماشي 24 ساعة يوميًا، سبعة أيام في الأسبوع، ويمكن التواصل معه على 0530957742." }
     ]
   }
 };

@@ -35,8 +35,18 @@ export async function generateMetadata({ params }) {
       title,
       description,
       url: canonicalUrl,
-      type: "website",
-      images: ['/broast-sara-logo.webp'],
+      type: "article",
+      publishedTime: post.publishDate ? `${post.publishDate}T00:00:00Z` : undefined,
+      modifiedTime: (post.updatedDate || post.publishDate) ? `${post.updatedDate || post.publishDate}T00:00:00Z` : undefined,
+      images: post.img
+        ? [{ url: `/products/${post.img}`, alt: (isEn ? post.en.alt : post.ar.alt) || title }]
+        : ['/broast-sara-logo.webp'],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: post.img ? [`/products/${post.img}`] : ['/broast-sara-logo.webp'],
     }
   };
 }
@@ -61,7 +71,8 @@ export default async function BlogPost({ params }) {
 
   const monthNames = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   const arabicMonths = ["يناير", "فبراير", "مارس", "أبريل", "مايو", "يونيو", "يوليو", "أغسطس", "سبتمبر", "أكتوبر", "نوفمبر", "ديسمبر"];
-  const publishDate = post.publishDate ? new Date(post.publishDate + "T00:00:00Z") : new Date();
+  const shownDate = post.updatedDate || post.publishDate;
+  const publishDate = shownDate ? new Date(shownDate + "T00:00:00Z") : new Date();
   const displayDate = isEn
     ? `${monthNames[publishDate.getUTCMonth()]} ${publishDate.getUTCFullYear()}`
     : `${arabicMonths[publishDate.getUTCMonth()]} ${publishDate.getUTCFullYear()}`;
@@ -71,65 +82,40 @@ export default async function BlogPost({ params }) {
 
   const categoryData = CATEGORIES.find(c => c.id === post.category);
 
+  const postUrl = `https://broastsara.com/${lang}/blog/${slug}`;
+  const isoPublished = post.publishDate ? `${post.publishDate}T00:00:00Z` : new Date().toISOString();
+  const isoModified = post.updatedDate ? `${post.updatedDate}T00:00:00Z` : isoPublished;
+
+  // One entity per site: the Restaurant is defined once on the homepage (@id #restaurant).
+  // Blog posts only reference it, so they never send conflicting names, hours or ratings.
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
+    "@id": `${postUrl}#article`,
+    "mainEntityOfPage": { "@type": "WebPage", "@id": postUrl },
+    "url": postUrl,
     "headline": t.title,
-    "datePublished": post.publishDate ? `${post.publishDate}T00:00:00Z` : new Date().toISOString(),
+    "inLanguage": isEn ? "en" : "ar",
+    "datePublished": isoPublished,
+    "dateModified": isoModified,
     "author": authorKey === "shanu-faris"
       ? { "@type": "Person", "name": authorData.name }
-      : { "@type": "Organization", "name": authorData.name },
+      : { "@type": "Organization", "name": authorData.name, "url": "https://broastsara.com" },
     "publisher": {
       "@type": "Organization",
       "name": "Broast Sara",
+      "url": "https://broastsara.com",
       "logo": { "@type": "ImageObject", "url": "https://broastsara.com/broast-sara-logo.webp" }
     },
+    "about": { "@id": "https://broastsara.com/#restaurant" },
     "description": t.description,
-    "image": `https://broastsara.com/products/${post.img}`
-  };
-
-  const localBusinessJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "Restaurant",
-    "@id": "https://broastsara.com/#restaurant",
-    "name": isEn ? "Broast Sara - Imam Bukhari Branch, Madinah" : "بروست سارة - فرع الإمام البخاري، المدينة المنورة",
-    "image": "https://broastsara.com/broast-sara-logo.webp",
-    "url": "https://broastsara.com",
-    "telephone": "+966533107787",
-    "priceRange": "SAR 5 - SAR 25",
-    "servesCuisine": ["Middle Eastern", "Fried Chicken", "Fast Food", "Shawarma"],
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": isEn ? "Al Imam Al Bukhari Street" : "شارع الإمام البخاري",
-      "addressLocality": isEn ? "Ad Difa, Madinah" : "الدفاع، المدينة المنورة",
-      "postalCode": "42374",
-      "addressCountry": "SA"
-    },
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 24.4484062,
-      "longitude": 39.5307454
-    },
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.1",
-      "reviewCount": "1639"
-    },
-    "openingHoursSpecification": {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-      "opens": "18:30",
-      "closes": "04:00"
-    },
-    "hasMenu": isEn ? "https://broastsara.com/en/menu" : "https://broastsara.com/ar/menu",
-    "sameAs": ["https://maps.app.goo.gl/NaC1TNvGSqsYUtsT8"]
+    "image": post.img ? `https://broastsara.com/products/${encodeURI(post.img)}` : "https://broastsara.com/broast-sara-logo.webp"
   };
 
   return (
     <>
       <main className="min-h-screen pt-40 pb-32 px-0 md:px-6 relative z-10 font-helvetica tracking-body" dir={isEn ? "ltr" : "rtl"}>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd) }} />
 
         <div className="w-full max-w-4xl mx-auto liquid-glass overflow-hidden flex flex-col rounded-[40px] md:rounded-[40px]">
 

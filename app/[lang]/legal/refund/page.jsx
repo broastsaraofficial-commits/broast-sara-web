@@ -6,17 +6,17 @@ export async function generateMetadata({ params }) {
   const lang = resolvedParams.lang || "ar";
   const isEn = lang === "en";
   return {
-    title: isEn ? "Refund and Cancellation Policy — Broast Sara" : "سياسة الاسترداد والإلغاء — بروست سارة",
+    title: isEn ? "Refund and Cancellation Policy | Broast Sara" : "سياسة الاسترداد والإلغاء | بروست سارة",
     description: isEn
       ? "Broast Sara Madinah's refund and cancellation policy for direct orders, HungerStation orders, and quality complaints."
       : "سياسة الاسترداد والإلغاء لبروست سارة في المدينة المنورة للطلبات المباشرة وطلبات HungerStation وشكاوى الجودة.",
     alternates: langAlternates(lang, "/legal/refund"),
            openGraph: {
-     title: isEn ? "Food Safety Policy — Broast Sara" : "سياسة سلامة الغذاء — بروست سارة",
-     description: isEn ? "Broast Sara's food safety policy explains the HACCP protocols, daily halal sourcing, and hygiene standards behind every meal served in Madinah." : "تشرح سياسة سلامة الغذاء في بروست سارة بروتوكولات HACCP والمصادر الحلال اليومية ومعايير النظافة.",
-    url: `https://broastsara.com/${lang}/legal/food-safety`,
+     title: isEn ? "Refund and Cancellation Policy | Broast Sara" : "سياسة الاسترداد والإلغاء | بروست سارة",
+     description: isEn ? "Broast Sara's refund and cancellation policy for direct orders, HungerStation orders and quality complaints in Madinah." : "سياسة الاسترداد والإلغاء في بروست سارة للطلبات المباشرة وطلبات هنقرستيشن وشكاوى الجودة في المدينة المنورة.",
+    url: `https://broastsara.com/${lang}/legal/refund`,
      type: 'website',
-     images: [{ url: '/broast-sara-logo.webp', width: 1080, height: 1350, alt: isEn ? 'Broast Sara Food Safety' : 'سلامة غذاء بروست سارة' }],
+     images: [{ url: '/broast-sara-logo.webp', width: 1080, height: 1350, alt: isEn ? 'Broast Sara Refund Policy' : 'سياسة الاسترداد في بروست سارة' }],
    },
   };
 }
@@ -155,7 +155,7 @@ export default async function RefundPage({ params }) {
             <Link href={t.footerLinks.aboutHref} className="text-[#FFD700] hover:underline hover:text-white transition-colors">
               {t.footerLinks.aboutText}
             </Link>
-            {isEn ? " — " : " — "}
+            {isEn ? " | " : " | "}
             <Link href={t.footerLinks.homeHref} className="text-[#FFD700] hover:underline hover:text-white transition-colors">
               {t.footerLinks.homeText}
             </Link>.

@@ -3,15 +3,15 @@ export const menuCategories = [
   { id: "nuggets", enTitle: "Nuggets & Fillets", arTitle: "مسحب وفيليه" },
   { id: "seafood", enTitle: "Seafood", arTitle: "المأكولات البحرية" },
   { id: "burgers", enTitle: "Burgers & Sandwiches", arTitle: "برجر وساندويتشات" },
-  { id: "shawarma", enTitle: "Shawarma", arTitle: "شاورما" },
+  { id: "shawarma", enTitle: "Shawarma", arTitle: "شاورما", enNote: "Shawarma is available at Hay Al Bahr, Abyar Al Mashi and Yanbu only.", arNote: "الشاورما متوفرة في فروع حي البحر وأبيار الماشي وينبع فقط." },
   { id: "sides", enTitle: "Sides & Sauces", arTitle: "إضافات وصوصات" },
   { id: "drinks", enTitle: "Beverages", arTitle: "مشروبات" },
   {
     id: "abiar-al-mashi",
-    enTitle: "Abiar Al Mashi Exclusive",
+    enTitle: "Abyar Al Mashi Exclusive",
     arTitle: "حصريات أبيار الماشي",
     exclusive: true,
-    enIntro: "Served only at our Abiar Al Mashi branch, open 24 hours. The full regular menu is also available there around the clock.",
+    enIntro: "Served only at our Abyar Al Mashi branch, open 24 hours. The full regular menu is also available there around the clock.",
     arIntro: "متوفرة فقط في فرع أبيار الماشي المفتوح على مدار 24 ساعة. القائمة الكاملة متوفرة أيضاً في الفرع طوال اليوم.",
     sections: [
       { id: "abiar-breakfast-plates", enTitle: "Breakfast Plates", arTitle: "صحون الفطور", enNote: "Served daily from 4:30 AM to 12:30 PM", arNote: "تُقدَّم يومياً من 4:30 فجراً حتى 12:30 ظهراً" },
@@ -1148,7 +1148,7 @@ export const menuItems = [
     },
     ar: {
       title: "صحن لحسة",
-      description: "تحفة من البيض المخفوق والمتبل بإتقان، مغطى بطبقة مخملية غنية من الجبن السائل الفاخر. غني، كريمي، وناعم النكهة—الخيار المفضل محلياً."
+      description: "تحفة من البيض المخفوق والمتبل بإتقان، مغطى بطبقة مخملية غنية من الجبن السائل الفاخر. غني، كريمي، وناعم النكهة، الخيار المفضل محلياً."
     }
   },
   {

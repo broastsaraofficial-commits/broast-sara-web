@@ -93,7 +93,7 @@ export default function MenuClient({ lang }) {
         <div className="flex flex-col items-start justify-center w-full">
           {cat.exclusive && (
             <span className="inline-block mb-3 px-4 py-1 rounded-full border border-[#FFD700]/60 text-[#FFD700] text-sm">
-              {isEn ? "Only at Abiar Al Mashi" : "متوفر فقط في فرع أبيار الماشي"}
+              {isEn ? "Only at Abyar Al Mashi" : "متوفر فقط في فرع أبيار الماشي"}
             </span>
           )}
           <div className="flex items-center gap-3 mb-2 justify-start">
@@ -236,6 +236,12 @@ export default function MenuClient({ lang }) {
                   {isEn ? cat.enTitle : cat.arTitle}
                 </h2>
 
+                {cat.enNote && (
+                  <p className="px-6 -mt-6 mb-12 max-w-3xl text-white text-lg leading-relaxed text-start">
+                    {isEn ? cat.enNote : cat.arNote}
+                  </p>
+                )}
+
                 {cat.exclusive && (
                   <div className="px-6 -mt-6 mb-12 max-w-3xl">
                     <p className="text-white text-lg leading-relaxed mb-4 text-start">
@@ -245,7 +251,7 @@ export default function MenuClient({ lang }) {
                       href={isEn ? "/en/locations/abiar-al-mashi" : "/ar/locations/abiar-al-mashi"}
                       className="text-[#FFD700] text-lg underline underline-offset-4"
                     >
-                      {isEn ? "Abiar Al Mashi branch location and phone" : "موقع فرع أبيار الماشي ورقم الهاتف"}
+                      {isEn ? "Abyar Al Mashi branch location and phone" : "موقع فرع أبيار الماشي ورقم الهاتف"}
                     </Link>
                   </div>
                 )}

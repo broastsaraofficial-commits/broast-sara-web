@@ -5,7 +5,7 @@ export async function generateMetadata({ params }) {
   const resolvedParams = await params;
   const isEn = resolvedParams.lang === "en";
   return {
-    title: isEn ? "Legal Hub — Broast Sara" : "المركز القانوني — بروست سارة | Legal Hub",
+    title: isEn ? "Legal Policies | Broast Sara" : "السياسات القانونية | بروست سارة",
     description: isEn ? "Access all Broast Sara legal policies, including food safety, privacy, terms of service, and refund policies." : "الوصول إلى جميع السياسات القانونية لبروست سارة، بما في ذلك سلامة الغذاء، الخصوصية، وشروط الخدمة وسياسة الاسترجاع.",
     alternates: langAlternates(resolvedParams.lang, "/legal")
   };
@@ -53,7 +53,7 @@ export default async function LegalHubPage({ params }) {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": isEn ? "Legal Hub — Broast Sara" : "المركز القانوني — بروست سارة",
+    "name": isEn ? "Legal Policies | Broast Sara" : "السياسات القانونية | بروست سارة",
     "description": isEn ? "Index of legal policies and regulatory commitments for Broast Sara." : "فهرس السياسات القانونية والالتزامات التنظيمية لمطاعم بروست سارة.",
     "publisher": { "@type": "Organization", "name": "Broast Sara" }
   };

@@ -9,12 +9,12 @@ export async function generateMetadata({ params }) {
 
     return {
         title: isEn ? "Broast Sara Menu & Prices | Madinah" : "منيو بروست سارة وأسعار البروست | المدينة المنورة",
-        description: isEn ? "Broast Sara's full menu with prices: 4-piece broast meal for 19 SAR, Saroukh shawarma, burgers and strips. Fresh Saudi chicken daily at 8 branches in Madinah and Yanbu." : "منيو بروست سارة كامل بالأسعار: وجبة بروست 4 قطع بـ19 ريال، شاورما صاروخ، برجر ومسحب. دجاج سعودي طازج يومياً في 8 فروع بالمدينة المنورة وينبع.",
+        description: isEn ? "Broast Sara menu and prices: 4 piece broast meal 19 SAR, chicken nuggets, Saroukh shawarma and burgers. Fresh Saudi chicken, 8 branches in Madinah and Yanbu." : "منيو بروست سارة كامل بالأسعار: وجبة بروست 4 قطع بـ19 ريال، شاورما صاروخ، برجر ومسحب. دجاج سعودي طازج يومياً في 8 فروع بالمدينة المنورة وينبع.",
         keywords: isEn ? "Broast Sara menu, Broast prices, Madinah fried chicken, Sarookh shawarma" : "منيو بروست سارة, أسعار بروست سارة, وجبات بروست, شاورما صاروخ, برجر دجاج المدينة",
         alternates: langAlternates(resolvedParams.lang, "/menu"),
            openGraph: {
      title: isEn ? "Broast Sara Menu & Prices | Madinah" : "منيو بروست سارة وأسعار البروست | المدينة المنورة",
-     description: isEn ? "Broast Sara's full menu with prices: 4-piece broast meal for 19 SAR, Saroukh shawarma, burgers and strips. Fresh Saudi chicken daily at 8 branches in Madinah and Yanbu." : "منيو بروست سارة كامل بالأسعار: وجبة بروست 4 قطع بـ19 ريال، شاورما صاروخ، برجر ومسحب. دجاج سعودي طازج يومياً في 8 فروع بالمدينة المنورة وينبع.",
+     description: isEn ? "Broast Sara menu and prices: 4 piece broast meal 19 SAR, chicken nuggets, Saroukh shawarma and burgers. Fresh Saudi chicken, 8 branches in Madinah and Yanbu." : "منيو بروست سارة كامل بالأسعار: وجبة بروست 4 قطع بـ19 ريال، شاورما صاروخ، برجر ومسحب. دجاج سعودي طازج يومياً في 8 فروع بالمدينة المنورة وينبع.",
      url: `https://broastsara.com/${resolvedParams.lang}/menu`,
      type: 'website',
      images: [{ url: '/broast-sara-logo.webp', width: 1080, height: 1350, alt: isEn ? 'Broast Sara Menu Madinah' : 'قائمة بروست سارة المدينة المنورة' }],
@@ -85,7 +85,7 @@ export default async function MenuPage({ params }) {
             },
             {
                 "@type": "MenuSection",
-                "name": isEn ? "Abiar Al Mashi Exclusive: Breakfast and Fresh Juices" : "حصريات فرع أبيار الماشي: الفطور والعصائر الطازجة",
+                "name": isEn ? "Abyar Al Mashi Exclusive: Breakfast and Fresh Juices" : "حصريات فرع أبيار الماشي: الفطور والعصائر الطازجة",
                 "hasMenuItem": menuItems.filter((item) => item.category === "abiar-al-mashi").map((item) => (
                     { "@type": "MenuItem", "name": isEn ? item.en.title : item.ar.title, "offers": item.sizes ? item.sizes.map((s) => ({ "@type": "Offer", "name": isEn ? s.en : s.ar, "price": s.price.toFixed(2), "priceCurrency": "SAR" })) : { "@type": "Offer", "price": item.price.toFixed(2), "priceCurrency": "SAR" } }
                 ))

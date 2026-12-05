@@ -16,7 +16,7 @@ export default function Footer() {
           <Image src="/broast-sara-logo.webp" alt="Broast Sara Logo" width={216} height={270} className="h-24 w-auto mb-2" />
           <div>
             <h2 className="text-3xl font-bold font-instrument mb-2 text-white">
-              {isEn ? "Broast Sara — Madinah" : "بروست سارة — المدينة المنورة"}
+              {isEn ? "Broast Sara, Madinah" : "بروست سارة، المدينة المنورة"}
             </h2>
             <p className="text-white text-lg leading-relaxed">
               {isEn ? "The best broast in Madinah." : "أفضل بروست في المدينة المنورة."}
@@ -36,15 +36,15 @@ export default function Footer() {
 
         <div className="flex flex-col gap-2">
           <h3 className="text-2xl text-[#FFD700] font-bold font-instrument mb-3">{isEn ? 'Our Branches' : 'دليل الفروع'}</h3>
-          <Link href={isEn ? "/en/locations/al-aziziyyah" : "/ar/locations/al-aziziyyah"} className="hover:text-[#FFD700] transition-colors text-lg text-white no-underline">{isEn ? 'Al Daheetha' : 'الدعيثة'}</Link>
+          <Link href={isEn ? "/en/locations/al-daheetha" : "/ar/locations/al-daheetha"} className="hover:text-[#FFD700] transition-colors text-lg text-white no-underline">{isEn ? 'Al Daheetha' : 'الدعيثة'}</Link>
           <Link href={isEn ? "/en/locations/al-hijrah" : "/ar/locations/al-hijrah"} className="hover:text-[#FFD700] transition-colors text-lg text-white no-underline">{isEn ? 'Al Hijrah' : 'الهجرة'}</Link>
           <Link href={isEn ? "/en/locations/imam-bukhari" : "/ar/locations/imam-bukhari"} className="hover:text-[#FFD700] transition-colors text-lg text-white no-underline">{isEn ? 'Imam Bukhari' : 'الإمام البخاري'}</Link>
-          <Link href={isEn ? "/en/locations/hil-bahr" : "/ar/locations/hil-bahr"} className="hover:text-[#FFD700] transition-colors text-lg text-white no-underline">{isEn ? 'Hil Bahr' : 'حي البحر'}</Link>
+          <Link href={isEn ? "/en/locations/hil-bahr" : "/ar/locations/hil-bahr"} className="hover:text-[#FFD700] transition-colors text-lg text-white no-underline">{isEn ? 'Hay Al Bahr' : 'حي البحر'}</Link>
           {/* ADDED: 4 Missing Branches */}
           <Link href={isEn ? "/en/locations/al-juruf" : "/ar/locations/al-juruf"} className="hover:text-[#FFD700] transition-colors text-lg text-white no-underline">{isEn ? 'Al Juruf' : 'الجرف'}</Link>
-          <Link href={isEn ? "/en/locations/abiar-al-mashi" : "/ar/locations/abiar-al-mashi"} className="hover:text-[#FFD700] transition-colors text-lg text-white no-underline">{isEn ? 'Abiar Al Mashi' : 'أبيار الماشي'}</Link>
+          <Link href={isEn ? "/en/locations/abiar-al-mashi" : "/ar/locations/abiar-al-mashi"} className="hover:text-[#FFD700] transition-colors text-lg text-white no-underline">{isEn ? 'Abyar Al Mashi' : 'أبيار الماشي'}</Link>
           <Link href={isEn ? "/en/locations/yanbu" : "/ar/locations/yanbu"} className="hover:text-[#FFD700] transition-colors text-lg text-white no-underline">{isEn ? 'Yanbu' : 'ينبع'}</Link>
-          <Link href={isEn ? "/en/locations/aljwazat" : "/ar/locations/aljwazat"} className="hover:text-[#FFD700] transition-colors text-lg text-white no-underline">{isEn ? 'Aljwazat' : 'الجوازات'}</Link>
+          <Link href={isEn ? "/en/locations/shoran" : "/ar/locations/shoran"} className="hover:text-[#FFD700] transition-colors text-lg text-white no-underline">{isEn ? 'Shoran' : 'شوران'}</Link>
         </div>
 
         <div className="flex flex-col gap-2">

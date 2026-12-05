@@ -7,14 +7,14 @@ export async function generateMetadata({ params }) {
 
   // 2. Branch Data Dictionary
   const branches = {
-    "al-aziziyyah": { ar: "العزيزية", en: "Al Aziziyyah" },
+    "al-daheetha": { ar: "الدعيثة", en: "Al Daheetha" },
     "al-hijrah": { ar: "الهجرة", en: "Al Hijrah" },
     "imam-bukhari": { ar: "الإمام البخاري", en: "Imam Bukhari" },
-    "hil-bahr": { ar: "حي البحر", en: "Hil Bahr" },
-    "aljwazat": { ar: "الجوازات", en: "Aljwazat" },
+    "hil-bahr": { ar: "حي البحر", en: "Hay Al Bahr" },
+    "shoran": { ar: "شوران", en: "Shoran" },
     "al-juruf": { ar: "الجرف", en: "Al Juruf" },
     "yanbu": { ar: "ينبع", en: "Yanbu" },
-    "abiar-al-mashi": { ar: "أبيار الماشي", en: "Abiar Al Mashi" }
+    "abiar-al-mashi": { ar: "أبيار الماشي", en: "Abyar Al Mashi" }
   };
 
   const branch = branches[slug];
@@ -30,7 +30,7 @@ export async function generateMetadata({ params }) {
   // 4. Exact mapping to the SEO Strategy Document requirements
   return {
     title: `بروست سارة فرع ${branch.ar} | رقم الهاتف، العنوان، أوقات العمل`,
-    description: `بروست سارة فرع ${branch.ar} في المدينة المنورة — أفضل برست وشاورما قريباً منك. عنوان الفرع، رقم الهاتف، أوقات العمل وخدمة التوصيل المتاحة. اتصل الآن أو اطلب أون لاين.`,
+    description: `بروست سارة فرع ${branch.ar} في المدينة المنورة. عنوان الفرع، رقم الهاتف، أوقات العمل وخدمة التوصيل المتاحة. اتصل الآن أو اطلب أون لاين.`,
     alternates: {
       canonical: `https://broastsara.com/locations/${slug}`,
     },

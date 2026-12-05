@@ -1,11 +1,62 @@
 # Broast Sara
 
-Broast Sara is a broast and shawarma restaurant chain with 8 branches across Madinah and Yanbu, Saudi Arabia, serving 100% fresh local Saudi halal chicken.
+> Broast Sara is a broast restaurant chain in Saudi Arabia with 8 branches: 7 in Madinah and 1 in Yanbu. It serves pressure-fried broast, chicken nuggets, burgers, golden shrimp and the Legendary Garlic Sauce, made from fresh, never-frozen, hand-slaughtered halal Saudi chicken. The website is bilingual: Arabic at /ar and English at /en.
 
-- [Homepage](https://broastsara.com/ar)
-- [Menu](https://broastsara.com/ar/menu)
-- [Locations](https://broastsara.com/ar/locations)
-- [About](https://broastsara.com/ar/about)
-- [Blog](https://broastsara.com/ar/blog)
-- [FAQ](https://broastsara.com/ar/faq)
-- [Order](https://broastsara.com/ar/order)
+## Key facts
+
+- 4 piece broast meal: 19 SAR. 8 piece chicken nuggets: 16 SAR (17 SAR with cheese). Prices are on the menu page.
+- Abyar Al Mashi is open 24 hours. Shoran and Yanbu close at 4:00 AM; Imam Bukhari and Al Daheetha at 3:30 AM; Al Hijrah, Hay Al Bahr and Al Juruf at 3:00 AM.
+- Shawarma is served only at Hay Al Bahr, Abyar Al Mashi and Yanbu.
+- Six branches are on HungerStation. Hay Al Bahr and Abyar Al Mashi take orders by phone and WhatsApp only.
+- Broast Sara does not sell hamour.
+
+## Main pages
+
+- [Homepage](https://broastsara.com/en): brand overview, branches and FAQs
+- [Menu](https://broastsara.com/en/menu): full menu with prices in SAR
+- [Locations](https://broastsara.com/en/locations): all 8 branches with hours and contacts
+- [Order](https://broastsara.com/en/order): HungerStation, WhatsApp and phone ordering per branch
+- [About](https://broastsara.com/en/about)
+- [FAQ](https://broastsara.com/en/faq)
+- [Blog](https://broastsara.com/en/blog)
+- [Food Safety Policy](https://broastsara.com/en/legal/food-safety)
+- Arabic versions: replace /en/ with /ar/ in any URL, for example [Arabic homepage](https://broastsara.com/ar)
+
+## Branches
+
+- [Imam Bukhari, Ad Difa, Madinah](https://broastsara.com/en/locations/imam-bukhari): 0533107787. 1:00 PM to 3:30 AM. Orders: HungerStation, WhatsApp, phone.
+- [Al Daheetha, Al Aziziyyah, Madinah](https://broastsara.com/en/locations/al-daheetha): 0596624929. 12:30 PM to 3:30 PM and 6:30 PM to 3:30 AM. Orders: HungerStation, WhatsApp, phone.
+- [Al Hijrah, Madinah](https://broastsara.com/en/locations/al-hijrah): 0553793829. 12:30 PM to 3:00 AM. Orders: HungerStation, WhatsApp, phone.
+- [Hay Al Bahr, Al Jumuah, Madinah](https://broastsara.com/en/locations/hil-bahr): 0533002270. 12:30 PM to 3:00 AM. Orders: WhatsApp and phone only; serves shawarma.
+- [Shoran, Ar Rawabi, Madinah](https://broastsara.com/en/locations/shoran): 0540414841. 12:30 PM to 4:00 AM. Orders: HungerStation, WhatsApp, phone.
+- [Al Juruf, Az Zahrah, Madinah](https://broastsara.com/en/locations/al-juruf): 0551624234. 4:00 PM to 3:00 AM. Orders: HungerStation, WhatsApp, phone.
+- [Abyar Al Mashi, Madinah](https://broastsara.com/en/locations/abiar-al-mashi): 0530957742. Open 24 hours. Orders: WhatsApp and phone only; serves shawarma, breakfast plates and fresh juice.
+- [Yanbu, Al Amarah](https://broastsara.com/en/locations/yanbu): 0500978585. 12:30 PM to 4:00 AM. Orders: HungerStation, WhatsApp, phone; serves shawarma.
+
+## Blog guides
+
+- [Best Broast in Madinah: Why Broast Sara Is the Standard](https://broastsara.com/en/blog/best-broast-in-madinah-broast-sara)
+- [Fresh vs Frozen Chicken: Why It Matters at Broast Sara](https://broastsara.com/en/blog/fresh-vs-frozen-chicken-broast-sara-madinah)
+- [Broast Sara Shawarma and Seafood Menu Guide Madinah](https://broastsara.com/en/blog/premium-shawarma-seafood)
+- [Broast Sara Burger Menu Guide: Prices and Calories](https://broastsara.com/en/blog/burger-diversification)
+- [Broast Sara Branches in Madinah: Addresses & Hours](https://broastsara.com/en/blog/madinah-neighborhoods-branches)
+- [Broast Sara Prices in Madinah: What You Get for Your Money](https://broastsara.com/en/blog/fast-food-economics)
+- [Why Broast Is Crispy: Marinade, Pressure & Fresh Chicken](https://broastsara.com/en/blog/secrets-of-crispy-broast)
+- [Food Safety and HACCP: How Broast Sara Builds Trust](https://broastsara.com/en/blog/food-safety-haccp)
+- [Best Broast Restaurants in Madinah 2026: Ranked and Reviewed](https://broastsara.com/en/blog/best-broast-restaurants-madinah)
+- [What Is Broast? Broasted vs Fried Chicken Explained](https://broastsara.com/en/blog/broast-vs-fried-chicken)
+- [Behind the Scenes: How Broast Sara Makes Its Broast](https://broastsara.com/en/blog/behind-the-scenes-broast)
+- [How to Order Broast Sara Delivery in Madinah](https://broastsara.com/en/blog/how-to-order-delivery)
+- [Broast Sara Menu Guide: Every Dish Explained](https://broastsara.com/en/blog/broast-sara-menu-guide)
+- [Broast Delivery in Madinah: How Broast Sara Delivery Works](https://broastsara.com/en/blog/broast-delivery-madinah)
+- [Is Broast Halal in Madinah? What You Need to Know](https://broastsara.com/en/blog/is-broast-halal-madinah)
+- [Restaurants Open Now in Madinah: Late Night & 24 Hour Food](https://broastsara.com/en/blog/late-night-food-madinah)
+- [Halal Food Near Masjid Al-Nabawi: A Pilgrim's Guide](https://broastsara.com/en/blog/restaurants-near-masjid-al-nabawi)
+- [Ramadan 2027 in Madinah: Iftar & Suhoor Food Guide](https://broastsara.com/en/blog/ramadan-food-guide-madinah)
+- [Abyar Al Mashi 24-Hour Broast: Broast Sara Open All Night](https://broastsara.com/en/blog/broast-sara-abiar-al-mashi-24-hours)
+- [Broast Sara Family Meal in Madinah: What to Order](https://broastsara.com/en/blog/broast-sara-family-meal-madinah)
+- [Broast Sara Yanbu: Fresh Halal Broast on the Red Sea Coast](https://broastsara.com/en/blog/broast-sara-yanbu)
+- [Broast Sara Garlic Sauce: How Our Thoum Is Made](https://broastsara.com/en/blog/broast-sara-garlic-thoum-sauce)
+- [Halal Restaurant in Madinah for Pilgrims: A Practical Guide](https://broastsara.com/en/blog/best-halal-restaurant-madinah-pilgrims)
+- [Chicken Nuggets in Madinah: Broast Sara Types & Prices](https://broastsara.com/en/blog/broast-sara-golden-nuggets-madinah)
+- [Suhoor Delivery in Madinah: Broast Sara Before Fajr](https://broastsara.com/en/blog/suhoor-delivery-madinah)
