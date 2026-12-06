@@ -70,7 +70,7 @@ const dict = {
       { q: "هل دجاج بروست سارة حلال؟", a: "نعم، جميع دجاجنا محلي طازج ويُذبح يدوياً بالطريقة الإسلامية يومياً، مع شهادات مطابقة من مركز الحلال السعودي لكل دفعة. لا نستخدم الدجاج المجمد أبداً." },
       { q: "هل بروست سارة مفتوح الآن؟", a: "فرع أبيار الماشي مفتوح على مدار 24 ساعة، سبعة أيام في الأسبوع، على الرقم 0530957742. باقي الفروع لها ساعات عمل مختلفة حسب الفرع. راجع صفحة الفروع لمعرفة الساعات الدقيقة لأقرب فرع منك." },
       { q: "ما هي أوقات عمل فروع بروست سارة؟", a: "تختلف ساعات العمل حسب الفرع. فرع أبيار الماشي يعمل 24 ساعة. باقي الفروع تفتح بين الظهر والمساء وتغلق بين الساعة 3 و4 فجراً. راجع صفحة الفروع للساعات الدقيقة لكل فرع." },
-      { q: "كيف أطلب للتوصيل؟", a: "يمكنك الطلب عبر منصة هنقرستيشن، أو بالتواصل مع أقرب فرع إليك عبر الواتساب أو الهاتف مباشرة." }
+      { q: "كيف أطلب للتوصيل؟", a: "اتصل أو أرسل واتساب لأقرب فرع إليك، فكل الفروع توصل مباشرة داخل نطاق 10 كم ورسوم التوصيل حسب المسافة. ويمكنك أيضاً الطلب عبر هنقرستيشن من ستة فروع." }
     ],
     allFaq: "عرض جميع الأسئلة",
     safetyTitle: "سياسة سلامة الغذاء",
@@ -121,7 +121,7 @@ const dict = {
       { q: "Is Broast Sara's chicken halal?", a: "Yes, all our chicken is local, fresh, and hand-slaughtered daily using the Islamic halal method, with official conformity certificates from the Saudi Halal Center for every batch. We never use frozen chicken." },
       { q: "Is Broast Sara open now?", a: "The Abyar Al Mashi branch is open 24 hours a day, seven days a week, reachable at 0530957742. Other branches have different hours by location. Check the Locations page for your nearest branch's exact opening hours." },
       { q: "What are Broast Sara's opening hours?", a: "Hours vary by branch. The Abyar Al Mashi branch operates 24 hours a day. Most other branches open in the afternoon or evening and close between 3 AM and 4 AM. Check the Locations page for the exact hours of your nearest branch." },
-      { q: "How do I order delivery?", a: "You can order via HungerStation, or by contacting your nearest branch directly via WhatsApp or phone." }
+      { q: "How do I order delivery?", a: "Call or WhatsApp your nearest branch: every branch delivers directly within 10 km, with the fee based on distance. You can also order on HungerStation from six branches." }
     ],
     allFaq: "View All FAQs",
     safetyTitle: "Food Safety Policy",

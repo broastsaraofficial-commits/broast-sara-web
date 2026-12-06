@@ -36,8 +36,9 @@ const dict = {
     callBtn: "اتصل بالفرع",
     guideTitle: "طرق الطلب من بروست سارة",
     guide: [
+      { b: "التوصيل المباشر:", text: " كل الفروع الثمانية توصل مباشرة داخل نطاق 10 كم بالطلب عبر الاتصال أو واتساب، ورسوم التوصيل حسب المسافة." },
       { b: "توصيل هنقرستيشن:", text: " فروع الدعيثة والهجرة والإمام البخاري وشوران والجرف وينبع موجودة على هنقرستيشن. اضغط الزر الأصفر في بطاقة الفرع لفتحه في التطبيق." },
-      { b: "واتساب واتصال:", text: " كل الفروع تستقبل الطلبات بالواتساب والاتصال للاستلام. فرعا حي البحر وأبيار الماشي غير موجودين على هنقرستيشن، فاطلب منهما بالواتساب أو الاتصال." },
+      { b: "واتساب واتصال:", text: " كل الفروع تستقبل الطلبات بالواتساب والاتصال للاستلام أو للتوصيل المباشر. فرعا حي البحر وأبيار الماشي غير موجودين على هنقرستيشن، فاطلب منهما بالواتساب أو الاتصال." },
       { b: "في آخر الليل:", text: " فرع أبيار الماشي مفتوح 24 ساعة، وشوران وينبع حتى 4:00 فجراً. مواعيد إغلاق كل الفروع في ", linkText: "دليل المطاعم المفتوحة الآن", href: "/ar/blog/late-night-food-madinah" },
       { b: "الطلبات الكبيرة:", text: " للمناسبات أو الإفطار الجماعي، أرسل الكمية على الواتساب مسبقاً حتى يجهّزها المطبخ في وقتها. الأسعار كاملة في ", linkText: "المنيو", href: "/ar/menu" }
     ]
@@ -51,8 +52,9 @@ const dict = {
     callBtn: "Call Branch",
     guideTitle: "How to Order from Broast Sara",
     guide: [
+      { b: "Direct delivery:", text: " All 8 branches deliver directly within 10 km when you order by phone or WhatsApp. The delivery fee depends on the distance." },
       { b: "HungerStation delivery:", text: " Al Daheetha, Al Hijrah, Imam Bukhari, Shoran, Al Juruf and Yanbu are on HungerStation. Tap the yellow button on a branch card to open that branch in the app." },
-      { b: "WhatsApp and phone:", text: " every branch takes orders on WhatsApp and by phone for pickup. Hay Al Bahr and Abyar Al Mashi are not on HungerStation, so order from them by WhatsApp or phone." },
+      { b: "WhatsApp and phone:", text: " every branch takes orders on WhatsApp and by phone for pickup or direct delivery. Hay Al Bahr and Abyar Al Mashi are not on HungerStation, so order from them by WhatsApp or phone." },
       { b: "Late at night:", text: " Abyar Al Mashi is open 24 hours, and Shoran and Yanbu stay open until 4:00 AM. Every closing time is in the ", linkText: "late night food guide", href: "/en/blog/late-night-food-madinah" },
       { b: "Large orders:", text: " for gatherings or a group iftar, send the quantity on WhatsApp in advance so the kitchen can have it ready on time. Full prices are on the ", linkText: "menu", href: "/en/menu" }
     ]
