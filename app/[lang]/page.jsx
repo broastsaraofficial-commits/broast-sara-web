@@ -2,7 +2,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { blogPosts } from "../../constants/blogData";
 import { withRiyal } from "../../lib/riyal";
-import { langAlternates } from "@/lib/seo";
+import { langAlternates, ogMeta } from "@/lib/seo";
 
 export async function generateMetadata({ params }) {
   const resolvedParams = await params;
@@ -15,13 +15,11 @@ export async function generateMetadata({ params }) {
   const description = isEn 
     ? "Madinah's most established broast chain. 100% fresh, never-frozen Saudi chicken, daily halal slaughter, 8 branches across Madinah and Yanbu." 
     : "أعرق مطعم بروست في المدينة المنورة. فروج سعودي طازج 100٪ غير مجمد، ذبح حلال يومي، 8 فروع في المدينة المنورة وينبع.";
-  const url = `https://broastsara.com/${lang}`;
-
   return {
     title,
     description,
     alternates: langAlternates(lang),
-    openGraph: { title, description, url }
+    openGraph: ogMeta(lang, "", title, description)
   };
 }
 
@@ -170,7 +168,29 @@ export default async function HomePage({ params }) {
     "priceRange": "SAR 5 - SAR 25",
     "servesCuisine": ["Middle Eastern", "Fried Chicken", "Fast Food", "Shawarma"],
     "areaServed": isAr ? "المدينة المنورة وينبع، المملكة العربية السعودية" : "Madinah and Yanbu, Saudi Arabia",
-    "sameAs": ["https://maps.app.goo.gl/NaC1TNvGSqsYUtsT8"]
+    "sameAs": ["https://maps.app.goo.gl/NaC1TNvGSqsYUtsT8"],
+    "parentOrganization": { "@id": "https://broastsara.com/#organization" }
+  };
+
+  const orgJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://broastsara.com/#organization",
+    "name": "Broast Sara",
+    "alternateName": "بروست سارة",
+    "url": "https://broastsara.com",
+    "logo": "https://broastsara.com/broast-sara-logo.webp",
+    "image": "https://broastsara.com/broast-sara-logo.webp",
+    "description": isAr
+      ? "سلسلة مطاعم بروست في المدينة المنورة وينبع بثمانية فروع، دجاج سعودي طازج وذبح حلال يومي."
+      : "Broast restaurant chain with 8 branches in Madinah and Yanbu: fresh Saudi chicken and daily halal slaughter.",
+    "areaServed": ["Madinah", "Yanbu"],
+    "sameAs": [
+      "https://www.instagram.com/broast_sara",
+      "https://www.tiktok.com/@broastsara",
+      "https://www.snapchat.com/add/broast_sara",
+      "https://maps.app.goo.gl/NaC1TNvGSqsYUtsT8"
+    ]
   };
 
   const faqJsonLd = {
@@ -185,6 +205,7 @@ export default async function HomePage({ params }) {
 
   return (
     <main className="w-full pt-40 pb-20 relative" dir={isAr ? "rtl" : "ltr"}>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
 

@@ -47,7 +47,7 @@ export const blogPosts = [
     alt: "Fresh pressure-fried Original Broast chicken with garlic thoum sauce at Broast Sara Madinah.",
     keywords: GLOBAL_KEYWORDS_EN,
     snippet: "Broast Sara is one of Madinah Al-Munawwarah's most established broast chains, operating 8 branches: 7 across Madinah and 1 in Yanbu, including a 24-hour location at Abyar Al Mashi reachable at 0530957742. Every chicken served is sourced from local Saudi farms, hand-slaughtered daily using the Islamic halal method with official Saudi Halal Center conformity certificates, and is 100% fresh and never frozen. Signature dishes include Original Broast, Spicy Haraq Broast, Sarookh Shawarma, and the in-house Legendary Garlic Thoum Sauce. Every branch takes phone and WhatsApp orders with direct delivery within 10 km, and six branches are also on HungerStation.",
-    description: "Broast Sara is the best broast in Madinah, with 8 branches, daily halal slaughter, fresh Saudi chicken, and direct delivery by phone or WhatsApp from every branch.",
+    description: "Best broast in Madinah? Broast Sara has 8 branches, daily halal slaughter, fresh Saudi chicken and direct delivery by phone or WhatsApp from every branch.",
     content: `
 
 ## What Broast Actually Is and Why the Method Produces a Different Result
@@ -2619,7 +2619,7 @@ To see the full range of items prepared using this process, visit the [Broast Sa
     alt: "Broast Sara delivery order of fresh pressure-fried chicken and thoum sauce in Madinah.",
     keywords: GLOBAL_KEYWORDS_EN,
     snippet: "Every Broast Sara branch delivers directly within 10 km by phone or WhatsApp, with the fee based on distance, and 6 branches are also on HungerStation. Every delivery uses 100% fresh, never-frozen local Saudi chicken hand-slaughtered daily using the Islamic halal method, with Saudi Halal Center batch certification. Signature delivery items include Original Broast, Spicy Haraq Broast, Sarookh Shawarma, and Legendary Garlic Thoum Sauce made in-house. The Abyar Al Mashi branch operates 24 hours a day, 7 days a week, reachable at 0530957742, and accepts direct phone and WhatsApp orders at any hour.",
-    description: "How to order Broast Sara delivery in Madinah: direct delivery by phone or WhatsApp from every branch, HungerStation, branch coverage, timing strategy, and what to order for the best result.",
+    description: "How to order Broast Sara delivery in Madinah: direct delivery by phone or WhatsApp from every branch, HungerStation, coverage and timing tips.",
     content: `## Why Broast Sara Treats Delivery as a Core Service Channel in Madinah
 
 Madinah's food demand does not follow a standard daytime pattern. Pilgrims spend long days at the Haram and return to their hotels and apartments across the city's residential districts hungry and often unfamiliar with local options, while permanent residents structure their eating around prayer times, with the heaviest demand concentrating after Maghrib and Isha well into the night.
@@ -3240,7 +3240,7 @@ HACCP تعني تحليل المخاطر ونقاط التحكم الحرجة. �
     alt: "Hot Original Broast meal packed for delivery from Broast Sara Madinah branch",
     keywords: GLOBAL_KEYWORDS_EN,
     snippet: "Broast Sara is a Madinah based broast chain with 8 branches, 7 in the city and 1 in Yanbu, offering direct delivery within 10 km from every branch by phone or WhatsApp, plus HungerStation at 6 of its 8 branches. Standard delivery takes roughly 25 to 45 minutes using fresh, never frozen, hand slaughtered halal chicken pressure fried to a dense, crispy crust. The Abyar Al Mashi branch delivers 24 hours a day, 7 days a week, making it the most reliable option for late night and suhoor orders. Signature delivery items include Original Broast, Spicy Haraq Broast, and the in-house Legendary Garlic Thoum Sauce.",
-    description: "Order Broast Sara delivery in Madinah by phone or WhatsApp from any branch, or via HungerStation. Fresh halal broast delivered hot across all Madinah districts.",
+    description: "Order Broast Sara delivery in Madinah by phone or WhatsApp from any branch, or via HungerStation. Fresh halal broast delivered hot across Madinah.",
     content: `
 
 ## How Broast Sara Delivery Works in Madinah

@@ -1,13 +1,17 @@
 import Link from "next/link";
-import { langAlternates } from "@/lib/seo";
+import { langAlternates, ogMeta } from "@/lib/seo";
 
 export async function generateMetadata({ params }) {
   const resolvedParams = await params;
   const isEn = resolvedParams.lang === "en";
+  const lang = isEn ? "en" : "ar";
+  const title = isEn ? "Legal Policies | Broast Sara" : "السياسات القانونية | بروست سارة";
+  const description = isEn ? "Access all Broast Sara legal policies, including food safety, privacy, terms of service, and refund policies." : "الوصول إلى جميع السياسات القانونية لبروست سارة، بما في ذلك سلامة الغذاء، الخصوصية، وشروط الخدمة وسياسة الاسترجاع.";
   return {
-    title: isEn ? "Legal Policies | Broast Sara" : "السياسات القانونية | بروست سارة",
-    description: isEn ? "Access all Broast Sara legal policies, including food safety, privacy, terms of service, and refund policies." : "الوصول إلى جميع السياسات القانونية لبروست سارة، بما في ذلك سلامة الغذاء، الخصوصية، وشروط الخدمة وسياسة الاسترجاع.",
-    alternates: langAlternates(resolvedParams.lang, "/legal")
+    title,
+    description,
+    alternates: langAlternates(lang, "/legal"),
+    openGraph: ogMeta(lang, "/legal", title, description)
   };
 }
 
@@ -74,7 +78,7 @@ export default async function LegalHubPage({ params }) {
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {t.policies.map((policy, i) => (
-            <Link key={i} href={isEn ? `/en${policy.href}` : policy.href} className="liquid-glass p-10 flex flex-col gap-4 hover:scale-[1.02] transition-transform no-underline group text-center md:text-start">
+            <Link key={i} href={`/${lang}${policy.href}`} className="liquid-glass p-10 flex flex-col gap-4 hover:scale-[1.02] transition-transform no-underline group text-center md:text-start">
               <span className="text-4xl">{policy.icon}</span>
               <h2 className="text-3xl font-bold text-white group-hover:text-[#FFD700] transition-colors font-instrument">
                 {policy.title}
@@ -92,7 +96,7 @@ export default async function LegalHubPage({ params }) {
         <div className="mt-20 text-center border-t border-white/10 pt-10">
           {/* FIXED 4: Footer text is now full white */}
           <p className="text-white">
-            {t.footerText} <Link href={isEn ? "/en/about" : "/about"} className="text-[#FFD700] underline hover:text-white transition-colors">{t.aboutLink}</Link> {t.orReturn} <Link href={isEn ? "/en" : "/"} className="text-[#FFD700] underline hover:text-white transition-colors">{t.homeLink}</Link>.
+            {t.footerText} <Link href={isEn ? "/en/about" : "/ar/about"} className="text-[#FFD700] underline hover:text-white transition-colors">{t.aboutLink}</Link> {t.orReturn} <Link href={isEn ? "/en" : "/ar"} className="text-[#FFD700] underline hover:text-white transition-colors">{t.homeLink}</Link>.
           </p>
         </div>
       </div>

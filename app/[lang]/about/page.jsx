@@ -318,7 +318,7 @@ export default async function AboutPage({ params }) {
         </div>
 
         <div className="mb-12 text-center w-full">
-          <Link href={isEn ? "/en" : "/"} className="text-[#FFD700] text-xl transition-colors font-instrument tracking-normal">
+          <Link href={isEn ? "/en" : "/ar"} className="text-[#FFD700] text-xl transition-colors font-instrument tracking-normal">
             {isEn ? "← Back to Home" : "← العودة للرئيسية"}
           </Link>
         </div>

@@ -312,7 +312,7 @@ export const branchPages = {
     en: {
       streetAddress: "Omar bin Al Khattab Street, Al Amarah",
       title: "Broast Sara Yanbu | Broast, Shawarma & Shrimp in Yanbu",
-      description: "Broast Sara Yanbu on Omar bin Al Khattab Street: pressure-fried broast, shawarma and fried shrimp, daily 12:30 PM to 4:00 AM, with direct and HungerStation delivery.",
+      description: "Broast Sara Yanbu on Omar bin Al Khattab Street: pressure-fried broast, shawarma and fried shrimp, 12:30 PM to 4 AM, with direct and HungerStation delivery.",
       h1: "Broast Sara Yanbu – Omar bin Al Khattab Street, Yanbu",
       intro: "Broast Sara Yanbu is the only Broast Sara branch outside Madinah, on Omar bin Al Khattab Street in Al Amarah, Yanbu. It serves pressure-fried broast, shawarma and fried shrimp daily from 12:30 PM to 4:00 AM, with direct delivery by phone or WhatsApp on 0500978585, or through HungerStation.",
       facts: [
@@ -683,7 +683,7 @@ export const branchPages = {
     en: {
       streetAddress: "Prince Sultan Ibn Abdulaziz Road, Al Hijrah",
       title: "Broast Sara Al Hijrah, Prince Sultan Road | Madinah",
-      description: "Broast Sara Al Hijrah on Prince Sultan Road, Madinah. Pressure-fried broast, nuggets and burgers daily, 12:30 PM to 3:00 AM, with direct and HungerStation delivery.",
+      description: "Broast Sara Al Hijrah on Prince Sultan Road, Madinah: pressure-fried broast, nuggets and burgers, 12:30 PM to 3 AM, with direct and HungerStation delivery.",
       h1: "Broast Sara Al Hijrah – Prince Sultan Road, Madinah",
       intro: "Broast Sara Al Hijrah is on Prince Sultan Ibn Abdulaziz Road in the Al Hijrah district of Madinah. It serves pressure-fried broast, nuggets, burgers and seafood daily from 12:30 PM to 3:00 AM, with direct delivery by phone or WhatsApp on 0553793829, or through HungerStation.",
       facts: [

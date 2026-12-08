@@ -10,7 +10,7 @@ const nextConfig = {
   async redirects() {
     return [
       // ── Arabic default: redirect no-lang URLs to /ar ──
-      { source: '/', destination: '/ar', permanent: false },
+      { source: '/', destination: '/ar', permanent: true },
       { source: '/about', destination: '/ar/about', permanent: true },
       { source: '/menu', destination: '/ar/menu', permanent: true },
       { source: '/locations', destination: '/ar/locations', permanent: true },

@@ -138,7 +138,7 @@ export default async function TermsPage({ params }) {
 
       <div className="w-full max-w-4xl mx-auto liquid-glass p-12 md:p-16">
         <Link
-          href={isEn ? "/en" : "/"}
+          href={isEn ? "/en" : "/ar"}
           className="text-[#FFD700] hover:text-white transition-colors mb-8 inline-block font-normal no-underline"
         >
           {t.backBtn}
