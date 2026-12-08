@@ -25,10 +25,10 @@ const dict = {
     orReturn: " أو عُد إلى ",
     homeLink: "الرئيسية",
     policies: [
-      { title: "سياسة سلامة الغذاء", desc: "التزامنا بالذبح اليومي ومعايير HACCP.", href: "/legal/food-safety", icon: "🛡️" },
-      { title: "سياسة الاسترجاع والإلغاء", desc: "قواعد إلغاء الطلبات والتعويضات.", href: "/legal/refund", icon: "💰" },
-      { title: "الشروط والأحكام", desc: "اتفاقية استخدام الموقع وخدمات الطلب.", href: "/legal/terms", icon: "📋" },
-      { title: "سياسة الخصوصية", desc: "كيفية حماية بياناتك وفقاً لنظام PDPL.", href: "/legal/privacy", icon: "🔒" }
+      { title: "سياسة سلامة الغذاء", desc: "التزامنا بالذبح اليومي ومعايير HACCP.", href: "/legal/food-safety" },
+      { title: "سياسة الاسترجاع والإلغاء", desc: "قواعد إلغاء الطلبات والتعويضات.", href: "/legal/refund" },
+      { title: "الشروط والأحكام", desc: "اتفاقية استخدام الموقع وخدمات الطلب.", href: "/legal/terms" },
+      { title: "سياسة الخصوصية", desc: "كيفية حماية بياناتك وفقاً لنظام PDPL.", href: "/legal/privacy" }
     ]
   },
   en: {
@@ -40,10 +40,10 @@ const dict = {
     orReturn: " page or return to ",
     homeLink: "Home",
     policies: [
-      { title: "Food Safety Policy", desc: "Our commitment to daily slaughter and HACCP standards.", href: "/legal/food-safety", icon: "🛡️" },
-      { title: "Refund & Cancellation Policy", desc: "Rules for order cancellations and compensation.", href: "/legal/refund", icon: "💰" },
-      { title: "Terms & Conditions", desc: "Website usage agreement and ordering services.", href: "/legal/terms", icon: "📋" },
-      { title: "Privacy Policy", desc: "How we protect your data according to PDPL.", href: "/legal/privacy", icon: "🔒" }
+      { title: "Food Safety Policy", desc: "Our commitment to daily slaughter and HACCP standards.", href: "/legal/food-safety" },
+      { title: "Refund & Cancellation Policy", desc: "Rules for order cancellations and compensation.", href: "/legal/refund" },
+      { title: "Terms & Conditions", desc: "Website usage agreement and ordering services.", href: "/legal/terms" },
+      { title: "Privacy Policy", desc: "How we protect your data according to PDPL.", href: "/legal/privacy" }
     ]
   }
 };
@@ -79,7 +79,6 @@ export default async function LegalHubPage({ params }) {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {t.policies.map((policy, i) => (
             <Link key={i} href={`/${lang}${policy.href}`} className="liquid-glass p-10 flex flex-col gap-4 hover:scale-[1.02] transition-transform no-underline group text-center md:text-start">
-              <span className="text-4xl">{policy.icon}</span>
               <h2 className="text-3xl font-bold text-white group-hover:text-[#FFD700] transition-colors font-instrument">
                 {policy.title}
               </h2>
