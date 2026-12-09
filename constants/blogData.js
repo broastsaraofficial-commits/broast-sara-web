@@ -40,6 +40,7 @@ export const blogPosts = [
   slug: "best-broast-in-madinah-broast-sara",
   img: "broast-sara-definitive-guide-best-broast-madinah-2026.webp",
   publishDate: "2026-06-01",
+  updatedDate: "2026-12-09",
   author: "shanu-faris",
   category: "food-culture",
   en: {
@@ -289,6 +290,7 @@ The [Broast Sara Locations page](/en/locations) lists all 8 branches with addres
   slug: "fresh-vs-frozen-chicken-broast-sara-madinah",
   img: "broast-sara-science-fresh-poultry-vs-frozen.webp",
   publishDate: "2026-06-01",
+  updatedDate: "2026-12-09",
   author: "content-team",
   category: "our-kitchen",
    en: {
@@ -703,6 +705,7 @@ Full branch addresses and a map of all 8 locations are available on the [Broast 
   slug: "premium-shawarma-seafood",
   img: "broast-sara-premium-shawarma-and-seafood-options.webp",
   publishDate: "2026-06-01",
+  updatedDate: "2026-12-09",
   author: "shanu-faris",
   category: "menu-guide",
    en: {
@@ -886,6 +889,7 @@ For pilgrims looking for a branch closest to Masjid al-Nabawi, the Hay Al Bahr b
   slug: "burger-diversification",
   img: "broast-sara-burger-diversification-value-strategy.webp",
   publishDate: "2026-06-01",
+  updatedDate: "2026-12-09",
   author: "shanu-faris",
   category: "menu-guide",
   en: {
@@ -1091,6 +1095,7 @@ For the full menu and branch list, see the [Broast Sara Menu page](/en/menu) and
   slug: "madinah-neighborhoods-branches",
   img: "broast-sara-geographic-distribution-branch-madinah.webp",
   publishDate: "2026-06-01",
+  updatedDate: "2026-12-09",
   author: "content-team",
   category: "branches-locations",
   en: {
@@ -1262,6 +1267,7 @@ Walk-in: All branches prepare every menu item fresh to order. At the Al Daheetha
   slug: "fast-food-economics",
   img: "broast-sara-fast-food-economics-menu-value.webp",
   publishDate: "2026-06-01",
+  updatedDate: "2026-12-09",
   author: "shanu-faris",
   category: "menu-guide",
   en: {
@@ -1438,6 +1444,7 @@ The Abyar Al Mashi branch operates 24 hours a day, seven days a week, and is rea
   slug: "secrets-of-crispy-broast",
   img: "broast-sara-secret-chemistry-broast-marinade.webp",
   publishDate: "2026-06-01",
+  updatedDate: "2026-12-09",
   author: "shanu-faris",
   category: "our-kitchen",
   en: {
@@ -1649,6 +1656,7 @@ The Abyar Al Mashi branch at 0530957742 applies these same standards 24 hours a 
   slug: "food-safety-haccp",
   img: "broast-sara-halal-slaughter-building-trust.webp",
   publishDate: "2026-06-01",
+  updatedDate: "2026-12-09",
   author: "content-team",
   category: "our-kitchen",
   en: {
@@ -1814,6 +1822,7 @@ HACCP هو اختصار لتحليل المخاطر ونقاط التحكم ال
   slug: "best-broast-restaurants-madinah",
   img: "best-broast-restaurants-madinah-broast-sara.webp",
   publishDate: "2026-06-01",
+  updatedDate: "2026-12-09",
   author: "shanu-faris",
   category: "food-culture",
   en: {
@@ -2437,6 +2446,7 @@ For delivery orders, choosing the nearest Broast Sara branch to your address min
   slug: "behind-the-scenes-broast",
   img: "behind-the-scenes-how-to-make-broast-sara.webp",
   publishDate: "2026-06-01",
+  updatedDate: "2026-12-09",
   author: "shanu-faris",
   category: "our-kitchen",
   en: {
@@ -2612,6 +2622,7 @@ To see the full range of items prepared using this process, visit the [Broast Sa
   slug: "how-to-order-delivery",
   img: "how-to-order-delivery-from-broast-sara.webp",
   publishDate: "2026-06-01",
+  updatedDate: "2026-12-09",
   author: "shanu-faris",
   category: "delivery-ordering",
   en: {
@@ -2939,6 +2950,7 @@ For late-night delivery specifics, including Ramadan suhoor ordering from the Ab
   slug: "broast-sara-menu-guide",
   img: "broast-sara-menu-complete-guide-every-dish.webp",
   publishDate: "2026-06-01",
+  updatedDate: "2026-12-09",
   author: "shanu-faris",
   category: "menu-guide",
   en: {
@@ -3233,6 +3245,7 @@ HACCP تعني تحليل المخاطر ونقاط التحكم الحرجة. �
   slug: "broast-delivery-madinah",
   img: "how-to-order-delivery-from-broast-sara.webp",
   publishDate: "2026-06-01",
+  updatedDate: "2026-12-09",
   author: "shanu-faris",
   category: "delivery-ordering",
   en: {
@@ -3480,6 +3493,7 @@ For workplace orders, family gatherings, or pilgrim groups requiring a specific 
   slug: "is-broast-halal-madinah",
   img: "is-broast-halal-in-madinah-what-you-need-to-know.webp",
   publishDate: "2026-06-01",
+  updatedDate: "2026-12-09",
   author: "content-team",
   category: "our-kitchen",
   en: {
@@ -3859,6 +3873,7 @@ During Hajj season and the busy Umrah months, travellers driving in from Makkah 
   slug: "restaurants-near-masjid-al-nabawi",
   img: "best-restaurants-near-masjid-al-nabawi-halal-food.webp",
   publishDate: "2026-06-01",
+  updatedDate: "2026-12-09",
   author: "shanu-faris",
   category: "near-haram",
   en: {
@@ -4397,6 +4412,7 @@ Eid al-Fitr is expected on Tuesday 9 March 2027. Family gatherings over the Eid 
   slug: "broast-sara-abiar-al-mashi-24-hours",
   img: "best-late-night-food-madinah-after-midnight.webp",
   publishDate: "2026-06-01",
+  updatedDate: "2026-12-09",
   author: "shanu-faris",
   category: "branches-locations",
   en: {
@@ -4604,6 +4620,7 @@ ar: {
   slug: "broast-sara-family-meal-madinah",
   img: "broast-sara-family-meal-madinah.webp",
   publishDate: "2026-06-01",
+  updatedDate: "2026-12-09",
   author: "shanu-faris",
   category: "menu-guide",
   en: {
@@ -4837,6 +4854,7 @@ For a complete overview of what is available across the menu and how individual 
   slug: "broast-sara-yanbu",
   img: "broast-sara-yanbu-fresh-halal-chicken.webp",
   publishDate: "2026-06-01",
+  updatedDate: "2026-12-09",
   author: "shanu-faris",
   category: "branches-locations",
   en: {
@@ -5050,6 +5068,7 @@ HACCP، أي تحليل المخاطر ونقاط التحكم الحرجة، إ
   slug: "broast-sara-garlic-thoum-sauce",
   img: "broast-sara-garlic-thoum-sauce-recipe.webp",
   publishDate: "2026-06-01",
+  updatedDate: "2026-12-09",
   author: "shanu-faris",
   category: "our-kitchen",
   en: {
@@ -5223,6 +5242,7 @@ ar: {
   slug: "best-halal-restaurant-madinah-pilgrims",
   img: "best-halal-restaurant-madinah-pilgrims.webp",
   publishDate: "2026-06-01",
+  updatedDate: "2026-12-09",
   author: "shanu-faris",
   category: "near-haram",
   en: {
@@ -5557,6 +5577,7 @@ Nuggets travel well because the coating is fried fresh for each order. If the dr
   slug: "suhoor-delivery-madinah",
   img: "suhoor-delivery-madinah-broast-sara.webp",
   publishDate: "2026-06-01",
+  updatedDate: "2026-12-09",
   author: "shanu-faris",
   category: "ramadan-seasons",
   en: {
