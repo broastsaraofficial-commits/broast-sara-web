@@ -22,7 +22,7 @@ export async function generateMetadata({ params }) {
 const dict = {
   ar: {
     title: "فروعنا في المدينة المنورة",
-    intro: "لبروست سارة 8 فروع: 7 في المدينة المنورة وفرع في ينبع. كل الفروع فيها جلسات عائلية للأكل داخل الفرع ومواقف سهلة، وكلها توصل مباشرة داخل نطاق 10 كم بالطلب عبر الاتصال أو واتساب، ورسوم التوصيل حسب المسافة. فرع أبيار الماشي مفتوح 24 ساعة، وباقي الفروع تقفل بين 3:00 و4:00 فجراً. الشاورما متوفرة في حي البحر وأبيار الماشي وينبع فقط، وستة فروع متوفرة أيضاً على هنقرستيشن، كلها ما عدا حي البحر وأبيار الماشي.",
+    intro: "لبروست سارة 8 فروع: 7 في المدينة المنورة وفرع في ينبع. كل الفروع فيها جلسات عائلية للأكل داخل الفرع ومواقف سهلة، وكلها توصل مباشرة داخل نطاق 10 كم بالطلب عبر الاتصال أو واتساب، ورسوم التوصيل حسب المسافة. فرع أبيار الماشي مفتوح 24 ساعة، وباقي الفروع تقفل بين 3:00 و4:00 فجراً. الشاورما متوفرة في حي البحر وأبيار الماشي فقط، وستة فروع متوفرة أيضاً على هنقرستيشن، كلها ما عدا حي البحر وأبيار الماشي.",
     ratingText: "تقييم",
     openNow: "مفتوح الآن",
     closedNow: "مغلق الآن",
@@ -33,7 +33,7 @@ const dict = {
   },
   en: {
     title: "Our Locations in Madinah",
-    intro: "Broast Sara has 8 branches: 7 in Madinah and 1 in Yanbu. Every branch has dine-in with family seating and easy parking, and every branch delivers directly within 10 km when you order by phone or WhatsApp, with the fee based on distance. Abyar Al Mashi is open 24 hours, and the other branches close between 3:00 and 4:00 AM. Shawarma is served only at Hay Al Bahr, Abyar Al Mashi and Yanbu. Six branches are also on HungerStation: all except Hay Al Bahr and Abyar Al Mashi.",
+    intro: "Broast Sara has 8 branches: 7 in Madinah and 1 in Yanbu. Every branch has dine-in with family seating and easy parking, and every branch delivers directly within 10 km when you order by phone or WhatsApp, with the fee based on distance. Abyar Al Mashi is open 24 hours, and the other branches close between 3:00 and 4:00 AM. Shawarma is served only at Hay Al Bahr and Abyar Al Mashi. Six branches are also on HungerStation: all except Hay Al Bahr and Abyar Al Mashi.",
     ratingText: "reviews",
     openNow: "Open Now",
     closedNow: "Closed Now",
@@ -63,7 +63,7 @@ const compare = {
   "hil-bahr": { shawarma: true, ar: { area: "الجمعة، جنوب المسجد النبوي", haram: "نحو 1.5 كم" }, en: { area: "Al Jumuah, south of the Haram", haram: "About 1.5 km" } },
   "shoran": { shawarma: false, ar: { area: "الروابي، قرب جوازات شوران", haram: "نحو 6.8 كم" }, en: { area: "Ar Rawabi, near Shoran Passports", haram: "About 6.8 km" } },
   "al-juruf": { shawarma: false, ar: { area: "الجرف (الزهرة)، طريق الأمير نايف", haram: "نحو 7 كم" }, en: { area: "Al Juruf (Az Zahrah), Prince Naif Rd", haram: "About 7 km" } },
-  "yanbu": { shawarma: true, ar: { area: "العمارة، ينبع", haram: "خارج المدينة" }, en: { area: "Al Amarah, Yanbu", haram: "Outside Madinah" } },
+  "yanbu": { shawarma: false, ar: { area: "العمارة، ينبع", haram: "خارج المدينة" }, en: { area: "Al Amarah, Yanbu", haram: "Outside Madinah" } },
   "abiar-al-mashi": { shawarma: true, ar: { area: "أبيار الماشي، جنوب المدينة", haram: "نحو 32 كم" }, en: { area: "Abyar Al Mashi, south of Madinah", haram: "About 32 km" } },
 };
 
@@ -88,7 +88,7 @@ const hubFaq = {
     items: [
       { q: "أي فرع لبروست سارة أقرب للمسجد النبوي؟", a: "فرع حي البحر، على بعد نحو 1.5 كم في خط مستقيم جنوب المسجد النبوي، في شارع الإمام أحمد بن حنبل بحي الجمعة. يقدم البروست والشاورما والجمبري، ويفتح يومياً من 12:30 ظهراً حتى 3:00 فجراً." },
       { q: "هل فيه فرع لبروست سارة مفتوح 24 ساعة؟", a: "نعم. فرع أبيار الماشي مفتوح 24 ساعة طوال الأسبوع، على بعد نحو 30 كم جنوب وسط المدينة المنورة. يقدم الفطور من 4:30 فجراً حتى 12:30 ظهراً، والعصيرات الطازجة على مدار الساعة." },
-      { q: "أي فروع بروست سارة فيها شاورما؟", a: "ثلاثة فروع فقط: حي البحر وأبيار الماشي وينبع. الفروع الخمسة الأخرى تقدم البروست والمسحب والبرجر والمأكولات البحرية بدون شاورما." },
+      { q: "أي فروع بروست سارة فيها شاورما؟", a: "فرعان فقط: حي البحر وأبيار الماشي. الفروع الستة الأخرى تقدم البروست والمسحب والبرجر والمأكولات البحرية بدون شاورما." },
       { q: "هل بروست سارة يوصل للبيت؟ وكم رسوم التوصيل؟", a: "نعم. كل الفروع الثمانية توصل مباشرة إلى العناوين التي تقع ضمن 10 كم من الفرع، بالطلب عبر الاتصال أو واتساب على رقم الفرع. رسوم التوصيل حسب المسافة، فاسأل الفرع عنها عند الطلب." },
       { q: "كيف أعرف أي فرع يوصل لحيّي؟", a: "اختر أقرب فرع لعنوانك من الجدول أعلاه، ثم اتصل به أو أرسل له واتساب. إذا كان عنوانك ضمن 10 كم من الفرع فهو يوصل لك مباشرة، وإن كنت بين فرعين فاسأل الأقرب أولاً." },
       { q: "أي فروع بروست سارة موجودة على هنقرستيشن؟", a: "ستة فروع: الدعيثة والهجرة والإمام البخاري وشوران والجرف وينبع. فرعا حي البحر وأبيار الماشي غير متوفرين على هنقرستيشن، والطلب منهما بالاتصال أو واتساب مع التوصيل المباشر." },
@@ -97,7 +97,7 @@ const hubFaq = {
       { q: "أي فرع أقرب لمطار المدينة المنورة؟", a: "فرعا الجرف وحي البحر، وكلاهما على بعد نحو 14 كم في خط مستقيم من مطار الأمير محمد بن عبدالعزيز الدولي. انتبه أن فرع الجرف يفتح الساعة 4:00 عصراً، وفرع حي البحر يفتح الساعة 12:30 ظهراً." },
       { q: "هل فروع بروست سارة فيها جلسات عائلية ومواقف؟", a: "نعم. كل الفروع الثمانية فيها جلسات عائلية للأكل داخل الفرع، والمواقف فيها سهلة." },
       { q: "متى تفتح فروع بروست سارة ومتى تقفل؟", a: "أبيار الماشي مفتوح 24 ساعة. أغلب الفروع تفتح الساعة 12:30 ظهراً، والإمام البخاري الساعة 1:00 ظهراً، والجرف الساعة 4:00 عصراً. شوران وينبع يقفلان الساعة 4:00 فجراً، والدعيثة والإمام البخاري الساعة 3:30 فجراً، والهجرة وحي البحر والجرف الساعة 3:00 فجراً. فرع الدعيثة يغلق يومياً بين 3:30 عصراً و6:30 مساءً." },
-      { q: "هل يوجد بروست سارة في ينبع؟", a: "نعم. فرع ينبع في شارع عمر بن الخطاب بحي العمارة، ويفتح يومياً من 12:30 ظهراً حتى 4:00 فجراً. يقدم البروست والشاورما والجمبري، ومتوفر على هنقرستيشن، ويوصل مباشرة داخل نطاق 10 كم." },
+      { q: "هل يوجد بروست سارة في ينبع؟", a: "نعم. فرع ينبع في شارع عمر بن الخطاب بحي العمارة، ويفتح يومياً من 12:30 ظهراً حتى 4:00 فجراً. يقدم البروست والجمبري والبرجر، ومتوفر على هنقرستيشن، ويوصل مباشرة داخل نطاق 10 كم." },
     ],
   },
   en: {
@@ -105,7 +105,7 @@ const hubFaq = {
     items: [
       { q: "Which Broast Sara branch is closest to Al-Masjid an-Nabawi?", a: "Hay Al Bahr, about 1.5 km in a straight line south of Al-Masjid an-Nabawi, on Imam Ahmad ibn Hanbal Street in Al Jumuah. It serves broast, shawarma and shrimp, daily from 12:30 PM to 3:00 AM." },
       { q: "Is any Broast Sara branch open 24 hours?", a: "Yes. Abyar Al Mashi is open 24 hours, seven days a week, about 30 km south of central Madinah. It serves breakfast from 4:30 AM to 12:30 PM and fresh juices around the clock." },
-      { q: "Which Broast Sara branches serve shawarma?", a: "Only three: Hay Al Bahr, Abyar Al Mashi and Yanbu. The other five branches serve broast, nuggets, burgers and seafood without shawarma." },
+      { q: "Which Broast Sara branches serve shawarma?", a: "Only two: Hay Al Bahr and Abyar Al Mashi. The other six branches serve broast, nuggets, burgers and seafood without shawarma." },
       { q: "Does Broast Sara deliver to homes, and what is the delivery fee?", a: "Yes. All eight branches deliver directly to addresses within 10 km of the branch when you order by phone or WhatsApp on the branch number. The fee depends on the distance, so ask the branch when you order." },
       { q: "How do I know which branch delivers to my area?", a: "Pick the branch closest to your address from the table above, then call or WhatsApp it. If your address is within 10 km of that branch, it delivers directly. If you are between two branches, ask the closer one first." },
       { q: "Which Broast Sara branches are on HungerStation?", a: "Six: Al Daheetha, Al Hijrah, Imam Bukhari, Shoran, Al Juruf and Yanbu. Hay Al Bahr and Abyar Al Mashi are not on HungerStation. Order from them by phone or WhatsApp, with direct delivery." },
@@ -114,7 +114,7 @@ const hubFaq = {
       { q: "Which branch is closest to Madinah airport?", a: "Al Juruf and Hay Al Bahr, both about 14 km in a straight line from Prince Mohammad bin Abdulaziz International Airport. Note that Al Juruf opens at 4:00 PM and Hay Al Bahr at 12:30 PM." },
       { q: "Do Broast Sara branches have family seating and parking?", a: "Yes. All eight branches have family seating for dining in, and parking is easy." },
       { q: "When do Broast Sara branches open and close?", a: "Abyar Al Mashi is open 24 hours. Most branches open at 12:30 PM, Imam Bukhari at 1:00 PM and Al Juruf at 4:00 PM. Shoran and Yanbu close at 4:00 AM, Al Daheetha and Imam Bukhari at 3:30 AM, and Al Hijrah, Hay Al Bahr and Al Juruf at 3:00 AM. Al Daheetha also closes daily between 3:30 PM and 6:30 PM." },
-      { q: "Is there a Broast Sara in Yanbu?", a: "Yes. The Yanbu branch is on Omar bin Al Khattab Street in Al Amarah, open daily from 12:30 PM to 4:00 AM. It serves broast, shawarma and shrimp, is on HungerStation, and delivers directly within 10 km." },
+      { q: "Is there a Broast Sara in Yanbu?", a: "Yes. The Yanbu branch is on Omar bin Al Khattab Street in Al Amarah, open daily from 12:30 PM to 4:00 AM. It serves broast, shrimp and burgers, is on HungerStation, and delivers directly within 10 km." },
     ],
   },
 };

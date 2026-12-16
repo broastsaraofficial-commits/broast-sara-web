@@ -3,7 +3,7 @@ export const menuCategories = [
   { id: "nuggets", enTitle: "Nuggets & Fillets", arTitle: "مسحب وفيليه" },
   { id: "seafood", enTitle: "Seafood", arTitle: "المأكولات البحرية" },
   { id: "burgers", enTitle: "Burgers & Sandwiches", arTitle: "برجر وساندويتشات" },
-  { id: "shawarma", enTitle: "Shawarma", arTitle: "شاورما", enNote: "Shawarma is available at Hay Al Bahr, Abyar Al Mashi and Yanbu only.", arNote: "الشاورما متوفرة في فروع حي البحر وأبيار الماشي وينبع فقط." },
+  { id: "shawarma", enTitle: "Shawarma", arTitle: "شاورما", enNote: "Shawarma is available at Hay Al Bahr and Abyar Al Mashi only.", arNote: "الشاورما متوفرة في فرعي حي البحر وأبيار الماشي فقط." },
   { id: "sides", enTitle: "Sides & Sauces", arTitle: "إضافات وصوصات" },
   { id: "drinks", enTitle: "Beverages", arTitle: "مشروبات" },
   {

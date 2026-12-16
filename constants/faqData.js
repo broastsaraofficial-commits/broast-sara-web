@@ -14,7 +14,7 @@ export const faqDict = {
           { q: "هل يوجد فرع بروست سارة قريب من المسجد النبوي؟", a: "نعم، فرع حي البحر في حي الجمعة هو الأقرب إلى المسجد النبوي الشريف، ويمكن التواصل معه على 0533002270." },
           { q: "أي فروع بروست سارة متاحة على هنقرستيشن وأيها للطلب المباشر فقط؟", a: "ستة فروع متاحة على هنقرستيشن: الدعيثة، الإمام البخاري، الهجرة، شوران، الجرف، وينبع. فرعا حي البحر وأبيار الماشي غير متوفرين على هنقرستيشن، ويستقبلان الطلبات عبر الهاتف أو الواتساب للاستلام أو التوصيل المباشر داخل نطاق 10 كم." },
           { q: "ما رقم هاتف فرع بروست سارة في الدعيثة؟", a: "رقم فرع الدعيثة هو 0596624929. أرقام بقية الفروع الثمانية متاحة في صفحة الفروع على موقعنا." },
-          { q: "هل جميع الفروع تقدم نفس القائمة؟", a: "تقدم فروع بروست سارة الثمانية البروست والمسحب والمأكولات البحرية والبرجر والساندويتشات بنفس المعايير ونفس الدجاج الطازج المذبوح يومياً. أما الشاورما فمتوفرة في فروع حي البحر وأبيار الماشي وينبع فقط، ويقدم فرع أبيار الماشي أيضاً الفطور من 4:30 فجراً حتى 12:30 ظهراً والعصيرات الطازجة على مدار 24 ساعة." },
+          { q: "هل جميع الفروع تقدم نفس القائمة؟", a: "تقدم فروع بروست سارة الثمانية البروست والمسحب والمأكولات البحرية والبرجر والساندويتشات بنفس المعايير ونفس الدجاج الطازج المذبوح يومياً. أما الشاورما فمتوفرة في فرعي حي البحر وأبيار الماشي فقط، ويقدم فرع أبيار الماشي أيضاً الفطور من 4:30 فجراً حتى 12:30 ظهراً والعصيرات الطازجة على مدار 24 ساعة." },
           { q: "هل يوجد جلسات عائلية ومواقف سيارات في فروع بروست سارة؟", a: "نعم، كل فروع بروست سارة الثمانية فيها صالة طعام بجلسات عائلية، ومواقف السيارات سهلة." }
         ]
       },
@@ -56,17 +56,17 @@ export const faqDict = {
       {
         category: "قائمة الطعام والمنتجات",
         questions: [
-          { q: "ما هي أشهر وجبة في بروست سارة؟", a: "وجبة البروست الأصلي المكونة من 4 قطع بسعر 19 ريالاً هي الصنف المرجعي في قائمتنا. وشاورما صاروخ بسعر 9 ريالات من أكثر الأصناف غير البروستية طلباً أيضاً، وهي متوفرة في فروع حي البحر وأبيار الماشي وينبع." },
+          { q: "ما هي أشهر وجبة في بروست سارة؟", a: "وجبة البروست الأصلي المكونة من 4 قطع بسعر 19 ريالاً هي الصنف المرجعي في قائمتنا. وشاورما صاروخ بسعر 9 ريالات من أكثر الأصناف غير البروستية طلباً أيضاً، وهي متوفرة في فرعي حي البحر وأبيار الماشي." },
           { q: "هل عندكم بروست حار؟", a: "نعم، البروست الحرّاق بسعر 19 ريالاً يستخدم نفس الدجاج الطازج ويُطهى بالضغط بالطريقة نفسها، مع تتبيلة تتضمن حرارة تتصاعد تدريجياً عبر الوجبة." },
-          { q: "ما هي شاورما صاروخ؟", a: "شاورما صاروخ بسعر 9 ريالات تُحضَّر من نفس الدجاج الطازج المذبوح يومياً، وهي شاورما كبيرة محشوة بالدجاج والبطاطس وصلصة الثوم. الشاورما متوفرة في فروع حي البحر وأبيار الماشي وينبع فقط." },
-          { q: "هل توجد وجبات عائلية في بروست سارة؟", a: "لا توجد وجبة عائلية ثابتة في القائمة، والعائلات تجمع عادةً وجبات البروست 4 قطع (19 ريالاً) ومسحب الدجاج 8 قطع (16 ريالاً) والجمبري الذهبي 15 قطعة (25 ريالاً)، وتضيف في فروع حي البحر وأبيار الماشي وينبع صحن الشاورما العربي (17 ريالاً). اتصل بفرعك لتجهيز طلب عائلي كبير." },
+          { q: "ما هي شاورما صاروخ؟", a: "شاورما صاروخ بسعر 9 ريالات تُحضَّر من نفس الدجاج الطازج المذبوح يومياً، وهي شاورما كبيرة محشوة بالدجاج والبطاطس وصلصة الثوم. الشاورما متوفرة في فرعي حي البحر وأبيار الماشي فقط." },
+          { q: "هل توجد وجبات عائلية في بروست سارة؟", a: "لا توجد وجبة عائلية ثابتة في القائمة، والعائلات تجمع عادةً وجبات البروست 4 قطع (19 ريالاً) ومسحب الدجاج 8 قطع (16 ريالاً) والجمبري الذهبي 15 قطعة (25 ريالاً)، وتضيف في فرعي حي البحر وأبيار الماشي صحن الشاورما العربي (17 ريالاً). اتصل بفرعك لتجهيز طلب عائلي كبير." },
           { q: "هل الصلصة متضمنة مع الوجبة؟", a: "نعم، جميع وجبات البروست والشاورما تأتي مع صلصة الثوم الأسطورية ضمن الوجبة، ويمكن طلب كميات إضافية." },
           { q: "ما هي صلصة الثوم عندكم؟", a: "صلصتنا اسمها صلصة الثوم الأسطورية، مُعدَّة داخل المطبخ يومياً عبر استحلاب الثوم لا من حاوية تجارية جاهزة، بقوام كثيف أبيض يُغلف الدجاج دون أن يسيل." },
           { q: "هل يوجد فيليه سمك في القائمة؟", a: "نعم، وجبة فيليه السمك المكونة من 8 قطع بسعر 20 ريالاً، مغلفة بطبقة مقرمشة متبّلة ومحضّرة تحت معايير HACCP ذاتها المعتمدة لبقية القائمة، وتتوفر عادية أو حراقة." },
           { q: "هل عندكم جمبري؟", a: "نعم، وجبة الجمبري الذهبي المكونة من 15 قطعة بسعر 25 ريالاً متاحة في جميع الفروع الثمانية مع صلصة كوكتيل لاذعة." },
           { q: "هل المنيو متاح أون لاين؟", a: "نعم، القائمة الكاملة بالأسعار الحالية متاحة على موقعنا broastsara.com وعلى تطبيق هنقرستيشن في الفروع المتاحة عليه." },
           { q: "كم تبلغ أسعار وجبات بروست سارة؟", a: "تبدأ الأسعار من 3 ريالات للبطاطس المقلية الصغيرة، و5 ريالات لشاورما صامولي، و10 ريالات لوجبة البروست قطعتين، و19 ريالاً للبروست الأصلي 4 قطع، و25 ريالاً للجمبري الذهبي 15 قطعة. القائمة الكاملة بالأسعار على موقعنا." },
-          { q: "هل بروست سارة مناسب للعائلات؟", a: "نعم، قائمتنا تجمع البروست والشاورما والمأكولات البحرية والبرجر بأسعار تبدأ من 3 ريالات، مما يسهل بناء طلب عائلي متنوع يناسب جميع الأذواق. الشاورما متوفرة في فروع حي البحر وأبيار الماشي وينبع فقط." },
+          { q: "هل بروست سارة مناسب للعائلات؟", a: "نعم، قائمتنا تجمع البروست والشاورما والمأكولات البحرية والبرجر بأسعار تبدأ من 3 ريالات، مما يسهل بناء طلب عائلي متنوع يناسب جميع الأذواق. الشاورما متوفرة في فرعي حي البحر وأبيار الماشي فقط." },
           { q: "هل تحتوي القائمة على مسببات حساسية؟", a: "نعم، تحتوي بعض الأصناف على الغلوتين (الأصناف المغلفة بالتغليفة المقرمشة والخبز)، والقشريات (الجمبري الذهبي)، والسمك (فيليه السمك)، والحليب ومشتقاته (الأصناف بالجبن). أبلغ موظفي الفرع بأي حساسية قبل الطلب." },
           { q: "كيف أتابع عروض وأخبار بروست سارة؟", a: "تابعنا على حساباتنا في سناب شات وانستغرام وتيك توك للاطلاع على أحدث العروض والوجبات الموسمية أولاً بأول." }
         ]
@@ -99,7 +99,7 @@ export const faqDict = {
           { q: "Is there a Broast Sara branch close to the Prophet's Mosque (Masjid Al-Nabawi)?", a: "Yes, our Hay Al Bahr branch in the Al Jumuah district is the closest location to Masjid Al-Nabawi, reachable at 0533002270." },
           { q: "Which Broast Sara branches are on HungerStation and which take direct orders only?", a: "Six branches are listed on HungerStation: Al Daheetha, Imam Bukhari, Al Hijrah, Shoran, Al Juruf, and Yanbu. Hay Al Bahr and Abyar Al Mashi are not on HungerStation and take orders by phone or WhatsApp for pickup or direct delivery within 10 km." },
           { q: "What is the phone number for the Broast Sara branch in Al Daheetha?", a: "The phone number for our Al Daheetha branch is 0596624929. Numbers for all 8 branches are listed on the Locations page of our website." },
-          { q: "Do all branches serve the same menu?", a: "All 8 Broast Sara branches serve broast, nuggets, seafood, burgers and sandwiches, prepared from the same fresh daily-slaughtered chicken to the same standard. Shawarma is available at the Hay Al Bahr, Abyar Al Mashi and Yanbu branches only, and the Abyar Al Mashi branch also serves breakfast from 4:30 AM to 12:30 PM and fresh juices 24 hours." },
+          { q: "Do all branches serve the same menu?", a: "All 8 Broast Sara branches serve broast, nuggets, seafood, burgers and sandwiches, prepared from the same fresh daily-slaughtered chicken to the same standard. Shawarma is available at the Hay Al Bahr and Abyar Al Mashi branches only, and the Abyar Al Mashi branch also serves breakfast from 4:30 AM to 12:30 PM and fresh juices 24 hours." },
           { q: "Do Broast Sara branches have family seating and parking?", a: "Yes, all 8 Broast Sara branches offer dine-in with family seating, and parking is easy." }
         ]
       },
@@ -141,17 +141,17 @@ export const faqDict = {
       {
         category: "Menu & Products",
         questions: [
-          { q: "What is the most popular meal at Broast Sara?", a: "The Original Broast 4-piece meal at 19 SAR is our benchmark item. The Sarookh Shawarma at 9 SAR is also one of our most frequently ordered non-broast items, available at the Hay Al Bahr, Abyar Al Mashi and Yanbu branches." },
+          { q: "What is the most popular meal at Broast Sara?", a: "The Original Broast 4-piece meal at 19 SAR is our benchmark item. The Sarookh Shawarma at 9 SAR is also one of our most frequently ordered non-broast items, available at the Hay Al Bahr and Abyar Al Mashi branches." },
           { q: "Do you have spicy broast?", a: "Yes, Spicy Haraq Broast at 19 SAR uses the same fresh chicken and pressure-frying method, with a marinade that builds heat progressively through the meal." },
-          { q: "What is the Sarookh Shawarma?", a: "Sarookh Shawarma, priced at 9 SAR, is made from the same fresh daily-slaughtered chicken, an extra-large wrap loaded with chicken, fries and Legendary Garlic Thoum Sauce. Shawarma is available at the Hay Al Bahr, Abyar Al Mashi and Yanbu branches only." },
-          { q: "Are there family meals available at Broast Sara?", a: "There is no fixed family meal on the menu. Families usually combine 4-piece broast meals (19 SAR), 8-piece Chicken Nuggets (16 SAR) and the 15-piece Golden Shrimp (25 SAR), and add the Arabic Shawarma Plate (17 SAR) at the Hay Al Bahr, Abyar Al Mashi and Yanbu branches. Call your branch to prepare a large family order." },
+          { q: "What is the Sarookh Shawarma?", a: "Sarookh Shawarma, priced at 9 SAR, is made from the same fresh daily-slaughtered chicken, an extra-large wrap loaded with chicken, fries and Legendary Garlic Thoum Sauce. Shawarma is available at the Hay Al Bahr and Abyar Al Mashi branches only." },
+          { q: "Are there family meals available at Broast Sara?", a: "There is no fixed family meal on the menu. Families usually combine 4-piece broast meals (19 SAR), 8-piece Chicken Nuggets (16 SAR) and the 15-piece Golden Shrimp (25 SAR), and add the Arabic Shawarma Plate (17 SAR) at the Hay Al Bahr and Abyar Al Mashi branches. Call your branch to prepare a large family order." },
           { q: "Is sauce included with the meal?", a: "Yes, all broast and shawarma meals come with Legendary Garlic Thoum Sauce included, and additional portions can be ordered." },
           { q: "What is your garlic sauce?", a: "Our sauce is called Legendary Garlic Thoum Sauce, made in-house daily through garlic emulsification rather than from a commercial container, with a thick white consistency that coats the chicken without running." },
           { q: "Is there fish fillet on the menu?", a: "Yes, the 8-piece Fish Fillet meal at 20 SAR is coated in a seasoned breading and prepared under the same HACCP standards as the rest of the menu, in original or spicy." },
           { q: "Do you have shrimp?", a: "Yes, the Golden Shrimp 15-piece meal at 25 SAR is available at all 8 branches with a tangy cocktail sauce." },
           { q: "Is the menu available online?", a: "Yes, the full menu with current pricing is available on our website at broastsara.com and on the HungerStation app at branches listed on the platform." },
           { q: "How much do Broast Sara meals cost?", a: "Prices start at 3 SAR for Small French Fries, 5 SAR for Samoli Shawarma, 10 SAR for the 2-piece broast meal, 19 SAR for the Original Broast 4-piece meal, and 25 SAR for the 15-piece Golden Shrimp. Full pricing is on our website." },
-          { q: "Is Broast Sara family-friendly?", a: "Yes, our menu combines broast, shawarma, seafood, and burgers, with prices starting at 3 SAR, making it easy to build a varied family order that suits different tastes. Shawarma is available at the Hay Al Bahr, Abyar Al Mashi and Yanbu branches only." },
+          { q: "Is Broast Sara family-friendly?", a: "Yes, our menu combines broast, shawarma, seafood, and burgers, with prices starting at 3 SAR, making it easy to build a varied family order that suits different tastes. Shawarma is available at the Hay Al Bahr and Abyar Al Mashi branches only." },
           { q: "Are there allergens in the menu?", a: "Yes, some menu items contain gluten (breaded items and bread), crustaceans (Golden Shrimp), fish (Fish Fillet) and milk (cheese items). Inform branch staff of any allergy before ordering." },
           { q: "How do I follow Broast Sara's offers and news?", a: "Follow us on Snapchat, Instagram, and TikTok for our latest offers and seasonal meals." }
         ]
