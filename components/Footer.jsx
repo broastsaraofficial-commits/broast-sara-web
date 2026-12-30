@@ -71,7 +71,7 @@ export default function Footer() {
       </div>
       <div className="max-w-7xl mx-auto w-full border-t border-white/10 pt-6 mt-12 text-center">
         <p className="text-base text-white">
-          {isEn ? '© 2026 BROAST SARA. ALL RIGHTS RESERVED.' : '© 2026 بروست سارة. جميع الحقوق محفوظة.'}
+          {isEn ? '© 2027 BROAST SARA. ALL RIGHTS RESERVED.' : '© 2027 بروست سارة. جميع الحقوق محفوظة.'}
         </p>
       </div>
     </footer>
