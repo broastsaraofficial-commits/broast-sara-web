@@ -21,6 +21,7 @@
 - [FAQ](https://broastsara.com/en/faq)
 - [Blog](https://broastsara.com/en/blog)
 - [Food Safety Policy](https://broastsara.com/en/legal/food-safety)
+- [Media Kit: facts, logo and branch list](https://broastsara.com/en/media)
 - Arabic versions: replace /en/ with /ar/ in any URL, for example [Arabic homepage](https://broastsara.com/ar)
 
 ## Branches

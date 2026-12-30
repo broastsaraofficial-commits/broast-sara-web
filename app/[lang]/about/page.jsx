@@ -64,7 +64,7 @@ Madinah branches by district:
 - **Al Daheetha**: on Sakmah Ibn Abi Salamah Street, Al Aziziyyah district, reachable at 0596624929
 - **Ad Difa (Imam Bukhari)**: the main branch, serving the northeastern residential belt
 - **Al Hijrah**: on Prince Sultan Street, serving Al Hijrah and Ash Shaibiyah District
-- **Al Jumuah (Hay Al Bahr)**: on Jaber Ibn Atik Street in the Al Jumuah district
+- **Al Jumuah (Hay Al Bahr)**: on Imam Ahmad ibn Hanbal Street in the Al Jumuah district
 - **Ar Rawabi (Shoran)**: near the Jawazat area in northern Madinah
 - **Al Juruf**: on Prince Naif Bin Abdulaziz Street in northern Madinah
 - **Abyar Al Mashi**: open 24 hours a day, seven days a week, reachable at 0530957742
@@ -157,7 +157,7 @@ The [Best Broast in Madinah post](/en/blog/best-broast-in-madinah-broast-sara) e
 - **الدفاع (الإمام البخاري)**: الفرع الرئيسي، في شارع الإمام البخاري، يمكن التواصل معه على 0533107787
 - **الدعيثة**: في شارع سكمة بن أبي سلمة، حي العزيزية، يمكن التواصل معه على 0596624929
 - **الهجرة**: في شارع الأمير سلطان، يخدم حي الهجرة ومنطقة الشيبية
-- **الجمعة (حي البحر)**: في شارع جابر بن عتيك في حي الجمعة
+- **الجمعة (حي البحر)**: في شارع الإمام أحمد بن حنبل في حي الجمعة
 - **الروابي (شوران)**: بالقرب من منطقة الجوازات في شمال المدينة المنورة
 - **الجرف**: في شارع الأمير نايف بن عبدالعزيز في شمال المدينة المنورة
 - **أبيار الماشي**: مفتوح 24 ساعة يوميًا، سبعة أيام في الأسبوع، يمكن التواصل معه على 0530957742

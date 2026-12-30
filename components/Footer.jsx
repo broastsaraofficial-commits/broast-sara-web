@@ -66,6 +66,7 @@ export default function Footer() {
           <Link href={isEn ? "/en/legal/privacy" : "/ar/legal/privacy"} className="hover:text-[#FFD700] transition-colors text-lg text-white no-underline">{isEn ? 'Privacy Policy' : 'سياسة الخصوصية'}</Link>
           <Link href={isEn ? "/en/legal/terms" : "/ar/legal/terms"} className="hover:text-[#FFD700] transition-colors text-lg text-white no-underline">{isEn ? 'Terms & Conditions' : 'الشروط والأحكام'}</Link>
           <Link href={isEn ? "/en/legal/refund" : "/ar/legal/refund"} className="hover:text-[#FFD700] transition-colors text-lg text-white no-underline">{isEn ? 'Refund Policy' : 'سياسة الاسترجاع'}</Link>
+          <Link href={isEn ? "/en/media" : "/ar/media"} className="hover:text-[#FFD700] transition-colors text-lg text-white no-underline">{isEn ? 'Media & Partners' : 'الإعلام والشركاء'}</Link>
         </div>
 
       </div>

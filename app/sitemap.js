@@ -3,7 +3,7 @@ import { blogPosts } from '../constants/blogData';
 export default function sitemap() {
   const baseUrl = "https://broastsara.com";
 
-  const corePages = ["/menu", "/locations", "/about", "/blog", "/faq", "/order", "/legal"];
+  const corePages = ["/menu", "/locations", "/about", "/media", "/blog", "/faq", "/order", "/legal"];
   const legalPages = ["/legal/food-safety", "/legal/privacy", "/legal/terms", "/legal/refund"];
   const branches = [
     "al-daheetha", "al-hijrah", "imam-bukhari", "hil-bahr",
