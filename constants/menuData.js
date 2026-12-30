@@ -14,8 +14,8 @@ export const menuCategories = [
     enIntro: "Served only at our Abyar Al Mashi branch, open 24 hours. The full regular menu is also available there around the clock.",
     arIntro: "متوفرة فقط في فرع أبيار الماشي المفتوح على مدار 24 ساعة. القائمة الكاملة متوفرة أيضاً في الفرع طوال اليوم.",
     sections: [
-      { id: "abiar-breakfast-plates", enTitle: "Breakfast Plates", arTitle: "صحون الفطور", enNote: "Served daily from 4:30 AM to 12:30 PM", arNote: "تُقدَّم يومياً من 4:30 فجراً حتى 12:30 ظهراً" },
-      { id: "abiar-breakfast-sandwiches", enTitle: "Breakfast Sandwiches", arTitle: "ساندويتشات الفطور", enNote: "Served daily from 4:30 AM to 12:30 PM", arNote: "تُقدَّم يومياً من 4:30 فجراً حتى 12:30 ظهراً" },
+      { id: "abiar-breakfast-plates", enTitle: "Breakfast Plates", arTitle: "صحون الفطور", enNote: "Served daily from 4:00 AM to 12:00 PM", arNote: "تُقدَّم يومياً من 4:00 فجراً حتى 12:00 ظهراً" },
+      { id: "abiar-breakfast-sandwiches", enTitle: "Breakfast Sandwiches", arTitle: "ساندويتشات الفطور", enNote: "Served daily from 4:00 AM to 12:00 PM", arNote: "تُقدَّم يومياً من 4:00 فجراً حتى 12:00 ظهراً" },
       { id: "abiar-fresh-juices", enTitle: "Fresh Juices", arTitle: "العصائر الطازجة", enNote: "Available 24 hours", arNote: "متوفرة على مدار 24 ساعة" }
     ]
   }

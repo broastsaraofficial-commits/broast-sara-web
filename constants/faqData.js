@@ -14,7 +14,7 @@ export const faqDict = {
           { q: "هل يوجد فرع بروست سارة قريب من المسجد النبوي؟", a: "نعم، فرع حي البحر في حي الجمعة هو الأقرب إلى المسجد النبوي الشريف، ويمكن التواصل معه على 0533002270." },
           { q: "أي فروع بروست سارة متاحة على هنقرستيشن وأيها للطلب المباشر فقط؟", a: "ستة فروع متاحة على هنقرستيشن: الدعيثة، الإمام البخاري، الهجرة، شوران، الجرف، وينبع. فرعا حي البحر وأبيار الماشي غير متوفرين على هنقرستيشن، ويستقبلان الطلبات عبر الهاتف أو الواتساب للاستلام أو التوصيل المباشر داخل نطاق 10 كم." },
           { q: "ما رقم هاتف فرع بروست سارة في الدعيثة؟", a: "رقم فرع الدعيثة هو 0596624929. أرقام بقية الفروع الثمانية متاحة في صفحة الفروع على موقعنا." },
-          { q: "هل جميع الفروع تقدم نفس القائمة؟", a: "تقدم فروع بروست سارة الثمانية البروست والمسحب والمأكولات البحرية والبرجر والساندويتشات بنفس المعايير ونفس الدجاج الطازج المذبوح يومياً. أما الشاورما فمتوفرة في فرعي حي البحر وأبيار الماشي فقط، ويقدم فرع أبيار الماشي أيضاً الفطور من 4:30 فجراً حتى 12:30 ظهراً والعصيرات الطازجة على مدار 24 ساعة." },
+          { q: "هل جميع الفروع تقدم نفس القائمة؟", a: "تقدم فروع بروست سارة الثمانية البروست والمسحب والمأكولات البحرية والبرجر والساندويتشات بنفس المعايير ونفس الدجاج الطازج المذبوح يومياً. أما الشاورما فمتوفرة في فرعي حي البحر وأبيار الماشي فقط، ويقدم فرع أبيار الماشي أيضاً الفطور من 4:00 فجراً حتى 12:00 ظهراً والعصيرات الطازجة على مدار 24 ساعة." },
           { q: "هل يوجد جلسات عائلية ومواقف سيارات في فروع بروست سارة؟", a: "نعم، كل فروع بروست سارة الثمانية فيها صالة طعام بجلسات عائلية، ومواقف السيارات سهلة." }
         ]
       },
@@ -99,7 +99,7 @@ export const faqDict = {
           { q: "Is there a Broast Sara branch close to the Prophet's Mosque (Masjid Al-Nabawi)?", a: "Yes, our Hay Al Bahr branch in the Al Jumuah district is the closest location to Masjid Al-Nabawi, reachable at 0533002270." },
           { q: "Which Broast Sara branches are on HungerStation and which take direct orders only?", a: "Six branches are listed on HungerStation: Al Daheetha, Imam Bukhari, Al Hijrah, Shoran, Al Juruf, and Yanbu. Hay Al Bahr and Abyar Al Mashi are not on HungerStation and take orders by phone or WhatsApp for pickup or direct delivery within 10 km." },
           { q: "What is the phone number for the Broast Sara branch in Al Daheetha?", a: "The phone number for our Al Daheetha branch is 0596624929. Numbers for all 8 branches are listed on the Locations page of our website." },
-          { q: "Do all branches serve the same menu?", a: "All 8 Broast Sara branches serve broast, nuggets, seafood, burgers and sandwiches, prepared from the same fresh daily-slaughtered chicken to the same standard. Shawarma is available at the Hay Al Bahr and Abyar Al Mashi branches only, and the Abyar Al Mashi branch also serves breakfast from 4:30 AM to 12:30 PM and fresh juices 24 hours." },
+          { q: "Do all branches serve the same menu?", a: "All 8 Broast Sara branches serve broast, nuggets, seafood, burgers and sandwiches, prepared from the same fresh daily-slaughtered chicken to the same standard. Shawarma is available at the Hay Al Bahr and Abyar Al Mashi branches only, and the Abyar Al Mashi branch also serves breakfast from 4:00 AM to 12:00 PM and fresh juices 24 hours." },
           { q: "Do Broast Sara branches have family seating and parking?", a: "Yes, all 8 Broast Sara branches offer dine-in with family seating, and parking is easy." }
         ]
       },

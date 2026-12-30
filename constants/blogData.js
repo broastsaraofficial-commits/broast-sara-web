@@ -3750,7 +3750,7 @@ HACCP تعني تحليل المخاطر ونقاط التحكم الحرجة. �
     title: "Restaurants Open Now in Madinah: Late Night & 24 Hour Food",
     alt: "Fresh broast served after midnight at the Broast Sara Abyar Al Mashi branch in Madinah, open 24 hours.",
     keywords: GLOBAL_KEYWORDS_EN,
-    snippet: "Broast Sara's Abyar Al Mashi branch in Madinah is open 24 hours, every day, and serves the full broast menu plus fresh juice around the clock and breakfast plates from 4:30 AM. Of the other branches, Shoran and Yanbu close at 4:00 AM, Imam Bukhari and Al Daheetha at 3:30 AM, and Al Hijrah, Hay Al Bahr and Al Juruf at 3:00 AM.",
+    snippet: "Broast Sara's Abyar Al Mashi branch in Madinah is open 24 hours, every day, and serves the full broast menu plus fresh juice around the clock and breakfast plates from 4:00 AM. Of the other branches, Shoran and Yanbu close at 4:00 AM, Imam Bukhari and Al Daheetha at 3:30 AM, and Al Hijrah, Hay Al Bahr and Al Juruf at 3:00 AM.",
     description: "Looking for a restaurant open now in Madinah? Broast Sara Abyar Al Mashi is open 24 hours. See every branch's closing time, late delivery and breakfast.",
     content: `## Which Broast Sara Branches Are Open Late Tonight
 
@@ -3775,9 +3775,9 @@ It is also one of only two Broast Sara branches that serve shawarma, along with 
 
 Chicken is fried to order at 4:00 AM exactly as it is at 8:00 PM. Nothing is cooked in advance and left under a lamp, which is the usual weakness of late-night food.
 
-## Breakfast From 4:30 AM: Abyar Al Mashi Exclusives
+## Breakfast From 4:00 AM: Abyar Al Mashi Exclusives
 
-Abyar Al Mashi is the only branch with a breakfast and juice menu. Breakfast plates and sandwiches are served daily from 4:30 AM to 12:30 PM, and fresh juices are available 24 hours, so the branch covers the early morning when broast is not what most people want. A few examples from the exclusive menu:
+Abyar Al Mashi is the only branch with a breakfast and juice menu. Breakfast plates and sandwiches are served daily from 4:00 AM to 12:00 PM, and fresh juices are available 24 hours, so the branch covers the early morning when broast is not what most people want. A few examples from the exclusive menu:
 
 - **Falafel plate:** 9 SAR. **Falafel sandwich:** 3 SAR
 - **Shakshuka plate:** 8 SAR. **Adeni shakshuka plate:** 9 SAR
@@ -3802,7 +3802,7 @@ During Hajj season and the busy Umrah months, travellers driving in from Makkah 
     faqs: [
       { q: "Is there a restaurant open 24 hours in Madinah?", a: "Yes. The Broast Sara Abyar Al Mashi branch is open 24 hours a day, every day, and serves the full broast menu, shawarma, breakfast plates and fresh juice. Phone and WhatsApp: 0530957742." },
       { q: "Which Broast Sara branch closes latest?", a: "Abyar Al Mashi never closes. Shoran and Yanbu are open until 4:00 AM, Imam Bukhari and Al Daheetha until 3:30 AM, and Al Hijrah, Hay Al Bahr and Al Juruf until 3:00 AM." },
-      { q: "Where can I get an early breakfast in Madinah?", a: "Broast Sara Abyar Al Mashi serves breakfast daily from 4:30 AM to 12:30 PM, including falafel, shakshuka, beans and liver plates. Fresh juices from 6 SAR are available 24 hours." },
+      { q: "Where can I get an early breakfast in Madinah?", a: "Broast Sara Abyar Al Mashi serves breakfast daily from 4:00 AM to 12:00 PM, including falafel, shakshuka, beans and liver plates. Fresh juices from 6 SAR are available 24 hours." },
       { q: "Can I order Broast Sara delivery late at night?", a: "Yes. HungerStation delivers from five Madinah branches and Yanbu until each one closes. Every branch also delivers directly within 10 km when you order by phone or WhatsApp, with the fee based on distance. Abyar Al Mashi and Hay Al Bahr are not on HungerStation, so order from them by phone or WhatsApp." },
       { q: "Is Broast Sara open during Ramadan nights?", a: "Yes. All branches open for iftar and stay open late, and Abyar Al Mashi stays open 24 hours. Ramadan hours can change at some branches, so confirm with the branch before you go." }
     ]
@@ -3811,8 +3811,8 @@ During Hajj season and the busy Umrah months, travellers driving in from Makkah 
     title: "مطعم مفتوح الآن في المدينة المنورة: بروست 24 ساعة",
     alt: "بروست طازج بعد منتصف الليل في فرع بروست سارة أبيار الماشي بالمدينة المنورة المفتوح 24 ساعة.",
     keywords: GLOBAL_KEYWORDS_AR,
-    snippet: "فرع بروست سارة في أبيار الماشي بالمدينة المنورة مفتوح 24 ساعة يومياً، ويقدّم منيو البروست كاملاً مع العصيرات الطازجة طوال الوقت وأطباق الفطور من 4:30 فجراً. باقي الفروع: شوران وينبع حتى 4:00 فجراً، والإمام البخاري والدعيثة حتى 3:30 فجراً، والهجرة وحي البحر والجرف حتى 3:00 فجراً.",
-    description: "تبحث عن مطعم مفتوح الآن في المدينة المنورة؟ بروست سارة أبيار الماشي مفتوح 24 ساعة. مواعيد إغلاق كل فرع، والتوصيل المتأخر، والفطور من 4:30 فجراً.",
+    snippet: "فرع بروست سارة في أبيار الماشي بالمدينة المنورة مفتوح 24 ساعة يومياً، ويقدّم منيو البروست كاملاً مع العصيرات الطازجة طوال الوقت وأطباق الفطور من 4:00 فجراً. باقي الفروع: شوران وينبع حتى 4:00 فجراً، والإمام البخاري والدعيثة حتى 3:30 فجراً، والهجرة وحي البحر والجرف حتى 3:00 فجراً.",
+    description: "تبحث عن مطعم مفتوح الآن في المدينة المنورة؟ بروست سارة أبيار الماشي مفتوح 24 ساعة. مواعيد إغلاق كل فرع، والتوصيل المتأخر، والفطور من 4:00 فجراً.",
     content: `## أي فروع بروست سارة مفتوحة الآن في آخر الليل؟
 
 أغلب مطاعم المدينة المنورة تقفل بين منتصف الليل والساعة 2:00 فجراً. كل فروع بروست سارة تبقى مفتوحة بعد الساعة 3:00 فجراً، وفرع واحد لا يقفل أبداً. هذه مواعيد الإغلاق من الأطول إلى الأقصر:
@@ -3836,9 +3836,9 @@ During Hajj season and the busy Umrah months, travellers driving in from Makkah 
 
 الدجاج يُقلى عند الطلب الساعة 4 فجراً تماماً كما يُقلى الساعة 8 مساءً. لا شيء يُطبخ مسبقاً ويُترك تحت الإضاءة الحرارية، وهذه أكثر مشكلة تواجهك في أكل آخر الليل.
 
-## فطور من 4:30 فجراً: حصريات أبيار الماشي
+## فطور من 4:00 فجراً: حصريات أبيار الماشي
 
-أبيار الماشي هو الفرع الوحيد الذي فيه منيو فطور وعصيرات. أطباق الفطور والساندويتشات تُقدَّم يومياً من 4:30 فجراً إلى 12:30 ظهراً، والعصيرات الطازجة متوفرة 24 ساعة، فيغطي الفرع ساعات الصباح الأولى حين لا يكون البروست هو الخيار المطلوب. أمثلة من المنيو الحصري:
+أبيار الماشي هو الفرع الوحيد الذي فيه منيو فطور وعصيرات. أطباق الفطور والساندويتشات تُقدَّم يومياً من 4:00 فجراً إلى 12:00 ظهراً، والعصيرات الطازجة متوفرة 24 ساعة، فيغطي الفرع ساعات الصباح الأولى حين لا يكون البروست هو الخيار المطلوب. أمثلة من المنيو الحصري:
 
 - **صحن فلافل:** 9 ريال. **ساندويتش فلافل:** 3 ريال
 - **صحن شكشوكة:** 8 ريال. **صحن شكشوكة عدني:** 9 ريال
@@ -3863,7 +3863,7 @@ During Hajj season and the busy Umrah months, travellers driving in from Makkah 
     faqs: [
       { q: "هل يوجد مطعم مفتوح 24 ساعة في المدينة المنورة؟", a: "نعم، فرع بروست سارة في أبيار الماشي مفتوح 24 ساعة يومياً، ويقدّم منيو البروست كاملاً والشاورما وأطباق الفطور والعصيرات الطازجة. للاتصال والواتساب: 0530957742." },
       { q: "أي فرع من بروست سارة يقفل آخر شيء؟", a: "أبيار الماشي لا يقفل. شوران وينبع حتى 4:00 فجراً، والإمام البخاري والدعيثة حتى 3:30 فجراً، والهجرة وحي البحر والجرف حتى 3:00 فجراً." },
-      { q: "وين ألقى فطور بدري في المدينة المنورة؟", a: "بروست سارة أبيار الماشي يقدّم الفطور يومياً من 4:30 فجراً إلى 12:30 ظهراً، منها الفلافل والشكشوكة والفاصوليا وأطباق الكبدة، والعصيرات الطازجة من 6 ريال متوفرة 24 ساعة." },
+      { q: "وين ألقى فطور بدري في المدينة المنورة؟", a: "بروست سارة أبيار الماشي يقدّم الفطور يومياً من 4:00 فجراً إلى 12:00 ظهراً، منها الفلافل والشكشوكة والفاصوليا وأطباق الكبدة، والعصيرات الطازجة من 6 ريال متوفرة 24 ساعة." },
       { q: "هل أقدر أطلب بروست سارة توصيل في آخر الليل؟", a: "نعم، هنقرستيشن يوصّل من خمسة فروع في المدينة ومن ينبع حتى موعد إغلاق كل فرع. وكل فروع بروست سارة توصل أيضاً مباشرة داخل نطاق 10 كم بالطلب عبر الاتصال أو واتساب، ورسوم التوصيل حسب المسافة. فرعا أبيار الماشي وحي البحر غير موجودين على هنقرستيشن، والطلب منهما بالاتصال أو الواتساب." },
       { q: "هل بروست سارة مفتوح في ليالي رمضان؟", a: "نعم، كل الفروع تفتح للإفطار وتبقى مفتوحة إلى آخر الليل، وأبيار الماشي يبقى مفتوحاً 24 ساعة. قد تتغير مواعيد بعض الفروع في رمضان، فتأكد من الفرع قبل ذهابك." }
     ]
@@ -4295,7 +4295,7 @@ HungerStation covers five of the seven Madinah branches and Yanbu. Hay Al Bahr a
 
 Every branch stays open after taraweeh for suhoor. Outside Ramadan, Shoran and Yanbu close at 4:00 AM, Imam Bukhari and Al Daheetha at 3:30 AM, and Al Hijrah, Hay Al Bahr and Al Juruf at 3:00 AM. Ramadan hours can differ by branch, so confirm with the branch before a late order.
 
-[Abyar Al Mashi](/en/locations/abiar-al-mashi) stays open 24 hours, so it suits a suhoor close to Fajr if you are nearby; it is about 30 km south of central Madinah and delivers only within 10 km of the branch. Its fresh juices, from 6 SAR, are available around the clock. Its breakfast plates, such as falafel, shakshuka, beans with egg and liver, normally start at 4:30 AM, which can suit a light suhoor in the last hour before Fajr. Ramadan timings can change, so confirm with the branch on 0530957742. The [late night food guide](/en/blog/late-night-food-madinah) has the full list of late branches and exclusive items.
+[Abyar Al Mashi](/en/locations/abiar-al-mashi) stays open 24 hours, so it suits a suhoor close to Fajr if you are nearby; it is about 30 km south of central Madinah and delivers only within 10 km of the branch. Its fresh juices, from 6 SAR, are available around the clock. Its breakfast plates, such as falafel, shakshuka, beans with egg and liver, normally start at 4:00 AM, which can suit a light suhoor in the last hour before Fajr. Ramadan timings can change, so confirm with the branch on 0530957742. The [late night food guide](/en/blog/late-night-food-madinah) has the full list of late branches and exclusive items.
 
 For more suhoor options and delivery tips, read the [suhoor delivery guide](/en/blog/suhoor-delivery-madinah).
 
@@ -4376,7 +4376,7 @@ Eid al-Fitr is expected on Tuesday 9 March 2027. Family gatherings over the Eid 
 
 كل الفروع تبقى مفتوحة بعد التراويح للسحور. في غير رمضان، شوران وينبع حتى 4:00 فجراً، والإمام البخاري والدعيثة حتى 3:30 فجراً، والهجرة وحي البحر والجرف حتى 3:00 فجراً. مواعيد رمضان قد تختلف من فرع لفرع، فتأكد من الفرع قبل الطلب المتأخر.
 
-فرع [أبيار الماشي](/ar/locations/abiar-al-mashi) مفتوح 24 ساعة، لكنه يوصل داخل نطاق 10 كم منه فقط، إذ يبعد نحو 30 كم جنوب وسط المدينة المنورة، لذا اطلب سحورك من أقرب فرع قبل إغلاقه إن كنت في وسط المدينة. عصيراته الطازجة من 6 ريال متوفرة طوال الوقت، وأطباق الفطور فيه مثل الفلافل والشكشوكة والفاصوليا بالبيض والكبدة تبدأ عادة من 4:30 فجراً، فتناسب سحوراً خفيفاً في الساعة الأخيرة قبل الفجر. قد تتغير المواعيد في رمضان، فتأكد من الفرع على الرقم 0530957742. و[دليل المطاعم المفتوحة الآن](/ar/blog/late-night-food-madinah) فيه كل الفروع المتأخرة والأصناف الحصرية.
+فرع [أبيار الماشي](/ar/locations/abiar-al-mashi) مفتوح 24 ساعة، لكنه يوصل داخل نطاق 10 كم منه فقط، إذ يبعد نحو 30 كم جنوب وسط المدينة المنورة، لذا اطلب سحورك من أقرب فرع قبل إغلاقه إن كنت في وسط المدينة. عصيراته الطازجة من 6 ريال متوفرة طوال الوقت، وأطباق الفطور فيه مثل الفلافل والشكشوكة والفاصوليا بالبيض والكبدة تبدأ عادة من 4:00 فجراً، فتناسب سحوراً خفيفاً في الساعة الأخيرة قبل الفجر. قد تتغير المواعيد في رمضان، فتأكد من الفرع على الرقم 0530957742. و[دليل المطاعم المفتوحة الآن](/ar/blog/late-night-food-madinah) فيه كل الفروع المتأخرة والأصناف الحصرية.
 
 ولخيارات أكثر للسحور ونصائح التوصيل، اقرأ [دليل توصيل السحور](/ar/blog/suhoor-delivery-madinah).
 
@@ -4895,7 +4895,7 @@ Broast Sara's full Food Safety Policy is published and publicly available on the
 
 ## What to Order at Broast Sara Yanbu
 
-The Yanbu branch does not serve shawarma. It serves broast, nuggets, fillets, shrimp, fish fillet and burgers. The pressure frying method, the 12-hour marination, and the Legendary Garlic Thoum Sauce made in-house through garlic emulsification are all present. There is no abbreviated Yanbu-only menu.
+The Yanbu branch does not serve shawarma. It serves broast, nuggets, fillets, shrimp, fish fillet, hamour and burgers. The pressure frying method, the 12-hour marination, and the Legendary Garlic Thoum Sauce made in-house through garlic emulsification are all present. There is no abbreviated Yanbu-only menu.
 
 The items that drive repeat visits at the Yanbu branch follow the same pattern as Madinah: the Original Broast, the Spicy Haraq Broast for customers who prefer a heat-forward marinade, and the Golden Shrimp for those who want something other than chicken. The Legendary Garlic Thoum Sauce is included with broast orders as a standard accompaniment rather than an optional extra, and its role is functional: the cold emulsified garlic cuts through the fried crust's fat layer in a way that makes the next piece of broast taste cleaner than the last. This pairing is the reason customers who have eaten at multiple branches describe the eating experience the same way regardless of location.
 
@@ -4946,14 +4946,14 @@ For customers who are also visiting or based in Madinah, full details of all sev
       { q: "Is Broast Sara Yanbu halal?", a: "Yes, the Yanbu branch uses 100% fresh local Saudi chicken hand-slaughtered daily using the Islamic halal method, with official batch certificates from the Saudi Halal Center for every delivery, the same standard applied at all 8 Broast Sara branches." },
       { q: "Does Broast Sara Yanbu use fresh or frozen chicken?", a: "Broast Sara's Yanbu branch uses only fresh, never-frozen local Saudi chicken sourced daily and cooked the same day, with no frozen chicken at any stage of the supply chain." },
       { q: "Does Broast Sara Yanbu serve shawarma?", a: "No. The Yanbu branch no longer sells shawarma. Shawarma is available only at the Hay Al Bahr and Abyar Al Mashi branches in Madinah." },
-      { q: "What is on the menu at Broast Sara Yanbu?", a: "The Yanbu branch serves Original Broast, Spicy Haraq Broast, Golden Shrimp, fish fillet, Chicken Burger, and Legendary Garlic Thoum Sauce made in-house daily. Shawarma is not served at this branch." },
+      { q: "What is on the menu at Broast Sara Yanbu?", a: "The Yanbu branch serves Original Broast, Spicy Haraq Broast, Golden Shrimp, fish fillet, hamour, Chicken Burger, and Legendary Garlic Thoum Sauce made in-house daily. Shawarma is not served at this branch." },
       { q: "How do I order from Broast Sara Yanbu online?", a: "Open HungerStation, search for Broast Sara, and select the Yanbu branch to see the full menu with current pricing and live delivery estimates, or call and WhatsApp directly at 0500978585. Every branch also delivers directly within 10 km when you order by phone or WhatsApp, with the fee based on distance." },
       { q: "Is there a broast restaurant near me in Yanbu that is open late?", a: "The Broast Sara Yanbu branch on Omar Bin Khattab Street in Al Amarah operates until 4:00 AM daily, making it one of the most reliably late-closing halal broast options in the city." },
       { q: "What is the phone number for Broast Sara Yanbu?", a: "The Broast Sara Yanbu branch phone and WhatsApp number is 0500978585, and the branch is located at Omar Bin Khattab Street, Al Amarah district, Yanbu 46421." },
       { q: "Does Broast Sara Yanbu follow food safety standards?", a: "Yes, the Yanbu branch applies HACCP, Hazard Analysis and Critical Control Points, protocols across all preparation stages, including receiving temperature checks, cold storage monitoring, 12-hour marination temperature control, and a minimum internal cooking temperature of 74 degrees Celsius." },
       { q: "Is there a Broast Sara near me in Yanbu?", a: "Broast Sara operates one branch in Yanbu on Omar Bin Khattab Street in the Al Amarah district, with a verified Google Maps listing and delivery available through HungerStation and direct phone or WhatsApp at 0500978585. Every branch also delivers directly within 10 km when you order by phone or WhatsApp, with the fee based on distance." },
       { q: "Can I order Broast Sara family meals in Yanbu?", a: "Yes, the Yanbu branch serves combo formats that combine broast, burgers, and seafood across a single order, with WhatsApp ordering at 0500978585 being the most practical channel for large or custom group combinations." },
-      { q: "Does Broast Sara Yanbu serve seafood?", a: "Yes, the Yanbu branch serves Golden Shrimp and a fish fillet meal, which see strong demand at the Yanbu location relative to the Madinah branches given the city's coastal character." },
+      { q: "Does Broast Sara Yanbu serve seafood?", a: "Yes, the Yanbu branch serves Golden Shrimp, a fish fillet meal and hamour. Shrimp and fish fillet see strong demand at the Yanbu location relative to the Madinah branches given the city's coastal character." },
       { q: "How does Broast Sara Yanbu compare to the Madinah branches?", a: "The Yanbu branch applies identical food safety, halal certification, and chicken sourcing standards as all 7 Madinah branches, and operates daily from 12:30 PM to 4:00 AM." },
       { q: "What is the best thing to order at Broast Sara in Yanbu?", a: "The Original Broast with Legendary Garlic Thoum Sauce is the most direct way to evaluate the branch's pressure frying technique, with the crust giving a sharp dry crack when broken and visible steam releasing from the interior as evidence of correctly executed pressure frying on fresh chicken." },
       { q: "Does Broast Sara Yanbu serve during Ramadan?", a: "Yes, the Yanbu branch remains open during Ramadan with its standard 12:30 PM to 4:00 AM hours covering both the iftar window after Maghrib and the suhoor window before Fajr." },
@@ -5001,7 +5001,7 @@ HACCP، أي تحليل المخاطر ونقاط التحكم الحرجة، إ
 
 ## ماذا تطلب من بروست سارة ينبع
 
-فرع ينبع لا يقدّم الشاورما، ويقدّم البروست والمسحب والفيليه والجمبري وسمك الفيليه والبرجر. طريقة القلي بالضغط والتتبيل لمدة 12 ساعة وصلصة الثوم الأسطورية المُحضَّرة يومياً في الفرع من خلال عملية استحلاب الثوم، كلها حاضرة. لا توجد قائمة مختصرة خاصة بينبع.
+فرع ينبع لا يقدّم الشاورما، ويقدّم البروست والمسحب والفيليه والجمبري وسمك الفيليه والهامور والبرجر. طريقة القلي بالضغط والتتبيل لمدة 12 ساعة وصلصة الثوم الأسطورية المُحضَّرة يومياً في الفرع من خلال عملية استحلاب الثوم، كلها حاضرة. لا توجد قائمة مختصرة خاصة بينبع.
 
 الأصناف التي تستقطب الزيارات المتكررة في فرع ينبع تسير على النمط ذاته المعتمد في المدينة المنورة: البروست الأصلي، وبروست حراق الحار للعملاء الذين يُفضّلون تتبيلاً يركّز على الحرارة، والجمبري الذهبي لمن يريد صنفاً غير الدجاج. وتُقدَّم صلصة الثوم الأسطورية مع طلبات البروست كإضافة معيارية لا اختيارية، ودورها وظيفي: الثوم المستحلَب البارد يخترق طبقة الدهون في القشرة المقلية بطريقة تجعل القطعة التالية من البروست تبدو أنظف طعماً من السابقة. هذا التزاوج هو السبب في وصف العملاء الذين تناولوا الطعام في فروع متعددة لتجربة الأكل بالطريقة ذاتها بصرف النظر عن الموقع.
 
@@ -5048,14 +5048,14 @@ HACCP، أي تحليل المخاطر ونقاط التحكم الحرجة، إ
     { q: "هل بروست سارة ينبع حلال؟", a: "نعم، يستخدم فرع ينبع دجاجاً سعودياً محلياً طازجاً 100٪ يُذبح يدوياً يومياً وفق الطريقة الإسلامية الحلال، مع شهادات رسمية من مركز الحلال السعودي لكل دُفعة توصيل، وهو المعيار ذاته المطبّق في جميع فروع بروست سارة الثمانية." },
     { q: "هل يستخدم فرع بروست سارة ينبع دجاجاً طازجاً أم مجمّداً؟", a: "يستخدم فرع بروست سارة في ينبع دجاجاً سعودياً محلياً طازجاً لم يُجمَّد قط، يُورَّد يومياً ويُطهى في اليوم ذاته دون أي تجميد في أي مرحلة من مراحل سلسلة التوريد." },
     { q: "هل يقدّم فرع بروست سارة ينبع الشاورما؟", a: "لا. فرع ينبع لم يعد يبيع الشاورما. الشاورما متوفرة فقط في فرعي حي البحر وأبيار الماشي في المدينة المنورة." },
-    { q: "ما الذي تتضمنه قائمة بروست سارة ينبع؟", a: "يقدّم فرع ينبع البروست الأصلي وبروست حراق الحار والجمبري الذهبي وفيليه السمك وبرجر دجاج وصلصة الثوم الأسطورية المُحضَّرة يومياً في الفرع. الشاورما غير متوفرة في هذا الفرع." },
+    { q: "ما الذي تتضمنه قائمة بروست سارة ينبع؟", a: "يقدّم فرع ينبع البروست الأصلي وبروست حراق الحار والجمبري الذهبي وفيليه السمك والهامور وبرجر دجاج وصلصة الثوم الأسطورية المُحضَّرة يومياً في الفرع. الشاورما غير متوفرة في هذا الفرع." },
     { q: "كيف أطلب من بروست سارة ينبع عبر الإنترنت؟", a: "افتح هنقرستيشن وابحث عن بروست سارة واختر فرع ينبع لرؤية القائمة الكاملة بالأسعار الحالية وتقديرات التوصيل الحية، أو اتصل أو أرسل رسالة واتساب مباشرةً على الرقم 0500978585. وكل فروع بروست سارة توصل أيضاً مباشرة داخل نطاق 10 كم بالطلب عبر الاتصال أو واتساب، ورسوم التوصيل حسب المسافة." },
     { q: "هل يوجد مطعم بروست قريب مني في ينبع يبقى مفتوحاً حتى وقت متأخر؟", a: "يعمل فرع بروست سارة في شارع عمر بن الخطاب بالعمارة حتى الساعة 4:00 فجراً يومياً، مما يجعله من أكثر خيارات البروست الحلال موثوقيةً من حيث الإغلاق المتأخر في المدينة." },
     { q: "ما رقم هاتف بروست سارة ينبع؟", a: "رقم هاتف وواتساب فرع بروست سارة في ينبع هو 0500978585، ويقع الفرع في شارع عمر بن الخطاب، حي العمارة، ينبع 46421." },
     { q: "هل يتبع فرع بروست سارة ينبع معايير سلامة الغذاء؟", a: "نعم، يطبّق فرع ينبع بروتوكولات HACCP أي تحليل المخاطر ونقاط التحكم الحرجة، في جميع مراحل التحضير بما فيها فحوصات درجة حرارة الاستلام ومراقبة التخزين البارد وضبط درجة حرارة التتبيل لمدة 12 ساعة والحد الأدنى لدرجة الحرارة الداخلية للطهي البالغ 74 درجة مئوية." },
     { q: "هل يوجد فرع بروست سارة قريب مني في ينبع؟", a: "تدير بروست سارة فرعاً واحداً في ينبع في شارع عمر بن الخطاب بحي العمارة، مع قائمة موثّقة على خرائط جوجل وتوصيل عبر هنقرستيشن وهاتف واتساب مباشر على الرقم 0500978585. وكل فروع بروست سارة توصل أيضاً مباشرة داخل نطاق 10 كم بالطلب عبر الاتصال أو واتساب، ورسوم التوصيل حسب المسافة." },
     { q: "هل يمكنني طلب وجبات عائلية من بروست سارة ينبع؟", a: "نعم، يقدّم فرع ينبع الصيغ المجمّعة التي تضم بروستاً وبرجر ومأكولات بحرية في طلب واحد، والطلب عبر الواتساب على الرقم 0500978585 هو الأكثر عملية للتركيبات الجماعية الكبيرة أو المخصصة." },
-    { q: "هل يقدّم فرع بروست سارة ينبع المأكولات البحرية؟", a: "نعم، يقدّم فرع ينبع الجمبري الذهبي ووجبة فيليه السمك، اللذان يحظيان بطلب مرتفع في ينبع مقارنةً بفروع المدينة المنورة نظراً للطابع الساحلي للمدينة." },
+    { q: "هل يقدّم فرع بروست سارة ينبع المأكولات البحرية؟", a: "نعم، يقدّم فرع ينبع الجمبري الذهبي ووجبة فيليه السمك والهامور. ويحظى الجمبري وفيليه السمك بطلب مرتفع في ينبع مقارنةً بفروع المدينة المنورة نظراً للطابع الساحلي للمدينة." },
     { q: "كيف يقارن فرع بروست سارة ينبع بفروع المدينة المنورة؟", a: "يطبّق فرع ينبع معايير سلامة الغذاء والشهادات الحلال ومصادر الدجاج ذاتها المعتمدة في جميع الفروع السبعة في المدينة المنورة، ويعمل يومياً من 12:30 ظهراً حتى 4:00 فجراً." },
     { q: "ما أفضل ما يمكن طلبه من بروست سارة في ينبع؟", a: "البروست الأصلي مع صلصة الثوم الأسطورية هو أكثر الطرق مباشرةً لتقييم تقنية القلي بالضغط في الفرع، إذ تُصدر القشرة طرقة حادة وجافة عند كسرها ويتصاعد بخار مرئي من الداخل بوصفهما دليلاً على تنفيذ القلي بالضغط بشكل صحيح على دجاج طازج." },
     { q: "هل يقدّم فرع بروست سارة ينبع خدماته خلال رمضان؟", a: "نعم، يبقى فرع ينبع مفتوحاً خلال رمضان بساعاته المعيارية من 12:30 ظهراً إلى 4:00 فجراً، مما يغطي نافذة الإفطار بعد المغرب ونافذة السحور قبل الفجر." },

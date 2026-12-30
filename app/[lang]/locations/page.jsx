@@ -87,7 +87,7 @@ const hubFaq = {
     title: "أي فرع يناسبك؟ أسئلة شائعة",
     items: [
       { q: "أي فرع لبروست سارة أقرب للمسجد النبوي؟", a: "فرع حي البحر، على بعد نحو 1.5 كم في خط مستقيم جنوب المسجد النبوي، في شارع الإمام أحمد بن حنبل بحي الجمعة. يقدم البروست والشاورما والجمبري، ويفتح يومياً من 12:30 ظهراً حتى 3:00 فجراً." },
-      { q: "هل فيه فرع لبروست سارة مفتوح 24 ساعة؟", a: "نعم. فرع أبيار الماشي مفتوح 24 ساعة طوال الأسبوع، على بعد نحو 30 كم جنوب وسط المدينة المنورة. يقدم الفطور من 4:30 فجراً حتى 12:30 ظهراً، والعصيرات الطازجة على مدار الساعة." },
+      { q: "هل فيه فرع لبروست سارة مفتوح 24 ساعة؟", a: "نعم. فرع أبيار الماشي مفتوح 24 ساعة طوال الأسبوع، على بعد نحو 30 كم جنوب وسط المدينة المنورة. يقدم الفطور من 4:00 فجراً حتى 12:00 ظهراً، والعصيرات الطازجة على مدار الساعة." },
       { q: "أي فروع بروست سارة فيها شاورما؟", a: "فرعان فقط: حي البحر وأبيار الماشي. الفروع الستة الأخرى تقدم البروست والمسحب والبرجر والمأكولات البحرية بدون شاورما." },
       { q: "هل بروست سارة يوصل للبيت؟ وكم رسوم التوصيل؟", a: "نعم. كل الفروع الثمانية توصل مباشرة إلى العناوين التي تقع ضمن 10 كم من الفرع، بالطلب عبر الاتصال أو واتساب على رقم الفرع. رسوم التوصيل حسب المسافة، فاسأل الفرع عنها عند الطلب." },
       { q: "كيف أعرف أي فرع يوصل لحيّي؟", a: "اختر أقرب فرع لعنوانك من الجدول أعلاه، ثم اتصل به أو أرسل له واتساب. إذا كان عنوانك ضمن 10 كم من الفرع فهو يوصل لك مباشرة، وإن كنت بين فرعين فاسأل الأقرب أولاً." },
@@ -104,7 +104,7 @@ const hubFaq = {
     title: "Which branch should you choose? Common questions",
     items: [
       { q: "Which Broast Sara branch is closest to Al-Masjid an-Nabawi?", a: "Hay Al Bahr, about 1.5 km in a straight line south of Al-Masjid an-Nabawi, on Imam Ahmad ibn Hanbal Street in Al Jumuah. It serves broast, shawarma and shrimp, daily from 12:30 PM to 3:00 AM." },
-      { q: "Is any Broast Sara branch open 24 hours?", a: "Yes. Abyar Al Mashi is open 24 hours, seven days a week, about 30 km south of central Madinah. It serves breakfast from 4:30 AM to 12:30 PM and fresh juices around the clock." },
+      { q: "Is any Broast Sara branch open 24 hours?", a: "Yes. Abyar Al Mashi is open 24 hours, seven days a week, about 30 km south of central Madinah. It serves breakfast from 4:00 AM to 12:00 PM and fresh juices around the clock." },
       { q: "Which Broast Sara branches serve shawarma?", a: "Only two: Hay Al Bahr and Abyar Al Mashi. The other six branches serve broast, nuggets, burgers and seafood without shawarma." },
       { q: "Does Broast Sara deliver to homes, and what is the delivery fee?", a: "Yes. All eight branches deliver directly to addresses within 10 km of the branch when you order by phone or WhatsApp on the branch number. The fee depends on the distance, so ask the branch when you order." },
       { q: "How do I know which branch delivers to my area?", a: "Pick the branch closest to your address from the table above, then call or WhatsApp it. If your address is within 10 km of that branch, it delivers directly. If you are between two branches, ask the closer one first." },
